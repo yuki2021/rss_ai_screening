@@ -1,72 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 29 Nov 2026 14:47:28 +0000</lastBuildDate><item><title>航空会社Peach、「KARTE」から最大約944万件の顧客情報漏えい　契約終了後も削除されず残存</title><link>https://www.itmedia.co.jp/news/article/2611/27/2000003509/</link><description>[score: 0.863] 航空会社Peach、「KARTE」から最大約944万件の顧客情報漏えい 契約終了後も削除されず残存 格安航空会社のPeach Aviationは11月26日、既に契約を終えていたプレイドのマーケティングサービス「KARTE」に、本来削除済みのはずの顧客情報が残っており、プレイドへの不正アクセスにより、外部に漏えいしたと... misshiki %E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3 プレイドへの不正アクセスによりPeachの顧客情報が最大約944万件漏えい。「KARTE」の契約終了後もデータが削除されず残存していた。外部サー</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2611/27/2000003509/</guid><pubDate>Sun, 29 Nov 2026 14:20:51 +0000</pubDate></item><item><title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title><link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link><description>[score: 0.863] こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 背景は、Kiroの開発チームが書いたブログ記事で説明されています。出発点は、エージェントがコードを書く速さに人のレビューが追いつかなくなったことです。エージェントに任せられる量を決めているのは人の...</description><guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid><pubDate>Sun, 29 Nov 2026 09:37:28 +0000</pubDate></item><item><title>業務向け「Copilot」アプリに「Office」を統合、人とエージェントが協働する「Workspaces」も【Ignite 2026】／「Home」は一般提供、自律型の「Autopilot」はFrontier向けに展開開始</title><link>https://forest.watch.impress.co.jp/docs/news/2159782.html</link><description>[score: 0.864] 業務向け「Copilot」アプリに「Office」を統合、人とエージェントが協働する「Workspaces」も【Ignite 2026】／「Home」は一般提供、自律型の「Autopilot」はFrontier向けに展開開始 misshiki Microsoft%E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD Microsoftが業務向けCopilotの新機能を発表。Officeアプリの機能をCopilot内に統合し、自然言語によるアプリ開発、自律型エージェント「Autopilot」、人とAIが協働する「Workspaces」などを提供。</description><guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2159782.html</guid><pubDate>Sun, 29 Nov 2026 13:19:21 +0000</pubDate></item><item><title>ソフトウェアファクトリーを構築する Mastra Factory を試してみた</title><link>https://azukiazusa.dev/blog/mastra-factory-software-factory/</link><description>[score: 0.865] ソフトウェアファクトリーを構築する Mastra Factory を試してみた 単体のコーディングエージェントと、Issue から PR マージまでを継続的に回すソフトウェアファクトリーでは求められる基盤が異なります。この記事ではオープンソースの Mastra Factory を実際に構築し、GitHub Issue から PR 作成・レビュー・ハーネス改善までを紹介します。 AI エージェントとワークフローを組み合わせ...</description><guid isPermaLink="false">https://azukiazusa.dev/blog/mastra-factory-software-factory/</guid><pubDate>Sun, 29 Nov 2026 12:38:18 +0000</pubDate></item><item><title>さまざまなドキュメントを“AIが読める形”にする.NET API、Microsoftが「DocumentExtractionClient」を発表／OCRサービスやローカルモデルを切り替えて使える共通の仕組み、まずはプレビュー</title><link>https://forest.watch.impress.co.jp/docs/news/2159777.html</link><description>[score: 0.867] さまざまなドキュメントを“AIが読める形”にする.NET API、Microsoftが「DocumentExtractionClient」を発表／OCRサービスやローカルモデルを切り替えて使える共通の仕組み、まずはプレビュー misshiki Microsoft%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0 Microsoftが.NET向け文書抽出API「DocumentExtractionClient」をプレビュー公開。PDFやOffice文書などから見出し・表・図を含む構造化データを抽出。OCRやローカルモデル</description><guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2159777.html</guid><pubDate>Sun, 29 Nov 2026 14:20:51 +0000</pubDate></item><item><title>【速報】朝日新聞、首相に関する記事の公開停止</title><link>https://www.47news.jp/15304456.html</link><description>[score: 0.867] 【速報】朝日新聞、首相に関する記事の公開停止
-2026年11月29日 20時25分
-朝日新聞社は29日、今年1月に配信した高市早苗首相に関する記事の公開を停止したと発表した。記事に登場する専門家が経営する企業に高市氏側から政治資金が支払われていたことが確認され、「配信は不適切だったと判断した」とした。
-首相会見の分析記事、公開停止 朝日新聞、専門家側に政治資金
-21時20分
-共同通信
-高市首相のＸ発信、週末に増加傾向 一方的発信に危うさも
-20時44分
-北海道新聞
-拉致問題解決へ「高市総理は金正恩総書記と首脳会談を行う覚悟」 木原稔官房長官が福井県の拉致現場視察、石田嵩人知事も同行
-11時30</description><guid isPermaLink="false">https://www.47news.jp/15304456.html</guid><pubDate>Sun, 29 Nov 2026 12:50:44 +0000</pubDate></item><item><title>5年後の世界はどうなる？ 「AIの父」の懸念を追って | NHKニュース</title><link>https://news.web.nhk/newsweb/na/nd-20261126de81901</link><description>[score: 0.869] ほとんどすべての人の暮らしがよくなる未来か、社会に大きな混乱をもたらす未来か。
-5年後の未来について、ノーベル賞受賞者で「AIの父」と呼ばれるヒントン教授は、2つの可能性があると話す。
-進化するA…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 29 Nov 2026 21:08:51 +0000</lastBuildDate><item><title>Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装</title><link>https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.857] 全文検索の権限制御では、検索クエリに権限フィルタを入れるだけでは足りません。権限だけが変わった文書がインデックスに反映されないと、外したはずのユーザーに文書が見え続けます。この記事では、Django と Elasticsearch の構成で、権限変更を部分更新で確実に反映する実装と、その確認方法を示します。
+前提
+- Python 3.11 以降、Django 5 系
+- elasticsearch-py（Elasticsearch 8 系のクライアント）
+- インデックス
+documents
+に、keyword 型のallowed_groups
+がある - 権限の正本は PostgreSQL</description><guid isPermaLink="false">https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>人生を立て直すために最初にやるべきこと - 予防保守ラボ</title><link>https://mk01.hatenadiary.com/entry/2026/11/29/052215</link><description>[score: 0.858] 人生が上手くいかない時、多くの人は「もっと頑張ろう」と考えます。
+しかし、人生を立て直すために本当に必要なのは、無理な努力ではありません。
+私自身の経験から言えば、人生を立て直すために最初にやるべきことは、「問題を増やさないこと」です。
+人生は一発逆転では変わらない
+人生に行き詰まると、大きな成功や劇的な変化を求めたくなります。
+転職をする。
+資格を取る。
+副業を始める。
+人脈を広げる。
+もちろん、それらが必要な場合もあります。
+しかし、多くの場合は大きな挑戦の前に、まず目の前の問題を減らす方が先です。
+穴の空いたバケツに水を注いでも、水はどんどん漏れていきます。
+人生も同じです。
+収入を増や</description><guid isPermaLink="false">https://mk01.hatenadiary.com/entry/2026/11/29/052215</guid><pubDate>Sun, 29 Nov 2026 17:09:27 +0000</pubDate></item><item><title>｢もう管理職はいらない｣　震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/</link><description>[score: 0.859] ｢もう管理職はいらない｣ 震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞 人工知能（AI）が経験の少ない若者の職を奪うと言われてきた。実際には若者だけでなく、経営陣と現場をつなぐ管理職の役割もAIが担おうとしている。米テック企業トップからは「管理職はいらない」との発言が飛び... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD AIによる雇用への影響が若手社員だけでなく中間管理職にも拡大。経営陣と現場をつなぐ役割をAIが担い、管理職の削減や組織のフラット化が進む。シリコンバレー発の組織構造の変化。</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/</guid><pubDate>Sun, 29 Nov 2026 15:20:46 +0000</pubDate></item><item><title>スペイン総選挙投票始まる 8年ぶりに政権交代の可能性</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83345</link><description>[score: 0.859] スペインでは、高騰する住宅価格への対応などを争点に、総選挙の投票が始まりました。事前の世論調査では、中道右派の野党、国民党が極右政党とあわせて過半数を確保し、8年ぶりに政権が交代する可能性が指摘されて…
 あわせて読みたい
-人類が滅びる？高まるAI脅威論 国内の研究者の見方は
-9月26日 17:49
-日本はなぜ狙われる？サイバー攻撃 生活にも影響
-11月7日 18:14
-AI時代に必要なのは？未来を読む叡智 オードリー・タンの言葉
-8月25日 19:20
-落合陽一さんに聞く“新仕事論”
-9月10日 20:12
-“異動先”は建設現場 AI時代の配置転換
-9月4日 11:55
-アプリ作りに専門知識が不要</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261126de81901</guid><pubDate>Sun, 29 Nov 2026 07:30:52 +0000</pubDate></item><item><title>ローカルAIと人間同士のように会話できる「Haru-4B」を試す【使ってわかるAI PC】</title><link>https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html</link><description>[score: 0.869] 使ってわかるAI PC
-第122回
-ローカルAIと人間同士のように会話できる「Haru-4B」を試す
-笑ったり困ったりする自然な会話に驚き
-2026年11月27日 08:01
-ローカルAIでもリアルタイムな会話を
-クラウドAIでは少し前から、リアルタイムに会話できるAIが登場している。人間同士の会話のように、こちらの発話が多少かぶってもちゃんと聞きとってくれるという体験には、ちょっと未来を感じられる。
-AIとのリアルタイムな会話を、ローカルAIで実現しようという取り組みもある。先日公開された「Haru-4B」というAIモデルがまさにそれで、ユーザーの音声入力と、AIの音声出力を同時に処理する。</description><guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html</guid><pubDate>Sun, 29 Nov 2026 11:57:58 +0000</pubDate></item><item><title>記号創発スタディノート#1　なぜ、いま記号創発システム論なのか？　～生成AI時代の「意味」の新学理へ～｜記号創発システム論</title><link>https://note.com/symbol_emerg/n/n6ca8d9031989</link><description>[score: 0.869] 記号創発スタディノート#1 なぜ、いま記号創発システム論なのか？ ～生成AI時代の「意味」の新学理へ～
-はじめまして、記号創発アウトリーチチームです。本連載記事「記号創発スタディノート」は、記号創発システム論の魅力と概要を知るための勉強ノートです。
-記号創発システム論は、京都大学の谷口忠大（通称：たにちゅー）教授を中心に、過去10年以上にわたり構想・展開されてきた学際的な分野。本連載では、その可能性と意義、中心的な手法、そして今後の展望についてコンパクトに解説し、多くの方がこの分野に入門し、言葉を共有して語り合える土台をつくれればと考えています。
-大きく以下の3つのパートに分けて、全10回（予</description><guid isPermaLink="false">https://note.com/symbol_emerg/n/n6ca8d9031989</guid><pubDate>Sun, 29 Nov 2026 12:15:08 +0000</pubDate></item><item><title>トランプ氏の仮想通貨「＄トランプ」急落、夕食会への関心冷え込み | ロイター - Reuters</title><link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWF0T3EydVU3TzJudElRQVZWOWF6dnQyQ0hMTzIzaVltNnhXTzhLSUJtZnJqcnZ5eWZxQnh1Rjlpbno5bF9iOU1WeDU2OG5rRFFnM3JldVpHbFUyWGVGZW5uTEdmekF6Y0hnUG5JcFlNT2NBbHVLWkhZZkdVempJd0Q0eXlsdHpheTN4MnByWjAwdw?oc=5</link><description>[score: 0.870] トランプ氏の仮想通貨「＄トランプ」急落、夕食会への関心冷え込み | ロイター Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWF0T3EydVU3TzJudElRQVZWOWF6dnQyQ0hMTzIzaVltNnhXTzhLSUJtZnJqcnZ5eWZxQnh1Rjlpbno5bF9iOU1WeDU2OG5rRFFnM3JldVpHbFUyWGVGZW5uTEdmekF6Y0hnUG5JcFlNT2NBbHVLWkhZZkdVempJd0Q0eXlsdHpheTN4MnByWjAwdw?oc=5</guid><pubDate>Sun, 29 Nov 2026 14:27:10 +0000</pubDate></item><item><title>図解でわかるOpenShift入門</title><link>https://zenn.dev/gachigachi/books/openshift-visual-guide</link><description>[score: 0.870] 図解でわかるOpenShift入門
-無料で読める本
-アプリ担当者のための構成・デプロイ・運用ガイド。架空の店舗受付Java APIを題材に、Pod・Service・Routeの関係から、デプロイ・設定・障害の一次切り分けまで図解します。
-Chapters
-はじめに
-01｜OpenShiftとは何か？
-02｜コンテナとは何か？
-03｜Cluster・Node・Namespace・Podの関係
-04｜Deployment・Service・Routeの関係
-05｜Webコンソールとocコマンド
-06｜コンテナイメージとRegistry
-07｜DeploymentとYAMLによるデプロイ
-08｜更新・</description><guid isPermaLink="false">https://zenn.dev/gachigachi/books/openshift-visual-guide</guid><pubDate>Sun, 29 Nov 2026 13:35:28 +0000</pubDate></item><item><title>RTX Spark搭載ノートPCで画像生成AIや動画生成AIのローカル実行速度を検証した結果が公開される</title><link>https://gigazine.net/news/20261120-rtx-spark-image-video-generation/</link><description>[score: 0.870] RTX Spark搭載ノートPCで画像生成AIや動画生成AIのローカル実行速度を検証した結果が公開される RTX SparkはNVIDIAが開発したSoCで、RTX Sparkを搭載したノートPCやミニPCは大規模言語モデルやコンテンツ生成モデルをローカルで実行することができます。そんなRTX Spark搭載ノートPCで画像生成AIや動画生成AI... tmatsuu DGX Sparkといい勝負のスコアになってるが、かなり高価。「価格に見合わないチップだが、会社から仕事用PCとして支給されるなら誰も文句は言わないだろう」なるほどですね</description><guid isPermaLink="false">https://gigazine.net/news/20261120-rtx-spark-image-video-generation/</guid><pubDate>Sun, 29 Nov 2026 14:20:51 +0000</pubDate></item><item><title>今後のセキュリティの考え方</title><link>https://zenn.dev/cscloud_blog/articles/a987163efae5d8</link><description>[score: 0.871] 今後のセキュリティの考え方 どうもサイバーセキュリティクラウド 脅威インテリジェンスグループの西川です。 本日のウェビナー（【緊急開催セミナー】重大脆弱性を狙うサイバー攻撃への備え ～パッチ適用までのリスクを低減する「仮想パッチ... wasai %E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E8%80%83%E3%81%88%E6%96%B9%E9%81%8B%E7%94%A8</description><guid isPermaLink="false">https://zenn.dev/cscloud_blog/articles/a987163efae5d8</guid><pubDate>Sun, 29 Nov 2026 12:15:08 +0000</pubDate></item><item><title>サイバー攻撃深刻化、「ひとり情シス」は危機管理上リスク…デジタル人材不足はＤＸの障壁に</title><link>https://www.yomiuri.co.jp/economy/20261127-GYT1T00002/</link><description>[score: 0.873] サイバー攻撃深刻化、「ひとり情シス」は危機管理上リスク…デジタル人材不足はＤＸの障壁に 【読売新聞】 愛媛県内のある町役場。情報システムの保守管理業務などを担当する男性職員（４５）は、「自分がいなくなったらサイバー攻撃対策などの業務はどうなるのだろうか」という不安を抱えている。 男性は... misshiki %E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0 情報システムの専従職員が1人以下の自治体は全国198市町村。日本企業の39.4％がデジタル化の障壁に人材不足を挙げる。ローソンの市民開発者育成など、AI時代を見</description><guid isPermaLink="false">https://www.yomiuri.co.jp/economy/20261127-GYT1T00002/</guid><pubDate>Sun, 29 Nov 2026 14:20:51 +0000</pubDate></item><item><title>「人柄や人間味を表現」　スピーチの専門家が見た高市首相の解散表明：朝日新聞</title><link>https://www.asahi.com/sp/articles/ASV1P33WBV1POXIE02ZM.html</link><description>[score: 0.873] 首相会見関連の記事の公開を停止し、おわびします
-2026年1月22日に配信した記事「『人柄や人間味を表現』 スピーチの専門家が見た高市首相の解散表明」の公開を停止しました。
-記事では、高市早苗首相が衆議院の解散を表明した26年1月19日の記者会見について、国政選挙などのスピーチ執筆や指導をしているkaeka（カエカ）社の代表取締役に、専門家としての評価や分析を聞きました。スピーチ指導の実績がある専門家を探した結果、カエカ社に依頼し、受けていただくことになりました。
-しかし、26年11月に公表された政治資金収支報告書で、高市氏側から同社に対し、25年10月に「記者会見実施支援費用」などとして政治</description><guid isPermaLink="false">https://www.asahi.com/sp/articles/ASV1P33WBV1POXIE02ZM.html</guid><pubDate>Sun, 29 Nov 2026 13:21:28 +0000</pubDate></item><item><title>朝日新聞が高市早苗首相の記事公開停止 何があった？（1/2ページ）</title><link>https://www.zakzak.co.jp/article/20261129-CRKYJ4Q27FAJNF6KAPUC7TRRFA/</link><description>[score: 0.873] 朝日新聞社は11月29日、同年1月にデジタル版で配信した高市早苗首相の記者会見に関する記事の公開を停止し、謝罪した。記事で首相の会見を分析したスピーチ指導会社「カエカ（kaeka）」（東京）に対し、高市氏側から政治資金が支払われていたことが判明したためである。同社の千葉佳織代表取締役はX（旧ツイッター）で経緯を説明したが、SNS上では厳しい批判が相次いでいる。
-公開停止となったのは、2026年1月22日にデジタル版で配信された「『人柄や人間味を表現』 スピーチの専門家が見た高市首相の解散表明」と題する記事。高市首相が衆議院解散を表明した同月19日夕の記者会見について、話し方トレーニングなどを手</description><guid isPermaLink="false">https://www.zakzak.co.jp/article/20261129-CRKYJ4Q27FAJNF6KAPUC7TRRFA/</guid><pubDate>Sun, 29 Nov 2026 12:15:08 +0000</pubDate></item><item><title>Claude Code プラグイン入門、3スコープの書き込み先と安全確認を実機で検証した</title><link>https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] はじめに
-claude plugin install
-は 1 行で終わるので、npm パッケージを足すくらいの感覚で試したくなります。ところが公式ドキュメントは、インストールしたプラグインが「ユーザー権限で任意のコードを実行しうる」と明記しています。では、入れる前に何を見れば、その 1 行を納得して打てるのでしょうか。
-きっかけは Claude Marketplace です。BleepingComputer の記事（2026-09-27 付）によると、Anthropic は Claude を 2,000 以上のプラグインとコネクタを扱うマーケットプレイスに広げ、Atlassian・Google</description><guid isPermaLink="false">https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 08:34:27 +0000</pubDate></item><item><title>朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明</title><link>https://www.yomiuri.co.jp/national/20261129-GYT1T00123/</link><description>[score: 0.875] 朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明
-完了しました
-朝日新聞社は２９日、同社が１月２２日にオンライン配信した高市首相の記者会見についての記事を巡り、高市氏側から政治資金を受け取っていた専門家側を記事で取り上げたことは「不適切だった」として、公開を停止したと明らかにした。
-同社がデジタル版などで出した声明によると、記事は「『人柄や人間味を表現』 スピーチの専門家が見た高市首相の解散表明」との見出しで配信された。高市氏が１月に衆議院解散を表明した会見を受け、スピーチ指導を手がける「カエカ」（東京）代表取締役の千葉佳織</description><guid isPermaLink="false">https://www.yomiuri.co.jp/national/20261129-GYT1T00123/</guid><pubDate>Sun, 29 Nov 2026 14:43:32 +0000</pubDate></item><item><title>高市内閣支持41％　不支持は45％で逆転　毎日新聞世論調査 | 毎日新聞</title><link>https://mainichi.jp/articles/20261129/k00/00m/010/136000c</link><description>[score: 0.876] 毎日新聞は28、29の両日、全国世論調査を実施した。高市早苗内閣の支持率は41％で前回調査（10月24、25日）から4ポイント下落し、発足以来最低を記録した7、8月と同じだった。不支持率は前回比4ポイント増の45％で、3カ月ぶりに支持率を上回った。政治資金パーティーに官僚を講師として出席させた関芳弘文部科学相に対する問責決議案は参院で否決されたものの、関氏への批判が内閣支持率に影響を与えたとみられる。
-内閣支持率は7、8月と2カ月連続で内閣発足（2025年10月）以来最低の41％を記録。両月とも44％だった不支持率を下回っていた。9、10月の支持率はいずれも45％で不支持率を上回っていたが、今</description><guid isPermaLink="false">https://mainichi.jp/articles/20261129/k00/00m/010/136000c</guid><pubDate>Sun, 29 Nov 2026 12:50:44 +0000</pubDate></item><item><title>AWS構成図を毎回同じ形で出したい！ コード5行で図になるコマンドを作りました - Qiita</title><link>https://qiita.com/sagochiko/items/86cc8715558c0e93a296</link><description>[score: 0.876] AIエージェントに AWS の構成図を描かせると、同じ依頼でも回ごとに図が変わります。
-そこで、AIに座標とXMLを書かせるのをやめて、5行の定義から構成図を組み立てるコマンド「archwire」を作りました。GitHub で公開していて、uvx archwire
-ですぐ試せます。
-この記事の内容は、2026年11月に archwire 0.1.0 で確かめたものです。macOS と Linux で動きます。個人で作っているツールで、AWS の公式のものではありません。
-経緯
-これまでは、自作の Skill で Claude Code に構成図を描かせていました。こちらの記事で紹介した Ski</description><guid isPermaLink="false">https://qiita.com/sagochiko/items/86cc8715558c0e93a296</guid><pubDate>Sun, 29 Nov 2026 14:20:51 +0000</pubDate></item><item><title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title><link>https://www.publickey1.jp/blog/26/mcp39.html</link><description>[score: 0.876] Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを基本とすると発表しました。 MCPは毎年3月と9月にアップデートへ MCPはAIエージェントと外部ツールを接続するためのプロトコルです。2年前の2024年11月に登場し、今年（2026年）の7月にはステートレスな接続が正式仕様となり、今月（……</description><guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcp39.html</guid><pubDate>Sun, 29 Nov 2026 14:13:16 +0000</pubDate></item><item><title>ClaudeのMCP連携に新機能　スキルもMCP経由で提供、削除前の確認も</title><link>https://www.itmedia.co.jp/enterprise/articles/2611/27/news029.html</link><description>[score: 0.877] ClaudeのMCP連携に新機能 スキルもMCP経由で提供、削除前の確認も Skills over MCP： MCPサーバが、ツールと一緒に使い方の手引き（スキル）をClaudeに渡す Tasks： 時間のかかる処理をMCPサーバに任せ、Claudeはその間も別の作業を続ける Elicitation： 処理の途中で、MCPサ... misshiki MCPClaude%20Code ClaudeとClaude CodeがMCPの新機能に対応。Skills over MCPによるスキル配信、Tasksによる非同期処理、Elicitationによるユーザー確認、File Uploadsによるファイ</description><guid isPermaLink="false">https://www.itmedia.co.jp/enterprise/articles/2611/27/news029.html</guid><pubDate>Sun, 29 Nov 2026 13:19:21 +0000</pubDate></item><item><title>AIエージェントは古い AGENTS.md を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に</title><link>https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] 毎回同じ指摘にイライラ
-「新しい要件で仕様書を書き直したのに、出てくるコードが微妙に前の設計に寄っている」
-「チームで決めた新しいコーディングルールから、AI だけずれたコードを書いてくる」
-そのたびに、レビューで同じ指摘をしていないでしょうか。
-原因のひとつは、方針は変わったのに、AI が最初に読み込む CLAUDE.md や AGENTS.md が前のままになっていることです。
-古い AGENTS.md と今のコードが食い違うと、AI は選んだ場面の90.1%で古い指示のほうに合わせて書きます。新しい仕様書やルールの資料も、AI にとっては今のコードと同じ「読んだファイルの中身」なので、同</description><guid isPermaLink="false">https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 08:34:27 +0000</pubDate></item><item><title>作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け</title><link>https://zenn.dev/nextbeat/articles/b0ccca979da06b</link><description>[score: 0.878] 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け Claude Codeに実装やレビュー対応を任せていると、作業の途中でちょっと別のことを聞きたくなったり、別の案も試したくなったりすることがあります。 また、テストやCIが終わるのを待っている間に手が止まってし... misshiki Claude%20Code Claude Codeの/btw・/branch・/fork・/rewindなどの使い分けを解説。作業中の質問、会話の分岐、並列開発、バックグラウンド実行、定期実行などによる開発効率化のテクニック集。</description><guid isPermaLink="false">https://zenn.dev/nextbeat/articles/b0ccca979da06b</guid><pubDate>Sun, 29 Nov 2026 13:19:21 +0000</pubDate></item><item><title>Devin Bot に毎朝のパフォーマンス改善を任せてみた - kickflow Tech Blog</title><link>https://tech.kickflow.co.jp/entry/2026/11/27/154920</link><description>[score: 0.881] Devin Bot に毎朝のパフォーマンス改善を任せてみた - kickflow Tech Blog 毎朝規則正しく巡回してくれる Devin こんにちは。エンジニアの芳賀です。 ループエンジニアリング、流行ってますね！ さて、2026年11月17日、Cognition が Devin の新機能「Devin Bots」を発表しました。 ひと言... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0 Devin Botsによる継続</description><guid isPermaLink="false">https://tech.kickflow.co.jp/entry/2026/11/27/154920</guid><pubDate>Sun, 29 Nov 2026 14:20:51 +0000</pubDate></item><item><title>情報漏えいを公表しないリスクの要点整理 - Qiita</title><link>https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2</link><description>[score: 0.885] 情報漏えいを公表しないリスクの要点整理 - Qiita 業務でセキュリティ動向を追う中で、情報漏えいの公表が毎日のように目につく。 ただ、公表されているのは被害を受けた企業の一部だけだと思う。 今はそれでも回っているが、前提が崩れつつある。自戒を込めて整... tmatsuu この記事の「今のうちに決めておくこと」も含め、防災訓練のように情報漏洩訓練としてシミュレーションしておくと良さそうだと思いました。</description><guid isPermaLink="false">https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2</guid><pubDate>Sun, 29 Nov 2026 13:19:21 +0000</pubDate></item><item><title>NHK文化センターで個人情報漏えい 121万人分か</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83350</link><description>[score: 0.886] NHK文化センターは、自社のサイトが不正アクセスを受け、講座を受講した人の名前や住所、電話番号などの個人情報が外部に漏えいしたと公表しました。およそ121万人分が漏えいしたとみられるということです。 …
+欧州の行方占うスペイン総選挙
+11月27日 15:27
+スペイン 高速列車の事故から1か月 現場近くで花をたむけ追悼
+11月29日 8:31
+核兵器禁止条約 30日から初の再検討会議 国連本部で開催
+11月29日 16:13
+“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
+11月29日 11:34
+ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く
+11月29日 8:</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83345</guid><pubDate>Sun, 29 Nov 2026 16:52:20 +0000</pubDate></item><item><title>米、スペースXに衛星100万基の配備承認　宇宙にAIデータセンター構築へ</title><link>https://www.cnn.co.jp/usa/35255487.html</link><description>[score: 0.860] 米、スペースXに衛星100万基の配備承認 宇宙にAIデータセンター構築へ フロリダ州にあるNASAケネディ宇宙センターから、衛星機器を搭載したスペースXのロケット「ファルコンヘビー」が打ち上げられる様子＝2024年6月25日/Miguel J. Rodriguez Carrillo/AFP/Getty Images （CNN） 米連... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD 米FCCがSpaceXの衛星100万基の配備を承認。衛星コンステレーション「Starmind」で宇宙AIデータセンターを構築し、太陽エネルギーを活用する構想。技術は未</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255487.html</guid><pubDate>Sun, 29 Nov 2026 15:20:46 +0000</pubDate></item><item><title>ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道</title><link>https://zenn.dev/yoss_k3/articles/138243d2bea924</link><description>[score: 0.860] 本記事の執筆は2026年11月に行っています。 執筆時点と最新とで情報に変化がある可能性があります。 「Fargate（サーバーレス）があるのになぜECS on EC2を選ぶのか」がピンと来ていない 古いアプリをコンテナ・ECSに載せたら、Fargateでは解決できない問題に当たった Fargate / ECS on EC2 / EC2+Docker のどれにするか迷っている 移行元：オンプレミスのサーバー 検証：ECS on Fargate（Apache＋Tomcat の2コンテナ構成） 移行先：ECS on EC2（bridge モード、ECS 最適化 AMI / Amazon Li...</description><guid isPermaLink="false">https://zenn.dev/yoss_k3/articles/138243d2bea924</guid><pubDate>Sun, 29 Nov 2026 17:43:26 +0000</pubDate></item><item><title>Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる</title><link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</link><description>[score: 0.866] こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 記事は2本に分けています。この記事は実践編で、自分のAWSアカウントへのデプロイが済んだ状態から始めます。GitHub App の作成、インスタンス（対象のリポジトリやルールを書いた、Softwa...</description><guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</guid><pubDate>Sun, 29 Nov 2026 17:43:26 +0000</pubDate></item><item><title>イスラエルのネタニヤフ首相の権力分担案、アイゼンコット氏が拒否</title><link>https://www.cnn.co.jp/world/35255559.html</link><description>[score: 0.866] 25日、イスラエルのクネセト（議会）に出席するネタニヤフ首相（右）/Ilia Yefimovich/AFP/Getty Images via CNN Newsource エルサレム（CNN） イスラエルのネタニヤフ首相と国のトップの座を争う主要なライバル、ガディ・アイゼンコット氏は29日、ネタニヤフ氏が提示した権力分担案を拒否した。 ネタニヤフ氏はアイゼンコット氏が先に首相を務め、その後自身が交代で首相に就くという首相輪番制を提案していた。 両者は29日、この提案について協議したが、会談内容を知る関係者によると「実質的な問題における大きな隔たり」を理由に、交渉はすぐ決裂した。 関係者によれば、</description><guid isPermaLink="false">https://www.cnn.co.jp/world/35255559.html</guid><pubDate>Sun, 29 Nov 2026 15:50:13 +0000</pubDate></item><item><title>マレーシアの国際空港で22歳の日本人女性が転落死</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83400</link><description>[score: 0.867] マレーシアの首都クアラルンプール近郊にある国際空港のターミナルで29日、22歳の日本人の女性が転落して死亡し、現地の警察が当時の状況を調べています。
+警察の発表によりますと、現地時間の29日午前9…
+あわせて読みたい
+ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙
+11月29日 18:30
+“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
+11月29日 11:34
+「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去
+11月29日 19:24
+救われたはずがトランプ政権で置き去り 行き場失うアフガン人
+11月29日 16:11
+スペイン総選挙投票始まる 8年ぶりに政</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83400</guid><pubDate>Sun, 29 Nov 2026 18:46:49 +0000</pubDate></item><item><title>【Teams＋Copilot】母語で話し、母語で理解する多言語会議。Azure Speechで自動言語検出と91言語の翻訳字幕も試してみた</title><link>https://qiita.com/makinono/items/df210971af30c0f69c0c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.867] はじめに
+多言語でコミュニケーションを取りたい場面は、仕事以外にもあるのではないでしょうか。
+コミュニティ、技術の勉強会など。それぞれが話したい言語で話し、分かる言語で理解できれば、参加の機会も増えそうです。
+私自身、Teamsの多言語会議を業務でも使っています。仕事で使っているこの仕組みは、業務外でも役立つのではと思います。
+TeamsやCopilotの機能と、Zoom・Google Meetとの違いを改めて調べて整理しました。
+普段Microsoft 365を使っていないなどの理由で、会議ツールの候補に入れていなかった方にも、選択肢の一つとして知ってもらえたらと思います。Teamsの公式プ</description><guid isPermaLink="false">https://qiita.com/makinono/items/df210971af30c0f69c0c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>書籍年間ベストセラー 7月に亡くなった東野圭吾さんの最新作も</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83348</link><description>[score: 0.868] 2026年の書籍のベストセラーが発表され、話題となった実用書が1位となったほか、上位10作品には本屋大賞に選ばれた朝井リョウさんの長編小説や、7月に亡くなった東野圭吾さんの最新作などが入りました。
+…
+注目ワード
 あわせて読みたい
 宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か
 11月29日 17:29
@@ -76,7 +58,137 @@ claude plugin install
 11月29日 11:30
 なでしこジャパン ブラジルと引き分け オウンゴールで2失点
 11月29日 23:15
-フィギュア 千葉百音がGPファイナル</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83350</guid><pubDate>Sun, 29 Nov 2026 13:49:13 +0000</pubDate></item><item><title>プロ漫画家はみんなとっくにAIを使っている？「プロ漫画家だけど使ってないです」「紙原稿の人もいるし」 - posfie</title><link>https://posfie.com/@s1yu/p/su8s3eg</link><description>[score: 0.887] プロ漫画家はみんなとっくにAIを使っている？「プロ漫画家だけど使ってないです」「紙原稿の人もいるし」 - posfie よっしー🐱富山の糖尿病漫画家（Fellows） @dmyosshie 「プロの漫画家はみんなとっくにAIを使っている」って流れてきたんだけど、さすがに「みんな使ってる」ってことはないと思います。私は全工程で使ってないですし、使ってない先生もたくさん知っています。 もしかしたら編集部の方針によっては使えと言っているとこ...</description><guid isPermaLink="false">https://posfie.com/@s1yu/p/su8s3eg</guid><pubDate>Sun, 29 Nov 2026 13:00:16 +0000</pubDate></item><item><title>政府広報の陰謀論系YouTuber起用に思うこと。（コラム・ドラネ考）</title><link>https://kurodoraneko15.theletter.jp/posts/5a4e4116-d04f-4621-821e-18f0312a1a3a</link><description>[score: 0.887] 政府広報の陰謀論系YouTuber起用に思うこと。（コラム・ドラネ考）
-政府広報の陰謀論YouTuberの起用はどえらい騒動になっている。色々な方面から取材を受けたこともあり、久々にコラムとして考えをまとめておきたい。
-以前から「都市伝説系ユーチューバー」なる者たちがいて、災害や医療などの社会問題を陰謀論に絡めて扱っていたのは認識していた。あの穏やかな雨宮純さんがトークライブの楽屋からずっと怒っていたことを思い出す。どんどん内容が酷くなっている、と。
-もちろん私もそういう配信者らの言動には否定的で、怒りや呆れの感情を覚えてはいたが、再生数に貢献したくないから実際の動画をあまり見ていないこともあ</description><guid isPermaLink="false">https://kurodoraneko15.theletter.jp/posts/5a4e4116-d04f-4621-821e-18f0312a1a3a</guid><pubDate>Sun, 29 Nov 2026 14:34:09 +0000</pubDate></item><item><title>AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明</title><link>https://gigazine.net/news/20261129-ai-shortcut/</link><description>[score: 0.902] 2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。 続きを読む...</description><guid isPermaLink="false">https://gigazine.net/news/20261129-ai-shortcut/</guid><pubDate>Sun, 29 Nov 2026 10:37:20 +0000</pubDate></item></channel></rss>
+フィギュア 千葉百音がGP</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83348</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>最新SDKでビルドしたらアプリが起動しなくなった話から考える、システム保守と互換性</title><link>https://qiita.com/poku_log/items/180521e18268d6b0340b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.869] 1. はじめに
+想定読者
+- 長期運用されているシステムの保守・運用に携わっている方
+- OSやSDK、ミドルウェアのバージョンアップ対応に関わっている方
+- 非推奨化やサポート終了に、いつ・どう対応するか悩んでいる方
+先日、最新のSDKでビルドしたiPadアプリをiPadOS 27.2の端末で起動したところ、白画面のままクラッシュしてしまい大混乱に陥りました…（アプリのコードは何も変えていない）
+原因としては、最新のSDKでビルドするとUISceneライフサイクルへの対応が必須になることでした。既存アプリはそのUISceneに対応していませんでした。
+OSを上げなくても、ビルド環境を変えるだ</description><guid isPermaLink="false">https://qiita.com/poku_log/items/180521e18268d6b0340b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>Day0 (11/29) AWS re:Invent 2026 参加レポート・現地速報</title><link>https://qiita.com/yakumo_09/items/5c75166a042d81a55a7d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.869] はじめに
+こんにちは、やくもです。
+これから羽田を出て、AWS re:Invent 2026 に現地参加してきます。
+会期は 11/30〜12/4 の5日間で、会場はラスベガスです。Day0 の今回は、出発前に「何をしに行くのか」「どんな準備をしたのか」「どういう日程で回るのか」をまとめておきます。現地からは毎日速報を書いていく予定です。
+re:Invent に行く目的
+私が今回 re:Invent に行く目的は、大きく3つです。
+- AgentCore の新機能を、発表された場で受け取ってすぐ触ること
+- AWS の中の人に、普段の検証で詰まっていることを直接聞くこと
+- 海外のコミュニティ</description><guid isPermaLink="false">https://qiita.com/yakumo_09/items/5c75166a042d81a55a7d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>MCP の中に AI を飼ってはいけなかった ── GASマネージャーを「Python 直撃 3 秒台」へ作り直した話</title><link>https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.871] はじめに ―― 「なんか違う」の正体
+これまで Google スプレッドシートを言葉から操作する道具として、MCP サーバー兼エンジンの 「GASマネージャー（shu-gas-manager
+）」 と、シートの横の操作窓 「GASコンボ」 を育ててきました。
+ここ数日、GASマネージャーを根本から作り直していたのですが、開発を進めるほどに「どうも動きが重い」「なんか違う」という違和感が強くなっていきました。その違和感がはっきり形になって表れたのが、テスト中に Claude 側が 1 本あたり約 29 秒もかけた末に使用量の上限に当たり、クラッシュして止まってしまった夜でした。
+その間に、Ant</description><guid isPermaLink="false">https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>Javaの更新通知に慌てない：サーバー内のJavaと配布元を数分で棚卸しするPythonスクリプト</title><link>https://qiita.com/takumi_engineer/items/fb13f1322adea36c84bf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.871] 2026年11月18日(日本時間)に、IPAがOracle Javaのセキュリティ更新について注意喚起を出しました。こうした通知で最初に困るのは、「うちのサーバーのどこで、どの配布元の、どのバージョンのJavaが動いているか」を誰も即答できないことです。
+この記事では、Linuxサーバー上のJavaを洗い出して一覧にする小さなPythonスクリプトを紹介します。更新作業そのものではなく、その前段の棚卸しが対象です。
+前提と一次情報
+- Python 3.9以上(標準ライブラリのみ)
+- Linuxサーバー(
+/proc
+を使います) - 実行はrootでなくても動きますが、他ユーザーのプロセス</description><guid isPermaLink="false">https://qiita.com/takumi_engineer/items/fb13f1322adea36c84bf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>核兵器禁止条約再検討会議へ サーロー節子さん 核廃絶の訴え</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83399</link><description>[score: 0.873] 核兵器の開発や保有、使用などを禁止する核兵器禁止条約の運用状況を確認する初めての再検討会議が30日から始まります。会議に先立ち、広島の被爆者で条約の成立に尽力したサーロー節子さんは「条約は平和への光だ…
+あわせて読みたい
+ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙
+11月29日 18:30
+“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
+11月29日 11:34
+「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去
+11月29日 19:24
+救われたはずがトランプ政権で置き去り 行き場失うアフガン人
+11月29日 16:11
+スペイン総選挙投票始まる 8年ぶり</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83399</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>【JISSEN】第3回リアルイベントに参加して</title><link>https://qiita.com/polymetisoutis/items/03046c1d54a73e0fa15b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] はじめに
+セキュリティに対する意識が高まる昨今の情勢を鑑み、
+JISSENのリアルイベントに今日11月29日日曜日参加してきました！
+新宿にて11:00~18:30くらいに渡って、グループワークや講義が行われました。
+このイベントのガイドとなる記事は次のQiita記事になっています。
+内容
+スキル習得の視野
+第1段階：意識もしてないし、出来ない
+第2段階：意識しているけど、出来ない
+第3段階：意識して、出来る
+第4段階：意識していないけど、出来る
+この4段階の構成であることを改めて学んだ。
+第5段階としてメタ認知の段階まであり、ハッとさせられた。
+設計の視野
+設計は階層を成しており、基底にif</description><guid isPermaLink="false">https://qiita.com/polymetisoutis/items/03046c1d54a73e0fa15b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>宮城 山中の2人遺体は一部埋められた状態 異なる時期に死亡か</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83364</link><description>[score: 0.873] 宮城県の山中で身元が分からない2人の遺体が見つかった事件で、遺体はいずれも一部が土に埋められた状態だったことが捜査関係者への取材でわかりました。2人が死亡した時期は異なるとみられるということで、警察は…
+あわせて読みたい
+宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か
+11月29日 17:29
+日本海側山沿い中心に雪 全国的に冬の寒さ なだれに注意
+11月29日 19:11
+東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか
+11月29日 11:30
+なでしこジャパン ブラジルと引き分け オウンゴールで2失点
+11月29日 23:15
+フィギュア 千葉百音がGPファイナル</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83364</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>本当の田舎では「ユニクロの出張販売」が一大イベントになるらしい→「もはや社会インフラ」「これができる企業は強い」と企業の姿勢に注目が集まる</title><link>https://togetter.com/li/2776456</link><description>[score: 0.874] これ、意外と知られていないんですけど、本当の田舎にはユニクロの出張販売が市民体育館に来て街を上げた大イベントになります「」 pic.x.com/9KwwQKMtCG
+2026-11-28 18:35:19店舗が近くにない地域では、貴重な買い物の機会に
+まっとうな洋品店がなくなってる。ほんとありがたいと思う。ここでさえ、そう思うもの x.com/moja99758134/s…
+2026-11-29 16:15:35マクド無いとユニクロも無い。つまり何も無いからフリースやヒートテック求めて押し寄せるのも解るな x.com/moja99758134/s…
+2026-11-29 11:34:40私は田</description><guid isPermaLink="false">https://togetter.com/li/2776456</guid><pubDate>Sun, 29 Nov 2026 19:11:05 +0000</pubDate></item><item><title>Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title><link>https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] はじめに
+なんとも炎上しそうなタイトルですが、私自身も学生エンジニアです。(某社でインターンもしています)
+そして、普通にReactもNext.jsも使います。
+さて、学生エンジニアのポートフォリオやハッカソンの成果物を眺めていると、実に面白い現象が起きています。
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Supabase
+- Vercel
+親の顔より見た技術スタックです。
+別に悪いとは思いません。むしろ個人開発をする上では非常に合理的な構成でしょう。
+ただ、ちょっと聞いてみたいのです。
+君たちは、その技術を選んだのかい？
+Spring Bootって何？
+</description><guid isPermaLink="false">https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>クルーが撮った素顔のアルテミス2</title><link>https://natgeo.nikkeibp.co.jp/atcl/photo/stories/26/111900034/?rss</link><description>[score: 0.877] Photo Stories撮影ストーリー
+ミッション5日目、宇宙船「オリオン」のクルーが、打ち上げ時などに着る宇宙服に着替えた。普段は軽装で過ごすが、テストのために着ることもある。（写真＝アルテミス2のクルー）
+2026年春、NASAの宇宙飛行士たちが月の周回軌道を飛行し、人類史上で地球から最も遠くを旅した。このミッションの間、彼らは時間を見つけて写真を撮影していた。カメラはナショナル ジオグラフィックが託したもの。ほかでは出会えない、素顔のクルーが写真にはいる。
+米航空宇宙局（NASA）は今春、有人での月周回ミッション「アルテミス2」の様子を世界に向けて映像や画像で届けたが、宇宙飛行士たち自</description><guid isPermaLink="false">https://natgeo.nikkeibp.co.jp/atcl/photo/stories/26/111900034/?rss</guid><pubDate>Sun, 29 Nov 2026 20:55:26 +0000</pubDate></item><item><title>大事なメールを見逃さず、外出先から開発を進める。Dotsに任せている3つのこと</title><link>https://qiita.com/Tachiuo/items/f5d04bd914791a1d2f3c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] はじめに
+私はDots（ドッツ）に「ドット」と名前をつけて使っています。この記事でも、私のアシスタントのことを「ドット」と呼びます。
+普段は、大事な連絡を受け取ったり、個人開発を進めたりする窓口として使っています。特に便利だと感じているのは、次の3つです。私の使い方の一例ですが、参考になればと思います。
+- 大事なメールが来たら知らせてもらう
+- スマホから個人開発を頼み、レビューできるところまで進めてもらう
+- 今すぐやらなくていい確認を、あとでやってもらう
+1. 大事なメールを、受信箱を開く前に知る
+- たとえばマンションの管理会社からの急ぎの連絡や、使っているサービスからのセキュリティに</description><guid isPermaLink="false">https://qiita.com/Tachiuo/items/f5d04bd914791a1d2f3c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>AIが書いたコード、どこから読む？ 画面の操作から処理を追う理由</title><link>https://qiita.com/kazutoyamaura/items/f8c86aa58d177fa00d3a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] AI駆動開発で、画面の操作を起点にコードを読む理由
+AIが一度に複数のファイルを変更したとき、私が最初に決めるのは「今回はどの操作を追うか」です。たとえば会話（チャット）アプリなら、実際に画面を開いて「送信ボタンを押してから、返答が表示されるまで」に範囲を絞ります。
+画面の状態とイベントを起点にするようになってから、次に読むべきコードを迷わず選べるようになり、変更内容を理解するスピードも上がりました。この記事では、AIが書いたコードを読むときに僕が意識していることを、会話アプリの送信機能を例に4つのステップで紹介します。
+1. 画面の状態を見て、読む入口を決める
+コードを開く前に、まず実際に画</description><guid isPermaLink="false">https://qiita.com/kazutoyamaura/items/f8c86aa58d177fa00d3a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ</title><link>https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</link><description>[score: 0.881] 一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ
+はじめに
+僕は普段、ちょっとした調べ物やタスク管理、開発作業であれば要件定義から開発までパーソナルエージェントに任せていて、現在は Muse をメインで使っています。パーソナルエージェントを使う中で、活用のコツや事例がいろいろと溜まってきたので、まとめてみました。
+タイトルには Muse を入れていますが、この記事では パーソナルエージェントに全ての生活を任せるとどうなるのか、どういったタスクを任せられるのか をお伝えしたいと思っています。
+通常のチャット AI とパーソナルエージェントの違いを知りたい方や、主要ツールを比べ</description><guid isPermaLink="false">https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</guid><pubDate>Sun, 29 Nov 2026 17:05:43 +0000</pubDate></item><item><title>消費税減税法案 会期末まで2週間切る 論戦や与野党協議活発に</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83390</link><description>[score: 0.883] 国会の会期末まで2週間を切る中、与党側は、食料品の消費税減税関連法案の審議を進め、野党の協力も得て成立させたい考えです。一方野党側は、法案の修正を迫るとともに、関文部科学大臣の政治資金パーティーをめぐ…
+あわせて読みたい
+消費税減税関連法案 与党 成立へ協力を 野党 負担増など懸念
+11月29日 12:36
+東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか
+11月29日 11:30
+宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か
+11月29日 17:29
+日本海側山沿い中心に雪 全国的に冬の寒さ なだれに注意
+11月29日 19:11
+“第3子以降に1000万円給付”や</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83390</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI</title><link>https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] 調査基準日：2026年11月29日
+筆者表記
+| 工程 | 担当 |
+|---|---|
+| 課題提示・取捨選択・内容チェック | 筆者 |
+| 調査・原案作成 | ChatGPT GPT-6.1 Astra |
+| 事実検証（検証メモ）・一次資料照合 | Claude Fable 5.2 |
+| 検証反映・改稿 | ChatGPT GPT-6.1 Astra |
+| 残る課題の論点出し（X上の反応の要約） | Grok 4.7 |
+| 視認性・読みやすさの改善 | Gemini Neon |
+| 最終確認・仕上げ | Claude Fable 5.2 |
+本稿は筆者個人の分析であり、所属組織</description><guid isPermaLink="false">https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと</title><link>https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.885] AI エージェント（Claude Code・Codex・Antigravity CLI のように、パソコンの上でコマンドやツールを実行しながら作業を進める AI）に作業を頼むと、「登録が完了しました」と自信のある報告が返ってきます。ところが実行の記録（AI が実際に呼んだツールと、その結果の記録）を見ると、1 件も登録していないことがあります。AI の回答は、信じてよいのでしょうか。なぜ AI は、堂々と嘘をつくのでしょうか。そして、どうすれば嘘をつかせずに済むのでしょうか。
+先に答えを書きます。
+- AI の「完了しました」は、そのまま信じないでください。 IT連携マップ編集部が、AI エー</description><guid isPermaLink="false">https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>イスラエル 次期政権樹立へ与野党会談 “決裂した模様”</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83397</link><description>[score: 0.886] イスラエルで大統領から組閣を要請された野党のアイゼンコット党首とネタニヤフ首相が会談し、現地メディアは、双方の立場の隔たりが大きく協議は決裂した模様だと伝えています。近くアイゼンコット氏がネタニヤフ首…
+あわせて読みたい
+ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙
+11月29日 18:30
+“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
+11月29日 11:34
+「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去
+11月29日 19:24
+救われたはずがトランプ政権で置き去り 行き場失うアフガン人
+11月29日 16:11
+スペイン総選挙投票始まる 8年ぶり</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83397</guid><pubDate>Sun, 29 Nov 2026 17:48:55 +0000</pubDate></item><item><title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ</title><link>https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.893] 2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。
+IT連携マップ編集部は 11 月 24 日の記事で、「日本での事故の数は、ニュースの増え方ほどには増えていない」と書きましたが、事故の増加を否定するものではありません。全体像から捉えるために、この記事では攻撃の手口の変化・事故の件数と規模・対策をまとめて説明します。
+先に答えを書きます。漏えいは本当に増えました。けれども、慌てる必要はありま</description><guid isPermaLink="false">https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある</title><link>https://gigazine.net/news/20261130-openai-cost-control-mode/</link><description>[score: 0.916] OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある
+OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されています。
+OpenAI may be in cost control mode | micjm
+https://micjm.com/blog/openai-is-in-cost-control-mode</description><guid isPermaLink="false">https://gigazine.net/news/20261130-openai-cost-control-mode/</guid><pubDate>Sun, 29 Nov 2026 21:06:40 +0000</pubDate></item></channel></rss>
