@@ -1,194 +1,95 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 29 Nov 2026 21:08:51 +0000</lastBuildDate><item><title>Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装</title><link>https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.857] 全文検索の権限制御では、検索クエリに権限フィルタを入れるだけでは足りません。権限だけが変わった文書がインデックスに反映されないと、外したはずのユーザーに文書が見え続けます。この記事では、Django と Elasticsearch の構成で、権限変更を部分更新で確実に反映する実装と、その確認方法を示します。
-前提
-- Python 3.11 以降、Django 5 系
-- elasticsearch-py（Elasticsearch 8 系のクライアント）
-- インデックス
-documents
-に、keyword 型のallowed_groups
-がある - 権限の正本は PostgreSQL</description><guid isPermaLink="false">https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>人生を立て直すために最初にやるべきこと - 予防保守ラボ</title><link>https://mk01.hatenadiary.com/entry/2026/11/29/052215</link><description>[score: 0.858] 人生が上手くいかない時、多くの人は「もっと頑張ろう」と考えます。
-しかし、人生を立て直すために本当に必要なのは、無理な努力ではありません。
-私自身の経験から言えば、人生を立て直すために最初にやるべきことは、「問題を増やさないこと」です。
-人生は一発逆転では変わらない
-人生に行き詰まると、大きな成功や劇的な変化を求めたくなります。
-転職をする。
-資格を取る。
-副業を始める。
-人脈を広げる。
-もちろん、それらが必要な場合もあります。
-しかし、多くの場合は大きな挑戦の前に、まず目の前の問題を減らす方が先です。
-穴の空いたバケツに水を注いでも、水はどんどん漏れていきます。
-人生も同じです。
-収入を増や</description><guid isPermaLink="false">https://mk01.hatenadiary.com/entry/2026/11/29/052215</guid><pubDate>Sun, 29 Nov 2026 17:09:27 +0000</pubDate></item><item><title>｢もう管理職はいらない｣　震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/</link><description>[score: 0.859] ｢もう管理職はいらない｣ 震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞 人工知能（AI）が経験の少ない若者の職を奪うと言われてきた。実際には若者だけでなく、経営陣と現場をつなぐ管理職の役割もAIが担おうとしている。米テック企業トップからは「管理職はいらない」との発言が飛び... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD AIによる雇用への影響が若手社員だけでなく中間管理職にも拡大。経営陣と現場をつなぐ役割をAIが担い、管理職の削減や組織のフラット化が進む。シリコンバレー発の組織構造の変化。</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/</guid><pubDate>Sun, 29 Nov 2026 15:20:46 +0000</pubDate></item><item><title>スペイン総選挙投票始まる 8年ぶりに政権交代の可能性</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83345</link><description>[score: 0.859] スペインでは、高騰する住宅価格への対応などを争点に、総選挙の投票が始まりました。事前の世論調査では、中道右派の野党、国民党が極右政党とあわせて過半数を確保し、8年ぶりに政権が交代する可能性が指摘されて…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Mon, 30 Nov 2026 02:22:07 +0000</lastBuildDate><item><title>「日経ID」ユーザー情報539万件流出　「KARTE」への不正アクセスで</title><link>https://www.itmedia.co.jp/news/article/2611/30/2000003539/</link><description>[score: 0.871] 「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで
+日本経済新聞社は11月27日、マーケティングに利用しているプレイドのCXサービス「KARTE」（カルテ）が不正アクセスを受けた問題で、日経の会員制サービス「日経ID」利用者の個人情報539万9986件が外部に漏えいしたことを確認したと発表した。
+対象は、日経電子版の有料会員と無料会員に加え、新聞宅配や専門メディアの購読で日経IDを登録している人。性別、生年月と、別の文字列に変換したメールアドレス・電話番号が漏えいしたという。
+また、71件には、単体では個人を特定できない識別子が含まれていた他、日経のサービスを案内するサイ</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2611/30/2000003539/</guid><pubDate>Mon, 30 Nov 2026 00:06:24 +0000</pubDate></item><item><title>XREAL AURAレビュー：VRヘッドセットより格段に快適なXRグラス。惜しいのは操作性</title><link>https://wired.jp/review/xreal-aura/</link><description>[score: 0.871] 総合評価：6/10
+スマートグラスメーカーのXREALが、同社の集大成となる製品「XREAL AURA」を発売した。グーグルのAndroid XRプラットフォームで動作する、1,279ドル（日本では22万9,800円から）のXR（クロスリアリティ）グラスだ。AURAは装着者の視界にバーチャルスクリーンを投影できるほか、物理世界で使える拡張現実（AR）の要素も備えている。
+AURAが登場したのは、グーグルとサムスンがメガネメーカーのWarby Parker、Gentle Monsterと組んで開発したAndroid XRグラスの第1弾が登場する直前のことだ。これらのデバイスが真正面から狙っている</description><guid isPermaLink="false">https://wired.jp/review/xreal-aura/</guid><pubDate>Mon, 30 Nov 2026 00:44:54 +0000</pubDate></item><item><title>最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減</title><link>https://forbesjapan.com/articles/detail/109036?s=ns</link><description>[score: 0.872] ドナルド・トランプ大統領の一族が支援する暗号資産企業、ワールド・リバティー・ファイナンシャルが発行する暗号資産「WLFI」が急落した。米国時間2026年11月27日から29日にかけて、価値の50％超を失った。ワールド・リバティーの事業は、トランプの資産を数十億ドル（数千億円規模）増やす一因となっている。
+暗号資産WLFIは約2時間で価格が半分近くに
+WLFIは、ワールド・リバティーが提供するサービスの運営方針を決める際に、保有者が投票に使うトークンだ。暗号資産取引所バイナンスでは、2025年9月1日にWLFIの現物取引が始まった。
+11月27日夜から28日未明にかけて、WLFIの価格は約2時間</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109036?s=ns</guid><pubDate>Mon, 30 Nov 2026 00:02:20 +0000</pubDate></item><item><title>https://www.gsi.go.jp/denshi/denshi_faq.html?utm_source=chatgpt.com</title><link>https://www.gsi.go.jp/denshi/denshi_faq.html?utm_source=chatgpt.com</link><description>[score: 0.872] https://www.gsi.go.jp/denshi/denshi_faq.html?utm_source=chatgpt.com yuiseki</description><guid isPermaLink="false">https://www.gsi.go.jp/denshi/denshi_faq.html?utm_source=chatgpt.com</guid><pubDate>Mon, 30 Nov 2026 00:06:24 +0000</pubDate></item><item><title>店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった</title><link>https://togetter.com/li/2776710</link><description>[score: 0.872] 店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった 龍 @lIvIFq 店長がAIポップ好きすぎだからnanobanana2.1でちゃんとプロンプトギチギチにやったほうがいいですよってめっちゃ縛った1枚目とポン出しさせた2枚目を見せたんだけど「2枚目いいね〜！湯気あって👍」って返されて、なるほど、なるほど…ってなった pic.x.com/it5gsAr4dH 2026-11-29 23:13:54</description><guid isPermaLink="false">https://togetter.com/li/2776710</guid><pubDate>Mon, 30 Nov 2026 02:10:46 +0000</pubDate></item><item><title>知っているようで知らないオントロジー ～情報の意味とAIのつながり～</title><link>https://www.youtube.com/watch?v=eHq61Zv9B2U</link><description>[score: 0.873] 知っているようで知らないオントロジー ～情報の意味とAIのつながり～ ★目次 00:00:00 イントロ 00:00:03 オープニング 00:01:39 アジェンダ説明 00:02:55 オントロジーの実態って何？ 00:24:41 例を使ったオントロジーの書き方 00:39:57 オントロジーはどのように設計すれば良いのか 00:49:13 LLMとオントロジーを組み合わせる意味 00:55:09 オントロジーを使ったデモ 01:03:45 ま...</description><guid isPermaLink="false">https://www.youtube.com/watch?v=eHq61Zv9B2U</guid><pubDate>Mon, 30 Nov 2026 00:39:44 +0000</pubDate></item><item><title>首相会見の分析記事、公開停止　朝日新聞、専門家側に政治資金</title><link>https://www.47news.jp/15304630.html</link><description>[score: 0.873] 首相会見の分析記事、公開停止 朝日新聞、専門家側に政治資金
+2026年11月29日 21時20分
+朝日新聞社は29日、今年1月に配信した高市早苗首相の記者会見に関する記事の公開を停止したと発表した。スピーチの専門家として記事に登場する人物が代表取締役を務める企業に対し、昨年、高市氏側から政治資金の支払いがあったことが確認されたため。朝日新聞は「評価対象となる高市氏側との関係を示さないまま記事配信したことは不適切だったと判断した」としている。
+この企業はスピーチ指導などを手がける「カエカ」（東京）。朝日新聞によると、高市氏が衆院解散を表明した1月19日の会見について、代表取締役の女性に分析を依頼</description><guid isPermaLink="false">https://www.47news.jp/15304630.html</guid><pubDate>Sun, 29 Nov 2026 23:03:12 +0000</pubDate></item><item><title>AIによる人員削減の「罠」は、単なる雇用喪失にとどまらない</title><link>https://forbesjapan.com/articles/detail/109052?s=ns</link><description>[score: 0.873] 多くの組織がAIの導入を急ぐ一方で、経営陣は静かに人員の縮小に備えている。
+マッキンゼーの2026年グローバル調査によると、回答者の39%が翌年にAI関連の人員削減を見込んでいる。一方、チャレンジャー・グレイ・アンド・クリスマスの報告によれば、2026年9月までに発表された12万136件の削減計画において、すでに理由としてAIが挙げられている。経営陣は、AIを活用したオペレーティングモデルが「人間の能力はもはや不要である」と証明するよりも早いペースで、人員の削減を計画しているのだ。
+現在の軌道を考慮すると、筆者が「世界的なAIレイオフの罠」と呼ぶ状態に向かって突き進んでいると考えられる。
+この</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109052?s=ns</guid><pubDate>Mon, 30 Nov 2026 00:02:20 +0000</pubDate></item><item><title>スペースX、実態は宇宙より「設備貸し」　衛星通信でAI投資の資金捻出 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/</link><description>[score: 0.873] スペースX、実態は宇宙より「設備貸し」 衛星通信でAI投資の資金捻出 - 日本経済新聞 米スペースXが宇宙から人工知能（AI）の会社に変貌している。実態はAI計算設備を貸し出す「ネオクラウド」だ。データセンターへの重い先行投資を通信部門の稼ぎと社債による借金で支える。高成長の道筋を示せなければ、株価は米テスラ統合の「秘策」頼みとなる。AI半導体を載せた人工衛星100万基の配備を認める――。スペ...</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/</guid><pubDate>Sun, 29 Nov 2026 23:47:44 +0000</pubDate></item><item><title>企業全体で「AIのオーケストレーション」に取り組むべき理由</title><link>https://forbesjapan.com/articles/detail/109061?s=ns</link><description>[score: 0.874] AIツールの購入は容易だ。課題が生じれば製品を試用し、契約を締結する。因果関係は明確だ。これで完了、そう思ってはいないだろうか。
+ウォール・ストリート・ジャーナル・インテリジェンスとコード・アンド・セオリー（Code and Theory）の新たな調査結果によれば、企業が平均183個ものAIツールを運用するに至った背景には、まさにこのマインドセットがある。
+売上高5億ドル（約798億円）以上の企業のCMO（最高マーケティング責任者）、CTO（最高技術責任者）、CEO（最高経営責任者）801名を対象とした調査では、13%が少なくとも500個のツールを導入していると回答した。
+これがなぜ問題なのか</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109061?s=ns</guid><pubDate>Mon, 30 Nov 2026 00:33:52 +0000</pubDate></item><item><title>契約は簡単、解約は複雑　ダークパターン対策に期待すること</title><link>https://www.watch.impress.co.jp/docs/topic/watchplus/2159685.html</link><description>[score: 0.874] Watch+
+契約は簡単、解約は複雑 ダークパターン対策に期待すること
+2026年11月30日 09:00
+Impress Watchシリーズの会員限定記事です。記事を全文読むには会員登録をお願いします(無料)。登録はこちらから。
+ダークパターンによる消費者被害は、国内で年間約2.4兆～3.2兆円に上ると推計されています。26日に行なわれたダークパターン対策協会の記者会見では、被害の削減に向けた行政や業界団体、企業の取り組みが紹介されました。
+行政による規制や消費者への啓発に加え、企業が自主的にサービスの改善に取り組む動きが広がっていることは、歓迎すべき変化だと思います。消費者保護という共通の</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/topic/watchplus/2159685.html</guid><pubDate>Mon, 30 Nov 2026 00:03:51 +0000</pubDate></item><item><title>テスラのAIは何を見ているのか？【第2部】RTX 4060で8Bも重いのに、なぜ3Bで走れるのか｜ishizakahiroshi</title><link>https://note.com/ishizakahiroshi/n/n1b9a2a1755f2</link><description>[score: 0.874] テスラのAIは何を見ているのか？【第2部】RTX 4060で8Bも重いのに、なぜ3Bで走れるのか
+先に、結論を3行で書きます。
+・テスラの運転行動モデル約3Bと、Reality Viewの表示用モデル約1Bは、別々の仕事をするものです。
+・RTX 4060で動かした8Bの言語モデルとは、入力・出力・使うメモリ・専用ハードウェアが違い、Bの大小だけでは比べられません。
+・8フレーム÷36fpsの約0.22秒は動画の時間幅であって、実際の運転判断や画面表示の遅延を証明する数字ではありません。
+時間に合わせて、読み方を選べます。
+・少し忙しい人向け：5分で読める要約版（個人サイト）
+・ラジオで聞きた</description><guid isPermaLink="false">https://note.com/ishizakahiroshi/n/n1b9a2a1755f2</guid><pubDate>Mon, 30 Nov 2026 02:02:54 +0000</pubDate></item><item><title>スペースX “イランが攻撃に「スターリンク」利用”報道を否定</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83421</link><description>[score: 0.876] アメリカの宇宙開発企業スペースXは、自社の人工衛星を使ったインターネット接続サービスがイランの攻撃に利用されていたと報じられたことについて「明らかに事実ではない」と否定しました。
+有力紙ワシントン…
 あわせて読みたい
-欧州の行方占うスペイン総選挙
-11月27日 15:27
-スペイン 高速列車の事故から1か月 現場近くで花をたむけ追悼
-11月29日 8:31
+“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
+11月29日 11:34
 核兵器禁止条約 30日から初の再検討会議 国連本部で開催
 11月29日 16:13
-“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
-11月29日 11:34
-ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く
-11月29日 8:</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83345</guid><pubDate>Sun, 29 Nov 2026 16:52:20 +0000</pubDate></item><item><title>米、スペースXに衛星100万基の配備承認　宇宙にAIデータセンター構築へ</title><link>https://www.cnn.co.jp/usa/35255487.html</link><description>[score: 0.860] 米、スペースXに衛星100万基の配備承認 宇宙にAIデータセンター構築へ フロリダ州にあるNASAケネディ宇宙センターから、衛星機器を搭載したスペースXのロケット「ファルコンヘビー」が打ち上げられる様子＝2024年6月25日/Miguel J. Rodriguez Carrillo/AFP/Getty Images （CNN） 米連... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD 米FCCがSpaceXの衛星100万基の配備を承認。衛星コンステレーション「Starmind」で宇宙AIデータセンターを構築し、太陽エネルギーを活用する構想。技術は未</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255487.html</guid><pubDate>Sun, 29 Nov 2026 15:20:46 +0000</pubDate></item><item><title>ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道</title><link>https://zenn.dev/yoss_k3/articles/138243d2bea924</link><description>[score: 0.860] 本記事の執筆は2026年11月に行っています。 執筆時点と最新とで情報に変化がある可能性があります。 「Fargate（サーバーレス）があるのになぜECS on EC2を選ぶのか」がピンと来ていない 古いアプリをコンテナ・ECSに載せたら、Fargateでは解決できない問題に当たった Fargate / ECS on EC2 / EC2+Docker のどれにするか迷っている 移行元：オンプレミスのサーバー 検証：ECS on Fargate（Apache＋Tomcat の2コンテナ構成） 移行先：ECS on EC2（bridge モード、ECS 最適化 AMI / Amazon Li...</description><guid isPermaLink="false">https://zenn.dev/yoss_k3/articles/138243d2bea924</guid><pubDate>Sun, 29 Nov 2026 17:43:26 +0000</pubDate></item><item><title>Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる</title><link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</link><description>[score: 0.866] こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 記事は2本に分けています。この記事は実践編で、自分のAWSアカウントへのデプロイが済んだ状態から始めます。GitHub App の作成、インスタンス（対象のリポジトリやルールを書いた、Softwa...</description><guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</guid><pubDate>Sun, 29 Nov 2026 17:43:26 +0000</pubDate></item><item><title>イスラエルのネタニヤフ首相の権力分担案、アイゼンコット氏が拒否</title><link>https://www.cnn.co.jp/world/35255559.html</link><description>[score: 0.866] 25日、イスラエルのクネセト（議会）に出席するネタニヤフ首相（右）/Ilia Yefimovich/AFP/Getty Images via CNN Newsource エルサレム（CNN） イスラエルのネタニヤフ首相と国のトップの座を争う主要なライバル、ガディ・アイゼンコット氏は29日、ネタニヤフ氏が提示した権力分担案を拒否した。 ネタニヤフ氏はアイゼンコット氏が先に首相を務め、その後自身が交代で首相に就くという首相輪番制を提案していた。 両者は29日、この提案について協議したが、会談内容を知る関係者によると「実質的な問題における大きな隔たり」を理由に、交渉はすぐ決裂した。 関係者によれば、</description><guid isPermaLink="false">https://www.cnn.co.jp/world/35255559.html</guid><pubDate>Sun, 29 Nov 2026 15:50:13 +0000</pubDate></item><item><title>マレーシアの国際空港で22歳の日本人女性が転落死</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83400</link><description>[score: 0.867] マレーシアの首都クアラルンプール近郊にある国際空港のターミナルで29日、22歳の日本人の女性が転落して死亡し、現地の警察が当時の状況を調べています。
-警察の発表によりますと、現地時間の29日午前9…
+マレーシアの国際空港で22歳の日本人女性が転落死
+11月30日 7:33
+イスラエル 次期政権樹立へ与野党会談 “決裂した模様”
+11月30日 5:52
+ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83421</guid><pubDate>Mon, 30 Nov 2026 01:04:29 +0000</pubDate></item><item><title>[LLMの仕組みから理解する] Strands Decider はどう動いているのか</title><link>https://zenn.dev/aws_japan/articles/strands-decider-how-it-works</link><description>[score: 0.877] Jev を代表として決定モデルが登場し、最近では本番システムの中に組み込まれているとの話題も耳にするようになりました。System One とも呼ばれるこのモデルは、判断したい文章と選択肢を渡すとどの選択肢がどれだけの確率かを返します。 Strands Decider は、AWS がオープンソースで公開しているエージェントの SDK である Strands Agents の実験プロジェクト群 strands-labs から 2026 年 10 月に公開された決定モデルです。問い合わせの振り分け、ツール呼び出しの可否、yes/no の判定、順序のある尺度での採点のような、エージェントの中で...</description><guid isPermaLink="false">https://zenn.dev/aws_japan/articles/strands-decider-how-it-works</guid><pubDate>Mon, 30 Nov 2026 01:44:03 +0000</pubDate></item><item><title>AIと人間の能力：内部からの警鐘がHRリーダーに突きつける課題</title><link>https://forbesjapan.com/articles/detail/109048?s=ns</link><description>[score: 0.878] 職場におけるAI活用の話題が出るとき——私の支援案件のほぼすべてで話題に上るが——私はテクノロジーそのものから議論を始めることはしない。リーダーたちに2つの根本的な問いを提示する。「AI活用における成功の定義が明確になされているか？」そして「その成果に対して最終的な責任を負う人物が明確になっているか？」という問いだ。AIの価値やリスク、監視体制に対する懸念が高まるなか、これらの問いは特に重要性を増している。
+HR（人事部門）はAIを巡る議論に参画しなければならない
+2026年9月、アンソロピック（Anthropic）の研究者が、人間には制御不可能になる可能性のあるシステムに向けて業界が突き進ん</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109048?s=ns</guid><pubDate>Sun, 29 Nov 2026 23:08:45 +0000</pubDate></item><item><title>デジタルPRで第三者情報の面をとるアプローチ、2つの真実と1つのうそ</title><link>https://webtan.impress.co.jp/e/2026/11/30/53633</link><description>[score: 0.878] デジタルPRで第三者情報の面をとるアプローチ、2つの真実と1つのうそ yasuda 2026年11月30日 Moz - SEOとインバウンドマーケティングの実践情報 シェア ポスト はてブ Bluesky 優先するニュース提供元に追加 デジタルPRに関して、一般的に言われていることを次に並べる。2つが真実で、1つが間違っている。どれが間違っているか、わかるだろうか？ デジタルPRは、単に有名メディアからリンクを獲得することだけではない。 キャンペーンは失敗することもある。 実施するにはエージェンシー（代理店）や外部の専門家が必要だ。 最後の項目がうそだ。 そもそも、デジタルPRを進めようとする</description><guid isPermaLink="false">https://webtan.impress.co.jp/e/2026/11/30/53633</guid><pubDate>Sun, 29 Nov 2026 22:53:01 +0000</pubDate></item><item><title>生成AI専門企業「Sakana AI」 早ければ来年の上場目指す</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83362</link><description>[score: 0.878] スタートアップ企業の「Sakana AI」の伊藤錬社長がNHKのインタビューに応じ、株式の上場に向けた準備を進めていることを明らかにしました。生成AIを専門に手がける企業の上場は国内で初めてになるとみ…
 あわせて読みたい
-ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙
-11月29日 18:30
-“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
-11月29日 11:34
-「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去
-11月29日 19:24
-救われたはずがトランプ政権で置き去り 行き場失うアフガン人
-11月29日 16:11
-スペイン総選挙投票始まる 8年ぶりに政</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83400</guid><pubDate>Sun, 29 Nov 2026 18:46:49 +0000</pubDate></item><item><title>【Teams＋Copilot】母語で話し、母語で理解する多言語会議。Azure Speechで自動言語検出と91言語の翻訳字幕も試してみた</title><link>https://qiita.com/makinono/items/df210971af30c0f69c0c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.867] はじめに
-多言語でコミュニケーションを取りたい場面は、仕事以外にもあるのではないでしょうか。
-コミュニティ、技術の勉強会など。それぞれが話したい言語で話し、分かる言語で理解できれば、参加の機会も増えそうです。
-私自身、Teamsの多言語会議を業務でも使っています。仕事で使っているこの仕組みは、業務外でも役立つのではと思います。
-TeamsやCopilotの機能と、Zoom・Google Meetとの違いを改めて調べて整理しました。
-普段Microsoft 365を使っていないなどの理由で、会議ツールの候補に入れていなかった方にも、選択肢の一つとして知ってもらえたらと思います。Teamsの公式プ</description><guid isPermaLink="false">https://qiita.com/makinono/items/df210971af30c0f69c0c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>書籍年間ベストセラー 7月に亡くなった東野圭吾さんの最新作も</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83348</link><description>[score: 0.868] 2026年の書籍のベストセラーが発表され、話題となった実用書が1位となったほか、上位10作品には本屋大賞に選ばれた朝井リョウさんの長編小説や、7月に亡くなった東野圭吾さんの最新作などが入りました。
-…
-注目ワード
-あわせて読みたい
-宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か
-11月29日 17:29
-日本海側山沿い中心に雪 全国的に冬の寒さ なだれに注意
-11月29日 19:11
-東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか
-11月29日 11:30
-なでしこジャパン ブラジルと引き分け オウンゴールで2失点
-11月29日 23:15
-フィギュア 千葉百音がGP</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83348</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>最新SDKでビルドしたらアプリが起動しなくなった話から考える、システム保守と互換性</title><link>https://qiita.com/poku_log/items/180521e18268d6b0340b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.869] 1. はじめに
-想定読者
-- 長期運用されているシステムの保守・運用に携わっている方
-- OSやSDK、ミドルウェアのバージョンアップ対応に関わっている方
-- 非推奨化やサポート終了に、いつ・どう対応するか悩んでいる方
-先日、最新のSDKでビルドしたiPadアプリをiPadOS 27.2の端末で起動したところ、白画面のままクラッシュしてしまい大混乱に陥りました…（アプリのコードは何も変えていない）
-原因としては、最新のSDKでビルドするとUISceneライフサイクルへの対応が必須になることでした。既存アプリはそのUISceneに対応していませんでした。
-OSを上げなくても、ビルド環境を変えるだ</description><guid isPermaLink="false">https://qiita.com/poku_log/items/180521e18268d6b0340b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>Day0 (11/29) AWS re:Invent 2026 参加レポート・現地速報</title><link>https://qiita.com/yakumo_09/items/5c75166a042d81a55a7d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.869] はじめに
-こんにちは、やくもです。
-これから羽田を出て、AWS re:Invent 2026 に現地参加してきます。
-会期は 11/30〜12/4 の5日間で、会場はラスベガスです。Day0 の今回は、出発前に「何をしに行くのか」「どんな準備をしたのか」「どういう日程で回るのか」をまとめておきます。現地からは毎日速報を書いていく予定です。
-re:Invent に行く目的
-私が今回 re:Invent に行く目的は、大きく3つです。
-- AgentCore の新機能を、発表された場で受け取ってすぐ触ること
-- AWS の中の人に、普段の検証で詰まっていることを直接聞くこと
-- 海外のコミュニティ</description><guid isPermaLink="false">https://qiita.com/yakumo_09/items/5c75166a042d81a55a7d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>MCP の中に AI を飼ってはいけなかった ── GASマネージャーを「Python 直撃 3 秒台」へ作り直した話</title><link>https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.871] はじめに ―― 「なんか違う」の正体
-これまで Google スプレッドシートを言葉から操作する道具として、MCP サーバー兼エンジンの 「GASマネージャー（shu-gas-manager
-）」 と、シートの横の操作窓 「GASコンボ」 を育ててきました。
-ここ数日、GASマネージャーを根本から作り直していたのですが、開発を進めるほどに「どうも動きが重い」「なんか違う」という違和感が強くなっていきました。その違和感がはっきり形になって表れたのが、テスト中に Claude 側が 1 本あたり約 29 秒もかけた末に使用量の上限に当たり、クラッシュして止まってしまった夜でした。
-その間に、Ant</description><guid isPermaLink="false">https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>Javaの更新通知に慌てない：サーバー内のJavaと配布元を数分で棚卸しするPythonスクリプト</title><link>https://qiita.com/takumi_engineer/items/fb13f1322adea36c84bf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.871] 2026年11月18日(日本時間)に、IPAがOracle Javaのセキュリティ更新について注意喚起を出しました。こうした通知で最初に困るのは、「うちのサーバーのどこで、どの配布元の、どのバージョンのJavaが動いているか」を誰も即答できないことです。
-この記事では、Linuxサーバー上のJavaを洗い出して一覧にする小さなPythonスクリプトを紹介します。更新作業そのものではなく、その前段の棚卸しが対象です。
-前提と一次情報
-- Python 3.9以上(標準ライブラリのみ)
-- Linuxサーバー(
-/proc
-を使います) - 実行はrootでなくても動きますが、他ユーザーのプロセス</description><guid isPermaLink="false">https://qiita.com/takumi_engineer/items/fb13f1322adea36c84bf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>核兵器禁止条約再検討会議へ サーロー節子さん 核廃絶の訴え</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83399</link><description>[score: 0.873] 核兵器の開発や保有、使用などを禁止する核兵器禁止条約の運用状況を確認する初めての再検討会議が30日から始まります。会議に先立ち、広島の被爆者で条約の成立に尽力したサーロー節子さんは「条約は平和への光だ…
-あわせて読みたい
-ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙
-11月29日 18:30
-“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
-11月29日 11:34
-「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去
-11月29日 19:24
-救われたはずがトランプ政権で置き去り 行き場失うアフガン人
-11月29日 16:11
-スペイン総選挙投票始まる 8年ぶり</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83399</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>【JISSEN】第3回リアルイベントに参加して</title><link>https://qiita.com/polymetisoutis/items/03046c1d54a73e0fa15b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] はじめに
-セキュリティに対する意識が高まる昨今の情勢を鑑み、
-JISSENのリアルイベントに今日11月29日日曜日参加してきました！
-新宿にて11:00~18:30くらいに渡って、グループワークや講義が行われました。
-このイベントのガイドとなる記事は次のQiita記事になっています。
-内容
-スキル習得の視野
-第1段階：意識もしてないし、出来ない
-第2段階：意識しているけど、出来ない
-第3段階：意識して、出来る
-第4段階：意識していないけど、出来る
-この4段階の構成であることを改めて学んだ。
-第5段階としてメタ認知の段階まであり、ハッとさせられた。
-設計の視野
-設計は階層を成しており、基底にif</description><guid isPermaLink="false">https://qiita.com/polymetisoutis/items/03046c1d54a73e0fa15b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>宮城 山中の2人遺体は一部埋められた状態 異なる時期に死亡か</title><link>https://news.web.nhk/newsweb/na/nd-20261129de83364</link><description>[score: 0.873] 宮城県の山中で身元が分からない2人の遺体が見つかった事件で、遺体はいずれも一部が土に埋められた状態だったことが捜査関係者への取材でわかりました。2人が死亡した時期は異なるとみられるということで、警察は…
-あわせて読みたい
-宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か
-11月29日 17:29
-日本海側山沿い中心に雪 全国的に冬の寒さ なだれに注意
-11月29日 19:11
-東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか
-11月29日 11:30
-なでしこジャパン ブラジルと引き分け オウンゴールで2失点
-11月29日 23:15
-フィギュア 千葉百音がGPファイナル</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83364</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>本当の田舎では「ユニクロの出張販売」が一大イベントになるらしい→「もはや社会インフラ」「これができる企業は強い」と企業の姿勢に注目が集まる</title><link>https://togetter.com/li/2776456</link><description>[score: 0.874] これ、意外と知られていないんですけど、本当の田舎にはユニクロの出張販売が市民体育館に来て街を上げた大イベントになります「」 pic.x.com/9KwwQKMtCG
-2026-11-28 18:35:19店舗が近くにない地域では、貴重な買い物の機会に
-まっとうな洋品店がなくなってる。ほんとありがたいと思う。ここでさえ、そう思うもの x.com/moja99758134/s…
-2026-11-29 16:15:35マクド無いとユニクロも無い。つまり何も無いからフリースやヒートテック求めて押し寄せるのも解るな x.com/moja99758134/s…
-2026-11-29 11:34:40私は田</description><guid isPermaLink="false">https://togetter.com/li/2776456</guid><pubDate>Sun, 29 Nov 2026 19:11:05 +0000</pubDate></item><item><title>Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title><link>https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] はじめに
-なんとも炎上しそうなタイトルですが、私自身も学生エンジニアです。(某社でインターンもしています)
-そして、普通にReactもNext.jsも使います。
-さて、学生エンジニアのポートフォリオやハッカソンの成果物を眺めていると、実に面白い現象が起きています。
-- Next.js
-- TypeScript
-- Tailwind CSS
-- Supabase
-- Vercel
-親の顔より見た技術スタックです。
-別に悪いとは思いません。むしろ個人開発をする上では非常に合理的な構成でしょう。
-ただ、ちょっと聞いてみたいのです。
-君たちは、その技術を選んだのかい？
-Spring Bootって何？
-</description><guid isPermaLink="false">https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>クルーが撮った素顔のアルテミス2</title><link>https://natgeo.nikkeibp.co.jp/atcl/photo/stories/26/111900034/?rss</link><description>[score: 0.877] Photo Stories撮影ストーリー
-ミッション5日目、宇宙船「オリオン」のクルーが、打ち上げ時などに着る宇宙服に着替えた。普段は軽装で過ごすが、テストのために着ることもある。（写真＝アルテミス2のクルー）
-2026年春、NASAの宇宙飛行士たちが月の周回軌道を飛行し、人類史上で地球から最も遠くを旅した。このミッションの間、彼らは時間を見つけて写真を撮影していた。カメラはナショナル ジオグラフィックが託したもの。ほかでは出会えない、素顔のクルーが写真にはいる。
-米航空宇宙局（NASA）は今春、有人での月周回ミッション「アルテミス2」の様子を世界に向けて映像や画像で届けたが、宇宙飛行士たち自</description><guid isPermaLink="false">https://natgeo.nikkeibp.co.jp/atcl/photo/stories/26/111900034/?rss</guid><pubDate>Sun, 29 Nov 2026 20:55:26 +0000</pubDate></item><item><title>大事なメールを見逃さず、外出先から開発を進める。Dotsに任せている3つのこと</title><link>https://qiita.com/Tachiuo/items/f5d04bd914791a1d2f3c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] はじめに
-私はDots（ドッツ）に「ドット」と名前をつけて使っています。この記事でも、私のアシスタントのことを「ドット」と呼びます。
-普段は、大事な連絡を受け取ったり、個人開発を進めたりする窓口として使っています。特に便利だと感じているのは、次の3つです。私の使い方の一例ですが、参考になればと思います。
-- 大事なメールが来たら知らせてもらう
-- スマホから個人開発を頼み、レビューできるところまで進めてもらう
-- 今すぐやらなくていい確認を、あとでやってもらう
-1. 大事なメールを、受信箱を開く前に知る
-- たとえばマンションの管理会社からの急ぎの連絡や、使っているサービスからのセキュリティに</description><guid isPermaLink="false">https://qiita.com/Tachiuo/items/f5d04bd914791a1d2f3c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>AIが書いたコード、どこから読む？ 画面の操作から処理を追う理由</title><link>https://qiita.com/kazutoyamaura/items/f8c86aa58d177fa00d3a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] AI駆動開発で、画面の操作を起点にコードを読む理由
-AIが一度に複数のファイルを変更したとき、私が最初に決めるのは「今回はどの操作を追うか」です。たとえば会話（チャット）アプリなら、実際に画面を開いて「送信ボタンを押してから、返答が表示されるまで」に範囲を絞ります。
-画面の状態とイベントを起点にするようになってから、次に読むべきコードを迷わず選べるようになり、変更内容を理解するスピードも上がりました。この記事では、AIが書いたコードを読むときに僕が意識していることを、会話アプリの送信機能を例に4つのステップで紹介します。
-1. 画面の状態を見て、読む入口を決める
-コードを開く前に、まず実際に画</description><guid isPermaLink="false">https://qiita.com/kazutoyamaura/items/f8c86aa58d177fa00d3a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ</title><link>https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</link><description>[score: 0.881] 一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ
-はじめに
-僕は普段、ちょっとした調べ物やタスク管理、開発作業であれば要件定義から開発までパーソナルエージェントに任せていて、現在は Muse をメインで使っています。パーソナルエージェントを使う中で、活用のコツや事例がいろいろと溜まってきたので、まとめてみました。
-タイトルには Muse を入れていますが、この記事では パーソナルエージェントに全ての生活を任せるとどうなるのか、どういったタスクを任せられるのか をお伝えしたいと思っています。
-通常のチャット AI とパーソナルエージェントの違いを知りたい方や、主要ツールを比べ</description><guid isPermaLink="false">https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</guid><pubDate>Sun, 29 Nov 2026 17:05:43 +0000</pubDate></item><item><title>消費税減税法案 会期末まで2週間切る 論戦や与野党協議活発に</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83390</link><description>[score: 0.883] 国会の会期末まで2週間を切る中、与党側は、食料品の消費税減税関連法案の審議を進め、野党の協力も得て成立させたい考えです。一方野党側は、法案の修正を迫るとともに、関文部科学大臣の政治資金パーティーをめぐ…
-あわせて読みたい
-消費税減税関連法案 与党 成立へ協力を 野党 負担増など懸念
-11月29日 12:36
+マレーシアの国際空港で22歳の日本人女性が転落死
+11月30日 7:33
 東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか
 11月29日 11:30
 宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か
 11月29日 17:29
-日本海側山沿い中心に雪 全国的に冬の寒さ なだれに注意
-11月29日 19:11
-“第3子以降に1000万円給付”や</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83390</guid><pubDate>Sun, 29 Nov 2026 20:37:48 +0000</pubDate></item><item><title>ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI</title><link>https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] 調査基準日：2026年11月29日
-筆者表記
-| 工程 | 担当 |
-|---|---|
-| 課題提示・取捨選択・内容チェック | 筆者 |
-| 調査・原案作成 | ChatGPT GPT-6.1 Astra |
-| 事実検証（検証メモ）・一次資料照合 | Claude Fable 5.2 |
-| 検証反映・改稿 | ChatGPT GPT-6.1 Astra |
-| 残る課題の論点出し（X上の反応の要約） | Grok 4.7 |
-| 視認性・読みやすさの改善 | Gemini Neon |
-| 最終確認・仕上げ | Claude Fable 5.2 |
-本稿は筆者個人の分析であり、所属組織</description><guid isPermaLink="false">https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと</title><link>https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.885] AI エージェント（Claude Code・Codex・Antigravity CLI のように、パソコンの上でコマンドやツールを実行しながら作業を進める AI）に作業を頼むと、「登録が完了しました」と自信のある報告が返ってきます。ところが実行の記録（AI が実際に呼んだツールと、その結果の記録）を見ると、1 件も登録していないことがあります。AI の回答は、信じてよいのでしょうか。なぜ AI は、堂々と嘘をつくのでしょうか。そして、どうすれば嘘をつかせずに済むのでしょうか。
-先に答えを書きます。
-- AI の「完了しました」は、そのまま信じないでください。 IT連携マップ編集部が、AI エー</description><guid isPermaLink="false">https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>イスラエル 次期政権樹立へ与野党会談 “決裂した模様”</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83397</link><description>[score: 0.886] イスラエルで大統領から組閣を要請された野党のアイゼンコット党首とネタニヤフ首相が会談し、現地メディアは、双方の立場の隔たりが大きく協議は決裂した模様だと伝えています。近くアイゼンコット氏がネタニヤフ首…
-あわせて読みたい
+秋篠宮さま 61歳の誕生日
+11月30日 6:32
+“第3子以降に1000万円給付”や“人口戦略庁”も 自民提言案
+11月29日 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261129de83362</guid><pubDate>Mon, 30 Nov 2026 00:33:40 +0000</pubDate></item><item><title>なぜ男性VTUBERはにじさんじ以外ろくに成功しなかったのか？ 「女性向けコンテンツは社会的価値がすでに承認されている属性をキャラに付与しないとなかなか売れない」</title><link>https://posfie.com/@golden_haniwa/p/Hy7ZzNd</link><description>[score: 0.879] なぜ男性VTUBERはにじさんじ以外ろくに成功しなかったのか？ 「女性向けコンテンツは社会的価値がすでに承認されている属性をキャラに付与しないとなかなか売れない」 おかさ゛き @USAGOROinUSA 企業男性Vtuber需要をにじさんじが独占みたいな話題を見たけどあれ、他の企業が駄目だったというよりV業界が想像する以上に"男性Vを見る層"が『にじさんじ』という有名な看板、もっと言うと『人気者』もしくは『人気者との関係性』でしか見てなかったという誤算が原因だと思うんだよな 2026-11...</description><guid isPermaLink="false">https://posfie.com/@golden_haniwa/p/Hy7ZzNd</guid><pubDate>Mon, 30 Nov 2026 01:52:30 +0000</pubDate></item><item><title>2027年の売上高予想は約22兆円、それでもアンソロピック株は買わない</title><link>https://forbesjapan.com/articles/detail/109038?s=ns</link><description>[score: 0.880] アンソロピック（Anthropic、ティッカーシンボル：ANT）は、米国時間2026年11月18日、IPO（新規株式公開）の公開価格を1株83ドルに設定した。当初は約9億8000万株のクラスA株式を募集・売り出し、同時に260億ドル（約4兆1600億円）の私募も実施した。
+11月20日には、引受証券会社に認められていた追加株式購入オプションが全額行使された。クラスA株式の販売数は計11億2700万株に増え、新株の発行、既存株の売り出し、私募を合わせたIPOの最終規模は約1195億ドル（約19兆1200億円）に達した。史上最大のIPOだ。
+上場後の終値は最高で97.17ドル、最低で81.91ドル</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109038?s=ns</guid><pubDate>Sun, 29 Nov 2026 23:08:45 +0000</pubDate></item><item><title>2027年、セキュリティとリスクのボラティリティはさらに高まる</title><link>https://forbesjapan.com/articles/detail/109062?s=ns</link><description>[score: 0.880] トレンドを観察することと予測を立てることには明確な違いがあるが、変動性（ボラティリティ）は長年にわたり我々の予測を繋ぐトレンドであり続けている。変化の急速なペース、それに伴う不確実性、そして次々と現れる進展が前よりも突飛になる傾向を考えると、12カ月という時間軸で予測を立てることは、誰かが読んだ時にはすでに過去のニュースのように思える予測と、現実からかけ離れた占いのような予言との間にある、絶妙な落としどころを見つける作業だ。2027年を乗り切るには、最先端テクノロジーが引き起こす問題と昔ながらの災難の両方に対処することが求められる。今後の指針を立てるのに役立つ、来年に向けた予測をいくつか紹介し</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109062?s=ns</guid><pubDate>Mon, 30 Nov 2026 00:33:52 +0000</pubDate></item><item><title>AI利用を禁止しているオープンソースプロジェクトがわかる「Open Source Says No」</title><link>https://gigazine.net/news/20261130-open-source-says-no/</link><description>[score: 0.881] AI利用を禁止しているオープンソースプロジェクトがわかる「Open Source Says No」
+AIがソフトウェア開発の助けになる事例がある一方で、低品質なコードが出力されるケースもあり、多くのユーザーが関与するオープンソースプロジェクトでは対応に苦労しているケースがあります。中にはAI利用を禁止しているプロジェクトもあり、「Open Source Says No」がAI禁止のオープンソースプロジェクトをまとめています。
+All projects · Open Source Says No
+https://osssaysno.com/all
+ソフトウェア開発の現場ではかなりAI活用が進んで</description><guid isPermaLink="false">https://gigazine.net/news/20261130-open-source-says-no/</guid><pubDate>Mon, 30 Nov 2026 01:04:04 +0000</pubDate></item><item><title>ThinkPadの会社という認識はもう「古い」、レノボがAIインフラで世界首位に迫る快進撃</title><link>https://forbesjapan.com/articles/detail/108896?s=ns</link><description>[score: 0.882] レノボが2005年にIBMのPC事業を買収して以来、私はレノボの動向を注視してきた。正直なところ、当時は同社がこの買収を成功させて事業を継続できるのか、かなり懐疑的だった。
+当時PC市場は競争が極めて激しく、デルやHP、エイサーがシェア争いを繰り広げていた。PCは利益率が低いコモディティビジネスとなっていたため、市場に新たな大手プレイヤーが必要なのか、私は疑問に思っていた。
+レノボが中国企業であることもこの買収に対する懐疑的な見方を強める要因だった。
+だが強力なリーダーシップやイノベーション、巧みなマーケティングを通じてレノボはPC事業を成長させ、その枠にとどまらず事業を拡大してきた。現在、同</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/108896?s=ns</guid><pubDate>Mon, 30 Nov 2026 01:06:14 +0000</pubDate></item><item><title>コンゴのエボラ出血熱死者が6000人突破、過去最悪の流行に - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9BSUJpSEJ1OFZXQk5sWXh3amtqc00zOVVvYW96TUx1dWlBcE5DdC13d1o5WnVLRkE2QW5Pam45NG1Od3c5OXlRcG1Ycks2MHlyQW9oU3pQWFdXN0FweV93bXVEcGUweE5CTjhEdDJRSjUxVFNmTHJVcHJ6Z21BRnc?oc=5</link><description>[score: 0.882] コンゴのエボラ出血熱死者が6000人突破、過去最悪の流行に Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTE9BSUJpSEJ1OFZXQk5sWXh3amtqc00zOVVvYW96TUx1dWlBcE5DdC13d1o5WnVLRkE2QW5Pam45NG1Od3c5OXlRcG1Ycks2MHlyQW9oU3pQWFdXN0FweV93bXVEcGUweE5CTjhEdDJRSjUxVFNmTHJVcHJ6Z21BRnc?oc=5</guid><pubDate>Mon, 30 Nov 2026 01:20:56 +0000</pubDate></item><item><title>2026年、Amazonでブラックフライデーのセールが開催！ 私が購入して本当によかったものを紹介します</title><link>https://coliss.com/articles/products/amazon-black-friday-20261127.html</link><description>[score: 0.882] 2026年、Amazonでブラックフライデーのセールが開催！ 私が購入して本当によかったものを紹介します
+Post on:2026年11月30日
+sponsorsr
+※本ページは、アフィリエイト広告を利用しています。
+Amazon ブラックフライデーが、12/7までの期間限定で開催です！
+ブラックフライデーは年1回のビッグセールで、通常のセールよりもかなり安くなっており、非常にお買い得。プライムセールとは違い、プライム会員でなくでもセール価格で購入できるセールです。
+せっかくなので、私が今回のセールとここ1,2年の間にAmazonで購入して、本当によかったもの、リピ買いしているものを紹介します</description><guid isPermaLink="false">https://coliss.com/articles/products/amazon-black-friday-20261127.html</guid><pubDate>Mon, 30 Nov 2026 00:36:10 +0000</pubDate></item><item><title>独AI企業が翻訳新モデル発表 スピード速く話者のトーンも再現</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83424</link><description>[score: 0.883] 翻訳サービスを手がけるドイツのAI企業が、翻訳のスピードが速く話し手のトーンや抑揚を反映させられる新たなモデルを発表しました。
+翻訳サービスを手がけるドイツのAI企業「DeepL」は、企業向けの新…
+マレーシアの国際空港で22歳の日本人女性が転落死
+11月30日 7:33
+イスラエル 次期政権樹立へ与野党会談 “決裂した模様”
+11月30日 5:52
 ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙
 11月29日 18:30
 “イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
 11月29日 11:34
-「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去
-11月29日 19:24
 救われたはずがトランプ政権で置き去り 行き場失うアフガン人
-11月29日 16:11
-スペイン総選挙投票始まる 8年ぶり</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83397</guid><pubDate>Sun, 29 Nov 2026 17:48:55 +0000</pubDate></item><item><title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ</title><link>https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.893] 2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。
-IT連携マップ編集部は 11 月 24 日の記事で、「日本での事故の数は、ニュースの増え方ほどには増えていない」と書きましたが、事故の増加を否定するものではありません。全体像から捉えるために、この記事では攻撃の手口の変化・事故の件数と規模・対策をまとめて説明します。
-先に答えを書きます。漏えいは本当に増えました。けれども、慌てる必要はありま</description><guid isPermaLink="false">https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 29 Nov 2026 20:35:48 +0000</pubDate></item><item><title>OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある</title><link>https://gigazine.net/news/20261130-openai-cost-control-mode/</link><description>[score: 0.916] OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある
-OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されています。
-OpenAI may be in cost control mode | micjm
-https://micjm.com/blog/openai-is-in-cost-control-mode</description><guid isPermaLink="false">https://gigazine.net/news/20261130-openai-cost-control-mode/</guid><pubDate>Sun, 29 Nov 2026 21:06:40 +0000</pubDate></item></channel></rss>
+11月29日 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83424</guid><pubDate>Mon, 30 Nov 2026 01:04:29 +0000</pubDate></item><item><title>AIガバナンスの運用モデルを見直す［前編］  ―IT部門が把握できないAI活用が生むリスク</title><link>https://gihyo.jp/article/2026/11/ai-governance-model-01?utm_source=feed</link><description>[score: 0.884] 従業員が、会社から支給された生成AIを使い、業務用のワークフローやAIエージェントといったツールを自ら作れるようになりました。IT部門は、どの生成AIを支給したかは把握しています。しかし、従業員がその生成AIで何を作り、どのデータを扱っているのかまでは把握できていません。作られたツールの多くが、IT部門への申請を経ていないためです。本稿では前後編の2回にわたり、この状況に対応するためのAIガバナンスの運用モデルを解説します。前編となる今回は、IT部門が把握できないツールが増える背景と、そこでリスクが蓄積していく構造を取り上げます。
+申請と審査を前提とした従来のガバナンス
+これまで多くの企業は、</description><guid isPermaLink="false">https://gihyo.jp/article/2026/11/ai-governance-model-01?utm_source=feed</guid><pubDate>Mon, 30 Nov 2026 01:16:18 +0000</pubDate></item><item><title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita</title><link>https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090</link><description>[score: 0.887] 「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita 2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。 IT連携マップ編集部は 11 月 24 日の記事で、「日本での事故の数は、ニュース...</description><guid isPermaLink="false">https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090</guid><pubDate>Sun, 29 Nov 2026 23:16:48 +0000</pubDate></item><item><title>ジェンスン・フアン氏の公聴会は市場にとって大きな試金石と、テクノロジー株強気派のダン・アイブス氏が指摘</title><link>https://www.businessinsider.jp/article/2611-jensen-huang-dc-hearings-major-market-test-nvidia-china-chips/</link><description>[score: 0.890] ジェンスン・フアン氏は12月初週、首都ワシントンに向かう。これはエヌビディア一社にとどまらず、株式市場全体にとって重大な局面になる見通しだ。
+11月23日にエヌビディアのCEOに復職したばかりのジェンスン・フアン氏は、12月1日と12月3日の米議会公聴会で証言を行う予定であり、アナリストのダン・アイブス（Dan Ives）氏は、同氏の発言が市場全体に広範な影響を及ぼすと予測している。
+「ジェンスンがワシントンD.C.に乗り込むとき、彼はテクノロジーセクター全体と『AI革命の投資論拠』の重みをその双肩に背負うことになる」と、AI強気派として知られるアイブス氏は11月27日の投資家向けメモに記した</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2611-jensen-huang-dc-hearings-major-market-test-nvidia-china-chips/</guid><pubDate>Sun, 29 Nov 2026 23:09:22 +0000</pubDate></item><item><title>スペイン総選挙 野党が勝利宣言 8年ぶりの政権交代へ</title><link>https://news.web.nhk/newsweb/na/nd-20261130de83431</link><description>[score: 0.896] 11月29日に投票が行われたスペインの総選挙は、開票作業がほぼ終わり、中道右派の最大野党がサンチェス首相率いる中道左派の与党を抑えて第1党になる見通しです。ただ単独で過半数には届かず、地元メディアは、…
+あわせて読みたい
+スペイン 高速列車の事故から1か月 現場近くで花をたむけ追悼
+11月29日 8:31
+核兵器禁止条約再検討会議へ サーロー節子さん 核廃絶の訴え
+11月30日 6:11
+独AI企業が翻訳新モデル発表 スピード速く話者のトーンも再現
+11月30日 8:39
+スペースX “イランが攻撃に「スターリンク」利用”報道を否定
+11月30日 7:58
+マレーシアの国際空港で22歳の日本人</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261130de83431</guid><pubDate>Mon, 30 Nov 2026 02:02:02 +0000</pubDate></item><item><title>エヌビディアにまつわる疑惑の調査、アリス・フアン氏を焦点に　次期米下院情報委員長</title><link>https://www.cnn.co.jp/usa/35255576.html</link><description>[score: 0.897] CNNの番組に出演した次期米下院情報委員長のジム・ハイムズ議員（右）/CNN （CNN） 米下院情報委員会の次期委員長に就任する民主党のジム・ハイムズ議員（コネチカット州選出）は29日、米半導体大手エヌビディアの先端チップが中国に渡った経緯をめぐる調査について、同社のジェンスン・フアン最高経営責任者（CEO）よりも、今回の論争の中心人物となるアリス・フアン氏に焦点を当てるべきだとの見解を示した。 CNNの番組「ステート・オブ・ザ・ユニオン」で語った。その中でハイムズ氏は「アリス・フアン氏に比べれば、ジェンスン・フアン氏への関心はずっと小さいものになる」と明言。「前者は後者からの情報を中国へ流す</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255576.html</guid><pubDate>Mon, 30 Nov 2026 01:50:33 +0000</pubDate></item></channel></rss>
