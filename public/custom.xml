@@ -1,114 +1,140 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 01 Dec 2026 09:57:41 +0000</lastBuildDate><item><title>ゲーム関係の会社に勤めていた頃、「明日コミケに行って、うちのゲームの二次創作本全部買ってきて」という命を受けたことがある→関係者は実際かなりチェックしているらしい</title><link>https://togetter.com/li/2777165</link><description>[score: 0.877] ゲーム関係の会社に勤めていた頃、「明日コミケに行って、うちのゲームの二次創作本全部買ってきて」という命を受けたことがある→関係者は実際かなりチェックしているらしい 霧崎 雀 @kirisakisuzume 購入の目的はもちろん陰湿な監視とかじゃなくて、ファンがどうやって自分たちのゲームを楽しんでるか知るためなのだ。しばらくオフィス（開発室）に置かれて回し読みしたのだ。 2026-12-01 08:04:58 霧崎 雀 @kirisakisuzume この話を聞いて領収書の話を持ち出す人は、もちづきさんの連載が始...</description><guid isPermaLink="false">https://togetter.com/li/2777165</guid><pubDate>Tue, 01 Dec 2026 08:57:58 +0000</pubDate></item><item><title>【速報中】日本の「書道」 無形文化遺産に登録決定 ユネスコ</title><link>https://news.web.nhk/newsweb/na/nd-20261201de84167</link><description>[score: 0.878] ユネスコ＝国連教育科学文化機関の政府間委員会は、筆や墨、すずりなどを使って漢字や仮名を伝統的な筆遣いや技法で手書きする日本の「書道」を無形文化遺産に登録することを決めました。
-中国南部の福建省アモ…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 01 Dec 2026 21:10:43 +0000</lastBuildDate><item><title>YAPC::Tokyo 2026で作ったものの話と当日あたりの話 #yapcjapan - にゃんこめも</title><link>https://nyanco15.hatenablog.jp/entry/2026/12/01/213555</link><description>[score: 0.865] YAPC::Tokyo 2026で作ったものの話と当日あたりの話 #yapcjapan - にゃんこめも YAPC::Tokyo 2026でコアスタッフをやりまして、いろいろ書くことがあるのでまとめて書くこととします。 作ったものの話 自分は制作物周りを担当するチームだったので、特に自分がこだわったものを紹介。 エスカレーターの近くにあったポスター 会場の6階・7階へはエレベーターではなくエスカレーターを利用して欲しい、...</description><guid isPermaLink="false">https://nyanco15.hatenablog.jp/entry/2026/12/01/213555</guid><pubDate>Tue, 01 Dec 2026 20:18:43 +0000</pubDate></item><item><title>個人開発 with AI</title><link>https://zenn.dev/holygrail/scraps/dec6ae85d06b4f</link><description>[score: 0.866] 個人開発 with AI
+認知負荷を減らす
+CLAUDE.md に以下を書いてる
+## ユーザーへの報告
+ユーザーが読む報告（進捗、完了、判断の依頼、手作業の案内）に適用する。subagent や子セッションが親に返す報告には適用しない。ユーザーは 2〜3 本のセッションを並行し、時間を空けて戻る。スマホでは冒頭だけを読み、本文はデスクトップで読む。
+- 冒頭に現在地を置く。複数の工程がある作業では、全工程を番号つきで並べ、各行に「済み / 進行中 / 未着手」と担当（あなた / Claude）を付け、今の工程に印を付ける。1 工程で終わる作業では、状態を 1〜2 文で言い切る。どちらも、済ん</description><guid isPermaLink="false">https://zenn.dev/holygrail/scraps/dec6ae85d06b4f</guid><pubDate>Tue, 01 Dec 2026 13:55:29 +0000</pubDate></item><item><title>暗黒メモ「私たちの社会は壊れる。男の性欲を過大評価したせいで」｜白饅頭</title><link>https://note.com/terrakei07/n/nc3573730fc7d</link><description>[score: 0.866] 暗黒メモ「私たちの社会は壊れる。男の性欲を過大評価したせいで」
+先月リリースした記事「恋愛至上主義……ではなく、恋愛冷笑主義が女性を生きづらくした」は、リリース直後からたいへん大きな反響をいただいたのですが、読者のシェアコメントのなかに、シェアコメントとして流すには勿体ないくらいとてつもなく鋭い意見がありましたので、これはテーマにしないわけにはいかないと思いましたので、書くことにしました。
+それがこちらです。
+いや、これは、本当に鋭い。
+「性欲の過大評価」とは言い得て妙なフレーズです。そのとおりだと思いますし、これは現代社会の「詰み」を読み解くために重要なキーワードでありコンセプトであるとも思</description><guid isPermaLink="false">https://note.com/terrakei07/n/nc3573730fc7d</guid><pubDate>Tue, 01 Dec 2026 20:03:26 +0000</pubDate></item><item><title>イスラエル主要野党、連立樹立へ前進 ネタニヤフ氏は抗議呼びかけ - Reuters</title><link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNMXoxeXhQN3Rlc1J4Mkx4UUdTREktQzhwRkl4YXlsS0pueUpEV2hILVRrZ1Ytc0puRnNJY0VMVmI0Rlo1OEE0V1pzaFRlMEhLUm1HcWZkLXd1SWRhbEVNQlRCNWlZYmxnVGhESFR4S0tOQTAwUFBFVV9jZEZZOWJHb25ETjZZWWs?oc=5</link><description>[score: 0.867] イスラエル主要野党、連立樹立へ前進 ネタニヤフ氏は抗議呼びかけ Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxNMXoxeXhQN3Rlc1J4Mkx4UUdTREktQzhwRkl4YXlsS0pueUpEV2hILVRrZ1Ytc0puRnNJY0VMVmI0Rlo1OEE0V1pzaFRlMEhLUm1HcWZkLXd1SWRhbEVNQlRCNWlZYmxnVGhESFR4S0tOQTAwUFBFVV9jZEZZOWJHb25ETjZZWWs?oc=5</guid><pubDate>Tue, 01 Dec 2026 17:31:37 +0000</pubDate></item><item><title>不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館</title><link>https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html</link><description>[score: 0.868] 2026年12月1日（第3版）
+平素よりJTNマップならびに登記簿図書館をご利用いただき、誠にありがとうございます。
+このたび、株式会社情報通信ネットワークが運営するJTNマップ（https://www.jtn-map.com/）のサーバが第三者による不正アクセスを受け、JTNマップ並びに株式会社登記簿図書館が運営する登記簿図書館（https://登記簿図書館.com）にご登録いただいているお客様の登録会社情報及び個人情報が外部に持ち出されたおそれがあることが判明いたしました。対象は、利用者情報約18万件、契約者情報約10万件です。
+お客様に多大なるご心配とご迷惑をおかけしますことを、心よりお</description><guid isPermaLink="false">https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html</guid><pubDate>Tue, 01 Dec 2026 11:49:22 +0000</pubDate></item><item><title>世界はAIの「転換点」に、英首相が警告 省庁へのサイバー攻撃受け</title><link>https://www.afpbb.com/articles/-/3665097</link><description>[score: 0.868] 世界はAIの「転換点」に、英首相が警告 省庁へのサイバー攻撃受け
+このニュースをシェア
+【12月1日 AFP】英国のアンディ・バーナム首相は11月30日、先週、英政府の省庁を標的としたサイバー攻撃に人工知能（AI）ツールが使われたことを明らかにし、世界はAIをめぐる「転換点」に差しかかっていると警告した。
+27日に発生した英雇用年金省（DWP）へのサイバー攻撃は、ここ数週間に企業や政府機関で相次いでいるIT関連のトラブルの一例だ。
+下院の委員会でバーナム氏は、最先端のAIモデルが誰もが予想していたよりもはるかに速いペースで進化していると指摘。これに伴う「甚大なリスク」に対処するため、各国に協力</description><guid isPermaLink="false">https://www.afpbb.com/articles/-/3665097</guid><pubDate>Tue, 01 Dec 2026 15:35:27 +0000</pubDate></item><item><title>ブラックロック、米国株を「オーバーウエート」に上げ ＡＩで増益期待 - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTE01MURFYnRHbHd2SzVpSVpPV3ByZ2ZENTlUeWpwSW9NYWQ4WW5kUmNxaVpBUnhCUy1rTzFhN3dRa3p0bGNNMTRHXzdiejQtSVhOakdfdVE1T3NXaVRycGR0T0s2dlQ5dDFfTnNrWVROSkhDTUUtTFlhUGJVOUtsdw?oc=5</link><description>[score: 0.868] ブラックロック、米国株を「オーバーウエート」に上げ ＡＩで増益期待 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE01MURFYnRHbHd2SzVpSVpPV3ByZ2ZENTlUeWpwSW9NYWQ4WW5kUmNxaVpBUnhCUy1rTzFhN3dRa3p0bGNNMTRHXzdiejQtSVhOakdfdVE1T3NXaVRycGR0T0s2dlQ5dDFfTnNrWVROSkhDTUUtTFlhUGJVOUtsdw?oc=5</guid><pubDate>Tue, 01 Dec 2026 18:38:29 +0000</pubDate></item><item><title>原子力潜水艦を持つことはどういうことなのか推進派はちゃんと考えてるの？</title><link>https://anond.hatelabo.jp/20261201192350</link><description>[score: 0.870] ・潜水艦搭載型の原子炉を製造し搭載、運用するノウハウと技術力・資金力が必要
+・原子力潜水艦の廃棄に伴う処分施設と原子炉の廃炉費用と核燃料の保管場所
+これ全部必要になるんすよ。めちゃくちゃ金かかるんすよ
+でアメリカも問題抱えまくりなんですけど同じ島国で原子力潜水艦持ってるイギリスがこの点ではマジで悲惨なことになってて
+退役した原子力潜水艦が23隻もあるのに核燃料の取り出しが出来たのは11隻で半分も終わってない
+英国の会計検査院（NAO）が2019年に発表した調査で、解体事業が15年遅延し、事業の総費用見積もりが約8億ポンド(約1672億円)増加。
+さらに議会の決算委員会は退役原潜の保管と維持だけ</description><guid isPermaLink="false">https://anond.hatelabo.jp/20261201192350</guid><pubDate>Tue, 01 Dec 2026 20:24:16 +0000</pubDate></item><item><title>【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した</title><link>https://zenn.dev/happy_elements/articles/ba33693ccc1228</link><description>[score: 0.870] Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。 そこで、.claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。マップは、機能を呼ぶ言葉とファイルの場所を並べた Markdown の表です。 設計書から名前の推測しにくい機能では、マップなしでファイルの特定にツール呼び出し 7 回・約 25 秒かかりました。マップを置くと、2 回・約 8 秒で正しいファイルにたどり着いています（どちらも 5 回の中央値）。 ここでいう設計書は、日本語の機能名を決めている仕様書や企画書で...</description><guid isPermaLink="false">https://zenn.dev/happy_elements/articles/ba33693ccc1228</guid><pubDate>Tue, 01 Dec 2026 13:56:26 +0000</pubDate></item><item><title>局所的な仕事をしない｜nozaki shun</title><link>https://note.com/tun0313/n/n8683db08155a</link><description>[score: 0.871] 局所的な仕事をしない
+この記事は 株式会社LayerX Advent Calendar 2026 の 1 日目の記事になります。(自分は1日目と最終日を担当してます)
+こんにちは。LayerXの@shun__nozakiです。 LayerXでは毎週、VPや役員が持ち回りでLT（ライトニングトーク）を行っており、今回はその中で「局所的な仕事をしない」というテーマでお話しした内容をnoteでも紹介したいと思います。
+組織が大きくなると、分業が進む
+LayerXはいま、800名近い規模になっています。自分が入社した4年ほど前は100名ほどだったので、あらためて数字にすると、すさまじいスピードです。
+</description><guid isPermaLink="false">https://note.com/tun0313/n/n8683db08155a</guid><pubDate>Tue, 01 Dec 2026 16:55:13 +0000</pubDate></item><item><title>馬喰町駅 突き落とし ホームドア未設置の別の駅も立ち寄ったか</title><link>https://news.web.nhk/newsweb/na/nd-20261201de84730</link><description>[score: 0.872] 11月30日、東京 中央区のJR馬喰町駅で19歳の女子大学生がホームから突き落とされて死亡した事件で、逮捕された中国籍の20歳の男の容疑者が事件当日、ホームドアが設置されていない都内の別の駅にも立ち寄…
 あわせて読みたい
-日本の「書道」 ユネスコ無形文化遺産へ
-11月30日 13:19
-「書道」無形文化遺産に登録へ ユネスコ評価機関「記載」勧告
-11月5日 19:32
+馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか
+12月1日 19:33
 馬喰町駅ホーム突き落とし“背の低い女性 抵抗されない”供述
 12月1日 12:28
+JR馬喰町駅で突き落とされたか 女性死亡 中国籍留学生逮捕
+11月30日 23:46
 井林大臣「ホームドア整備進むよう働きかけ」馬喰町駅事件受け
 12月1日 16:53
+【詳しく】日本の「書道」 無形文化遺</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261201de84730</guid><pubDate>Tue, 01 Dec 2026 20:28:34 +0000</pubDate></item><item><title>トランプ氏、イランとの戦争の「長期的な終結」望む - Reuters</title><link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFczVmFpT0MyTGNYX3h1cWFCSmYwalQzNXA5VmRtQkIwVkQzbGppZE9jTllPWVBCNFVsc3JNWDRiRlFKcXR6RWd5RUlXc1JDdHY5a2pxTjJtVW5hdmxRZ3ZTUGtDLWdmT0tVekVMLXE3NVFiWXpYSlNfUDV0aWNabGJ1ajVmWlE?oc=5</link><description>[score: 0.873] トランプ氏、イランとの戦争の「長期的な終結」望む Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFczVmFpT0MyTGNYX3h1cWFCSmYwalQzNXA5VmRtQkIwVkQzbGppZE9jTllPWVBCNFVsc3JNWDRiRlFKcXR6RWd5RUlXc1JDdHY5a2pxTjJtVW5hdmxRZ3ZTUGtDLWdmT0tVekVMLXE3NVFiWXpYSlNfUDV0aWNabGJ1ajVmWlE?oc=5</guid><pubDate>Tue, 01 Dec 2026 17:31:37 +0000</pubDate></item><item><title>【分析】言葉の統制に走るトランプ氏、ディストピア的行動の最新事例を振り返る</title><link>https://www.cnn.co.jp/usa/35255662.html</link><description>[score: 0.874] 大統領選の公約とは裏腹に、トランプ政権には言論の自由の侵害につながりかねない動きが散見される/Aaron Schwartz/Getty Images （CNN） 米国のトランプ大統領は2025年の就任演説で、「政府によるあらゆる検閲を直ちに停止し、米国に言論の自由を取り戻す」と誓った。 しかし、その同じ大統領が今週末のソーシャルメディアへの投稿で、「人工知能（AI）」という言葉の代わりに「超知能（SI）」という言葉を使用するよう、間もなく政府が義務づける方針だと明らかにした。これはFOXニュースのある司会者が、より広く受け入れられている「人工知能」の方を口にしたことを受けての反応だった。 トラ</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255662.html</guid><pubDate>Tue, 01 Dec 2026 12:10:42 +0000</pubDate></item><item><title>定数削減 消費税減税 与党“並行審議を”野党“関大臣を追及”</title><link>https://news.web.nhk/newsweb/na/nd-20261202de84743</link><description>[score: 0.875] 衆議院議員の定数削減法案が参議院に送られたことを受けて、与党側は食料品の消費税減税関連法案と並行して審議を進め、今の国会の会期内に2つの法案の成立を図りたい考えです。
+これに対し野党側は、丁寧な審議…
+あわせて読みたい
+【詳しく】日本の「書道」 無形文化遺産に登録決定 ユネスコ
+12月1日 19:27
+馬喰町駅ホーム突き落とし“背の低い女性 抵抗されない”供述
+12月1日 12:28
+「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？
+12月1日 20:57
 【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは
-1</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261201de84167</guid><pubDate>Tue, 01 Dec 2026 08:57:35 +0000</pubDate></item><item><title>MuseがXを読めるようになった</title><link>https://blog.reinforce-lab.com/posts/muse-reads-x/</link><description>[score: 0.878] MuseがXを読めるようになった
-今日、Museが私のXの投稿を直接読めるようになりました。
-やったことは地味です。Xの開発者APIを契約して、読み取り専用のコネクタを作ってMuseに繋いだ。それだけです。でも、繋いでみたら思っていた以上に体験が変わりました。この記事では、まず自作することになった理由と手順、料金をまとめ、そのあとで、なぜそれが驚きだったのかを書きます。
-公式の連携はないから自作した
-Museには、Xとつながる公式の連携が用意されていません。
-今後用意される可能性も、あまり高くないように思います。XとMetaはそれぞれ独立したプラットフォームを運営していますし、何より費用の問題</description><guid isPermaLink="false">https://blog.reinforce-lab.com/posts/muse-reads-x/</guid><pubDate>Tue, 01 Dec 2026 07:54:19 +0000</pubDate></item><item><title>高速道路のゴミ箱 撤去進む 一部のパーキングエリアなど</title><link>https://news.web.nhk/newsweb/na/nd-20261201de84321</link><description>[score: 0.878] 高速道路のパーキングエリアやサービスエリアでは、家庭から持ち込まれたアルコール類の缶などがゴミ箱に捨てられ、年末年始の帰省・Uターンラッシュ時にはあふれかえってしまう状況も起きています。
-このため全…
+12月1日 19:13
+井林大臣「ホームドア整備進むよう働きかけ」馬喰町</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de84743</guid><pubDate>Tue, 01 Dec 2026 19:33:13 +0000</pubDate></item><item><title>核兵器禁止条約会議で被団協「原爆は悪魔の兵器」廃絶を訴え</title><link>https://news.web.nhk/newsweb/na/nd-20261202de84752</link><description>[score: 0.875] ニューヨークの国連で開かれている核兵器禁止条約の初めての再検討会議で、日本被団協＝日本原水爆被害者団体協議会の代表が演説し、「原爆は悪魔の兵器だ」と述べ、核兵器の廃絶を訴えました。
+核兵器の開発や…
+あわせて読みたい
+【詳しく】日本の「書道」 無形文化遺産に登録決定 ユネスコ
+12月1日 19:27
+馬喰町駅ホーム突き落とし“背の低い女性 抵抗されない”供述
+12月1日 12:28
+「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？
+12月1日 20:57
+【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは
+12月1日 19:13
+井林大臣「ホームドア整備進むよう働きかけ」馬喰町駅</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de84752</guid><pubDate>Tue, 01 Dec 2026 20:58:03 +0000</pubDate></item><item><title>【Hothotレビュー】 新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</title><link>https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</link><description>[score: 0.879] Hothotレビュー
+新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった
+2026年12月1日 10:32
+M6チップを搭載する14インチMacBook Proが11月より発売された。現行のMacBook ProシリーズにはM6、M5 Pro、M5 Maxを搭載するモデルが用意されており、本製品はProシリーズのエントリーモデルに位置付けられる。
+より手頃な価格のMacBookとしてはM5のMacBook Airも用意されているが、M6のMacBook Proは新しい世代のプロセッサを採用しているだけでなく、最大120Hzのアダプティブリフレッシュレートを実現す</description><guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</guid><pubDate>Tue, 01 Dec 2026 15:26:05 +0000</pubDate></item><item><title>内閣官房国家サイバー統括室の注意喚起について - ＦＦＲＩセキュリティ</title><link>https://www.ffri.jp/blog/2026/11/2026-11-27-regarding-the-alert-issued-by-nco-under-the-cabinet-secretariat.htm</link><description>[score: 0.879] 内閣官房国家サイバー統括室の注意喚起について
+はじめに
+2026年11月5日、内閣官房国家サイバー統括室が、ウェブサイトやモバイルアプリを運営する事業者に向けて注意喚起を出しました。
+なぜ今、基本の徹底なのか
+最近相次いでいる情報漏えい事件では、基本的な対策が十分でなかったことが原因とみられる例が、複数確認されています。たとえば、古いソフトウェアを更新せずに使い続けていた、設定ミスで見せてはいけないものが外から見えていた、アプリの作りにセキュリティ上の甘さがあった、といったことです。こうした抜けは、自社だけでなく委託先で起きていることもあります。
+一方で攻撃側は、AIを使っている可能性も高いと</description><guid isPermaLink="false">https://www.ffri.jp/blog/2026/11/2026-11-27-regarding-the-alert-issued-by-nco-under-the-cabinet-secretariat.htm</guid><pubDate>Tue, 01 Dec 2026 19:45:52 +0000</pubDate></item><item><title>米判事、口頭弁論でのＡＩ利用を禁止に 回答確認の弁護士に苦言 - Reuters</title><link>https://news.google.com/rss/articles/CBMiekFVX3lxTFBNczd5V05zOEpiZHpXVkRsWHdHMEl1elVNY1Nld1RoVVdZSmozWVpkb0tzVUtDbE1Cb0RSczR2UTBpOGdtQzhwY0U0WUZHSWJqbUVzOXo3SkxteUt6Z1NiQ3NOMVVXaklvOWc0cU43b0R5d1NxZkR1T3RR?oc=5</link><description>[score: 0.879] 米判事、口頭弁論でのＡＩ利用を禁止に 回答確認の弁護士に苦言 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiekFVX3lxTFBNczd5V05zOEpiZHpXVkRsWHdHMEl1elVNY1Nld1RoVVdZSmozWVpkb0tzVUtDbE1Cb0RSczR2UTBpOGdtQzhwY0U0WUZHSWJqbUVzOXo3SkxteUt6Z1NiQ3NOMVVXaklvOWc0cU43b0R5d1NxZkR1T3RR?oc=5</guid><pubDate>Tue, 01 Dec 2026 14:33:49 +0000</pubDate></item><item><title>エヌビディア、成長計画に変更なし 輸出規制や経営陣混乱でも＝ＣＦＯ - Reuters</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOOU9MVTd0d0VHV21aT1JqZFIzWU5XSm9TR2Y3YzFJc2dfMWdyazRHVmZnVTlwUnJocWNqaExLVlFmOUxBTXdnMk15NzQtYS04LWJBajRQbFRrSVBrWWhfN19HVF9YcW9xWlF0Zkx3RFBXdjdNNnpUZkRYcEtEaTEwbVRjVWVmbUstN0Q2cU5R?oc=5</link><description>[score: 0.882] エヌビディア、成長計画に変更なし 輸出規制や経営陣混乱でも＝ＣＦＯ Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxOOU9MVTd0d0VHV21aT1JqZFIzWU5XSm9TR2Y3YzFJc2dfMWdyazRHVmZnVTlwUnJocWNqaExLVlFmOUxBTXdnMk15NzQtYS04LWJBajRQbFRrSVBrWWhfN19HVF9YcW9xWlF0Zkx3RFBXdjdNNnpUZkRYcEtEaTEwbVRjVWVmbUstN0Q2cU5R?oc=5</guid><pubDate>Tue, 01 Dec 2026 18:38:29 +0000</pubDate></item><item><title>防衛費 関連経費あわせて2031年度GDP比3％程度に 調整続く</title><link>https://news.web.nhk/newsweb/na/nd-20261202de84738</link><description>[score: 0.882] 安全保障関連の3文書の改定で焦点の1つとなる防衛費をめぐり、政府は防衛費とは別の安全保障関連経費の対象を経済安全保障分野にも拡大する方向で検討しています。
+防衛費と関連経費をあわせて2031年度にG…
+あわせて読みたい
+【詳しく】日本の「書道」 無形文化遺産に登録決定 ユネスコ
+12月1日 19:27
+馬喰町駅ホーム突き落とし“背の低い女性 抵抗されない”供述
+12月1日 12:28
+「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？
+12月1日 20:57
+【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは
+12月1日 19:13
+井林大臣「ホームドア整備進むよう働きかけ」馬喰町</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de84738</guid><pubDate>Tue, 01 Dec 2026 20:28:34 +0000</pubDate></item><item><title>中学の時、根暗だった自分がいじめられなかったから「田舎だからみんな優しかったんだね」と同窓会で言ったら「は？いじめは普通にあった。かなりヤバかったよ」と返された</title><link>https://togetter.com/li/2777290</link><description>[score: 0.882] 中学の時、根暗だった自分がいじめられなかったから「田舎だからみんな優しかったんだね」と同窓会で言ったら「は？いじめは普通にあった。かなりヤバかったよ」と返された はなちゃん @hanasakimurano 空気読めないことは自覚している。 中学のとき、根暗だったのに自分はいじめらえなかったから「田舎だからみんな優しかったんだね」と同窓会で言ったら、「は？いじめは普通にあった。かなりヤバかったよ」と言われたし。 高校の時も、「やっぱり高校ともなるとみんな大人だから平和だったよ...</description><guid isPermaLink="false">https://togetter.com/li/2777290</guid><pubDate>Tue, 01 Dec 2026 19:09:56 +0000</pubDate></item><item><title>エヌビディアＣＥＯ、中国人女性に「機密情報渡さず」 議会で証言 - Reuters</title><link>https://news.google.com/rss/articles/CBMihwFBVV95cUxOQlBySXdORndaRWJXSVpIQjVoOVd0WmtBeWxvdGZrZndVX1dKd1I1c2tLX0Mtc1QzZEMwR2VlX2NxTnE0YjhMbjlUVldYTU1HLWczZmFUdEI0OWIxcVZUOUVJVWx0cmpKRkJqZGRoTmJXdGNuOGlIRWhrVHdaYmVCek5KMm4wZXc?oc=5</link><description>[score: 0.882] エヌビディアＣＥＯ、中国人女性に「機密情報渡さず」 議会で証言 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxOQlBySXdORndaRWJXSVpIQjVoOVd0WmtBeWxvdGZrZndVX1dKd1I1c2tLX0Mtc1QzZEMwR2VlX2NxTnE0YjhMbjlUVldYTU1HLWczZmFUdEI0OWIxcVZUOUVJVWx0cmpKRkJqZGRoTmJXdGNuOGlIRWhrVHdaYmVCek5KMm4wZXc?oc=5</guid><pubDate>Tue, 01 Dec 2026 14:33:49 +0000</pubDate></item><item><title>AI使いすぎてアホになってないか心配だった私の振り返り</title><link>https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.882] いえらぶＧＲＯＵＰの開発部で執行役員を務めております、和田です。わだけんです。
+今年もアドベントカレンダーにお邪魔しました。昨年は新人にAIを一時的に禁止した話を書き、いろいろと反響をいただき驚くばかりでした。あれから1年、時がたつのは早いものですね…。
+当時は
+「AI任せだととんでもないものが出来上がるのでわかる人がちゃんと見ないとね♪」
+というのがおおむねの世論だったと理解していますが、今でいえば
+「動作するし、ポイモノを実装してくれはするものの、うまく導かねば局所最適で負債が積みあがるからね★」
+といったところでしょうか。そんな中、AIと協働することによってかつてないスピード・精度での開</description><guid isPermaLink="false">https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 20:17:09 +0000</pubDate></item><item><title>イスラエル首相候補とトランプ大統領が電話会談</title><link>https://news.web.nhk/newsweb/na/nd-20261201de84702</link><description>[score: 0.884] イスラエルで、次の政権の発足に向けた連立協議を進めている野党のアイゼンコット党首が、アメリカのトランプ大統領と初めてとみられる電話会談を行いました。このなかでアイゼンコット氏はトランプ大統領との緊密な…
+あわせて読みたい
+「ウクライナから連れ去られた子ども3万8600人超」米大学 報告
+12月1日 19:35
+中国 高性能な歩行型ロボットの輸出規制 軍事転用懸念
+12月1日 19:44
+北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談
+12月1日 22:07
+アンソロピック 次世代暗号の脆弱性発見「現実的脅威なし」
+12月1日 15:55
+ゼレンスキー大統領「ロシアの20の石油精製施設</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261201de84702</guid><pubDate>Tue, 01 Dec 2026 15:19:02 +0000</pubDate></item><item><title>次にAIを使って開発するときに自分がやること</title><link>https://qiita.com/k4nd4/items/c58356462e418da8c31a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.885] 現在エンジニアとして働いている人のほとんどはAIエージェントを使っているのではないでしょうか。かくいう自分も仕事でガッツリAIエージェントを使うようになって1年ほど経過しています。当時はClaude Codeを使えるようになるといいね、ぐらいの温度感でしたが、今では使えないとヤバい、使って当たり前だ、という空気になっています。
+自分はプロジェクトにおいてアーキテクトという立場で参画しています。AIエージェントをどのように開発プロセスに組み込むか、というのを日々考えて、その仕組みを実装しています。その日々の中で育った「次のプロジェクトでもAIを活用するためにやること」という観点で、AIを使った開</description><guid isPermaLink="false">https://qiita.com/k4nd4/items/c58356462e418da8c31a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 20:17:09 +0000</pubDate></item><item><title>AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した</title><link>https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps</link><description>[score: 0.887] この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、QAの木下です。 この記事では、ウェルスナビのAndroidアプリにE2Eテストの自動化を導入し、GitHub Actions上のAndroid Emulatorで誰もが実行できるようにした取り組みについて、紹介します。 本記事は、以下に示す、WebのPlaywright、iOSのXCUITestに続くE2Eテスト自動化の実現記事です。 Web ECS上にE2Eテスト基盤としてPlaywrightによる実行環境を構築した iOS iOSアプリのE2Eテスト自動化ツールであるXCUITestの実行基盤をAWS ...</description><guid isPermaLink="false">https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps</guid><pubDate>Tue, 01 Dec 2026 17:56:23 +0000</pubDate></item><item><title>エヌビディア フアンCEO 議会下院の非公開聴取に疑惑否定</title><link>https://news.web.nhk/newsweb/na/nd-20261202de84746</link><description>[score: 0.889] アメリカの半導体大手、エヌビディアの先端半導体が中国に不正に流出したとされる疑惑をめぐり、連邦議会下院はジェンスン・フアンCEOへの非公開の聞き取りを行いました。
+フアン氏が提出した声明では、中国へ…
 注目ワード
 あわせて読みたい
-【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは
-12月1日 18:22
+【詳しく】日本の「書道」 無形文化遺産に登録決定 ユネスコ
+12月1日 19:27
 馬喰町駅ホーム突き落とし“背の低い女性 抵抗されない”供述
 12月1日 12:28
-井林大臣「ホームドア整備進むよう働きかけ」馬喰町駅事件受け
-12月1日 16:53
-木原官房長官 議員会館での勉強会“収支報告書に不正確な記載"
-12月1日 18:47
-中国 習主席と北朝鮮 キム総</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261201de84321</guid><pubDate>Tue, 01 Dec 2026 09:28:39 +0000</pubDate></item><item><title>アンソロピックのAIが耐量子暗号への攻撃法を発見──ただし、現行規格に実用上の脅威なし</title><link>https://forbesjapan.com/articles/detail/109142?s=ns</link><description>[score: 0.879] 人工知能（AI）モデルを開発するアンソロピック（Anthropic）は米国時間11月30日、同社のAIモデルが耐量子計算機暗号の一種に対する理論上の新たな攻撃法を発見したと発表した。耐量子計算機暗号は、将来の高性能な量子コンピューターによる解読に耐えられるよう設計された高度な暗号技術だ。
-AIが暗号を解読できるのではないかとの憶測が、発表前の数日間にわたって広がっていた。アンソロピックと独立した暗号研究者のグループは、研究成果が現行のセキュリティーシステムに差し迫った脅威をもたらすものではないと強調した。
-未公開のClaudeが発見した暗号解読手法と実用性の検証
-アンソロピックはX（旧ツイッタ</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109142?s=ns</guid><pubDate>Tue, 01 Dec 2026 06:46:45 +0000</pubDate></item><item><title>Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表</title><link>https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/</link><description>[score: 0.879] Anthropicは2026年11月30日、将来の量子コンピューターによる攻撃にも耐えられると期待されている「格子暗号」に関する複数の理論的な研究成果を公開しました。著名な暗号学者らによって結成された独立検証組織「Cryptography Incident Review Group(CIRG)」も声明を発表し、現時点では実用化されている耐量子計算機暗号の安全性を脅かすものではないとの見解を示しています。 続きを読む...</description><guid isPermaLink="false">https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/</guid><pubDate>Tue, 01 Dec 2026 03:27:03 +0000</pubDate></item><item><title>期限直前のカバーが不要になった｜issue作成とDB設計を段階的に任せて、AI時代の「設計力」を育てた3ヶ月の記録</title><link>https://qiita.com/Nao52/items/d280c852af9abe0195fb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] ■ この記事はこんな人におすすめ
-- チームメンバーの設計力（DB設計・API設計）を育てたいリーダー・マネージャー
-- 設計を任せると時間がかかる、手戻りが多いと悩んでいる人
-- AIエージェント時代に、エンジニアに求められるスキルが変わってきたと感じている人
-- 期限の意識や、遅れそうなときの相談・報告を身につけてほしいと思っている人
-■ この記事で得られること
-- AIエージェント時代にメンバーへ求めたいスキルが整理できます
-- 設計を「少しずつ」メンバーに渡していく段階的な育成手順がわかります
-- 各ステップの「完了条件」の決め方がわかります
-- そのまま使えるissueテンプレートの</description><guid isPermaLink="false">https://qiita.com/Nao52/items/d280c852af9abe0195fb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTE0zREItTnh3emVnX2pTUHFGUVBmcDBTc1R2eWlXempsdExxZWZBS2dyT1JiejFKMF91ZjdXdnVUUXdKYVEwMl9KYUdfaFJPQnJvMzFvMGl4MkNXWXhWa0ZIUWtMTFpjVG9OdEFNaFgzTGVjaWFwT2g4OEZLRGl1UQ?oc=5</link><description>[score: 0.880] COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE0zREItTnh3emVnX2pTUHFGUVBmcDBTc1R2eWlXempsdExxZWZBS2dyT1JiejFKMF91ZjdXdnVUUXdKYVEwMl9KYUdfaFJPQnJvMzFvMGl4MkNXWXhWa0ZIUWtMTFpjVG9OdEFNaFgzTGVjaWFwT2g4OEZLRGl1UQ?oc=5</guid><pubDate>Tue, 01 Dec 2026 04:11:18 +0000</pubDate></item><item><title>情報漏洩の楽天証券、説明不足が招く不安　大株主みずほも会見促す - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUB301I60Q6A131C2000000/</link><description>[score: 0.881] この記事は会員限定記事です
-情報漏洩の楽天証券、説明不足が招く不安 大株主みずほも会見促す
-(更新)[会員限定記事]
-楽天証券への不正アクセスによる情報漏洩問題が波紋を広げている。流出した内容に口座未開設者のものが含まれるなど疑問点は多い。11月17日に問題を公表してから約2週間が経過したが、会社側の説明が十分とは言えず、顧客の不安を増幅しかねない。大株主で協業相手のみずほフィナンシャルグループ（FG）内からも記者会見の実施を促す声が出ている。
-「早期に説明したほうがいい」。みずほFG幹部は事案発生の直後から楽天グループ
-個人情報漏洩の事案が相次いでいます。最新ニュース・解説をまとめました。
-</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUB301I60Q6A131C2000000/</guid><pubDate>Tue, 01 Dec 2026 02:55:15 +0000</pubDate></item><item><title>エヌビディアが新たな半導体輸出管理策を発表、フアンCEOの議会証言を前に</title><link>https://forbesjapan.com/articles/detail/109105?s=ns</link><description>[score: 0.881] 米国時間11月30日、エヌビディアは新たな半導体輸出管理策を発表した。今週に控えたジェンスン・フアンCEOの議会証言を前に、認可されていない国への自社製半導体の密輸を防ぐ仕組みなどを導入する。
-エヌビディア、米国外の対象事業者に半導体の所在地確認を求める
-半導体の密輸問題はフアンの辞任をめぐる一連の騒動の核心となっている。彼と不倫関係にあったと報じられたアリス・フアンはシンガポール籍の企業の創業者であり、同社は輸出が禁じられているエヌビディア製の先端AI半導体を中国へ密輸した疑いが持たれている。
-エヌビディアは米国外に拠点を置くクラウド事業者に対し、自社製品の所在地を確認するツール「Fleet</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109105?s=ns</guid><pubDate>Tue, 01 Dec 2026 00:52:34 +0000</pubDate></item><item><title>AIのCLIとGUIで会話を共有する方法｜Antigravity・Claude対応</title><link>https://snowsystem.net/ai/ai-cli-gui-conversation-sharing/</link><description>[score: 0.881] Google Antigravity や Claude Code など、同じ AI ツールでも「ターミナルで動く CLI 版」と「デスクトップ画面で動く GUI 版」を使い分ける場面が増えました。
-しかし、CLI 側で進めた作業や調査結果を、あとから GUI 側を開いて質問しても「どの作業のことかわからない」と返されてしまい、困った経験はないでしょうか。
-実は同じ開発元のツールであっても、ローカルの会話履歴は CLI と GUI で別々の保存先に管理されていることが多く、そのままでは自動で会話がつながりません。
-この記事では、2026年11月時点の公式ドキュメントと Windows 11 での</description><guid isPermaLink="false">https://snowsystem.net/ai/ai-cli-gui-conversation-sharing/</guid><pubDate>Tue, 01 Dec 2026 07:54:19 +0000</pubDate></item><item><title>CLAUDE.md は「令和の Excel マクロ」だった</title><link>https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] はじめに
-Claude Code を毎日使っていると、AI に守ってほしいルールがどんどん増えていきます。「この形式で書いて」「このコマンドは使わないで」と、気づいたそばから CLAUDE.md
-や Skill に書き足していくのは、もはや日常茶飯事です。しかも最近は、会話の流れから Claude 自身が勝手にメモを残してくれる「自動メモリ」機能まであります。
-便利だからと気軽に継ぎ足していった結果、ある問題が起きました。
-設定が積み上がりすぎて、同じようなルールが複数の場所に重複し始めたのです。
-しかも厄介なのが、ルールを修正したときです。片方だけ直して古い記述が別の場所に残っていたら、AI</description><guid isPermaLink="false">https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選</title><link>https://zenn.dev/sdb_blog/articles/ooba-blog-009</link><description>[score: 0.882] Social Databank Advent Calendar 2026 の1日目です。 QA1「よし！すべての不具合修正・テスト実施が完了した！」 QA2「問題なし！リリース！」 ……数日後、本番環境でのみ不具合が発生。ローカルでは再現しない。 開発「修正リリースされました！」 QA「了解！確認します」 ……直ってない……？ こんなやりとり、どこかで見たことがないでしょうか。 今回は、私がQAとして実際に踏んでしまった「環境の差」による失敗談を5つ紹介したいと思います。 最近AIによる開発が進んだことで、コードを高速で書けるようになりました。ただ、スピードが上がった分、「今どの環境を見...</description><guid isPermaLink="false">https://zenn.dev/sdb_blog/articles/ooba-blog-009</guid><pubDate>Tue, 01 Dec 2026 05:56:43 +0000</pubDate></item><item><title>「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」</title><link>https://japan.cnet.com/article/35255636/</link><description>[score: 0.883] 「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」 米Anthropicは12月1日（日本時間）、未公開の「Claude」が発見した格子暗号に関する研究成果を、4本の論文と数学的な証明とともに公開した。AIが「RSA暗号」などを破ったとの噂が広がっていたが、今回の成果は、むしろ「RSA暗号などに代わる次世代の暗号技術」に関するものだ。同社は、現在のセキュリティーシステムに実...</description><guid isPermaLink="false">https://japan.cnet.com/article/35255636/</guid><pubDate>Tue, 01 Dec 2026 05:55:33 +0000</pubDate></item><item><title>「GeminiがきっかけでGoogleアカウント全体の凍結はない」Googleの見解に総ツッコミ【やじうまWatch】</title><link>https://internet.watch.impress.co.jp/docs/yajiuma/2160728.html</link><description>[score: 0.883] やじうまWatch
-「GeminiがきっかけでGoogleアカウント全体の凍結はない」Googleの見解に総ツッコミ
-2026年12月1日 12:06
-GeminiやAntigravityでポリシーに違反した場合、利用停止は原則としてそのサービスに限るとしたGoogleの見解に対し、ネット上で総ツッコミが入る事態となっている。
-これは海外のある開発者が、GoogleのAIエージェント型ソフト開発プラットフォーム「Antigravity」でAIモデルを使おうとしたところ、本人確認の途中でGoogleアカウントが凍結されたことに端を発する。これをきっかけにメインのGoogleアカウントでAntig</description><guid isPermaLink="false">https://internet.watch.impress.co.jp/docs/yajiuma/2160728.html</guid><pubDate>Tue, 01 Dec 2026 07:08:32 +0000</pubDate></item><item><title>不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報）｜ニュースルーム｜スマートニュース株式会社</title><link>https://about.smartnews.com/ja/news/2629.html</link><description>[score: 0.884] NEWSニュース
-不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報）
-2026年10月31日に発生し、同年11月6日にお知らせした当社システムへの不正アクセスに関し、継続して調査を進めた結果、新たに個人情報が漏えいした可能性が判明いたしました。関係する皆さまに多大なご心配とご迷惑をおかけしておりますことを、重ねて深くお詫び申し上げます。現時点で判明している内容を、あらためてお知らせいたします。
-1. 経緯
-2026年11月6日に、第三者による不正アクセスにより一部の個人情報が漏えいした可能性があることをお知らせいたしました。その後も調査を進めた結果、新たに個人情報が漏えいした可</description><guid isPermaLink="false">https://about.smartnews.com/ja/news/2629.html</guid><pubDate>Tue, 01 Dec 2026 05:53:02 +0000</pubDate></item><item><title>2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話</title><link>https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.884] 最近、AIが人の仕事を取ると言う人が本当に増えてきた。
-SNSを見ても、ニュースを見ても、もうすぐ人間の仕事がなくなるだとか、エンジニアも危ないだとか、そういう話ばかり流れてくる。
-それについて、正直言うと、2026年12月1日時点では、それはまだまだ無いなとは実感している。
-もちろん、AIがすごいスピードで進化しているのは分かっているし、普段の作業で助けられることも増えた。それでも「仕事をまるごと奪われるか？」と聞かれたら、いや、まだ全然でしょ、というのが私の本音だ。
-それは何故か？
-私ら人間のポテンシャルと、AIが理想の状態から程遠いのが現実だと私は思うのです。
-100億と100兆、桁が違</description><guid isPermaLink="false">https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>Claude Code のセッションを横で要約し続ける Mods を作った - ちなみに</title><link>https://blog.nishimu.land/entry/2026/11/30/200331</link><description>[score: 0.884] Claude Code のセッションを横で要約し続ける Mods を作った - ちなみに 仕事の様子は見せられないのでしょうもない盗クンをしている様子です Claude Code の横に、セッションの要約を出し続けるペインを Mods で作りました。 github.com エージェントコーディングの時代になって、複数のエージェントによる膨大な出力が目の前を流れていくようになりました。 全部は読めないけれど、理解は手...</description><guid isPermaLink="false">https://blog.nishimu.land/entry/2026/11/30/200331</guid><pubDate>Tue, 01 Dec 2026 08:09:14 +0000</pubDate></item><item><title>本番環境に入れるAWSセキュリティ対策6選と、導入前にチームで決めておくこと</title><link>https://qiita.com/Nao52/items/a9903fbbd26af6fba1b4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.885] ■ この記事はこんな人におすすめ
-- 本番環境のAWSセキュリティ対策を、これから導入・見直ししたい人
-- RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防いで何を防がないのかを整理できていない人
-- 対策ごとの月額コストの目安を把握して、チームで合意を取りたい人
-- 「入れたけど、通知がなくて誰も気づかなかった」を避けたい人
-■ この記事で得られること
-- 6つの対策（RDS暗号化／RDS自動バックアップ／AWS WAF／GuardDuty／CloudTrail／Inspector）の役割の違いがわかります
-- 各対策がどの攻撃経路に効いて、どこに効かないかを説明でき</description><guid isPermaLink="false">https://qiita.com/Nao52/items/a9903fbbd26af6fba1b4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>仕事のほとんどをAIに任せられるようになった営業が、じゃあ今何をそんなに忙しくしているのか。そもそも忙しいのか。</title><link>https://qiita.com/takasuke22/items/98f8ee67ebb2adc33242?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.886] この記事で言いたいことまとめ
-長いので、先に言いたいことだけ書いておきます。
-- 資料から成果物を作る仕事は、この一年でほとんどAIに任せるようになりました
-- 残ったのは、AIに渡すinputをもらいにいく仕事でした
-- inputには「頼めばもらえるもの」と「関係がないと出てこないもの」があって、差がつくのは後者だけです
-- 最近はやりのFDEも、よく見たら同じことをやっていました
-会社の総会でふと感じるわたし不要論
-こないだ社内の総会で、こういう問いかけがあったんです。
-この一年で、やらなくなったことは何ですか
-自分は「ほとんどの仕事が任せられるようになった」と答えました。
-雑な答えだな</description><guid isPermaLink="false">https://qiita.com/takasuke22/items/98f8ee67ebb2adc33242?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編</title><link>https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.887] はじめに
-私は10月に株式会社Sapeetに入社したのですが、その直前までコーヒー屋を経営していました（現在、移転準備中です）。ある日突然AIに絶望して、何を血迷ったのか、店舗勤務の経験もないままコーヒー屋をやろうと思い立ち、焙煎機を買ってひたすら豆を焼きまくっていた時期があります。
-コーヒーの焙煎は、皆さんの想像どおり、極めて感覚的で、勘と経験がものを言う世界です。いろいろな豆を焼き、焼き方を変えては試し、自分なりの味を追い求める。いわゆる職人の世界でまさに暗黙知の塊です。
-その道をじっくり極められたらよかったのですが、そんな時間はなかった！そこでAIの力を借りようと考えたのですが、簡単には</description><guid isPermaLink="false">https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>個人的な課題を解決するアプリをたくさん作ってくれてありがとうAI大好き！</title><link>https://qiita.com/okayus/items/abb0ecfb6ca82e5e5237?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.887] ひまプロ談話室のアドベントカレンダーの初日です！テーマは「AI大好き」ということで、Claude Codeに作ってもらったWebアプリを紹介していきます。アイディアや技術スタックなど何か皆さんのヒントになれば！
-※鬼滅の刃の若干のネタバレを含みます
-作ったもの一覧
-透き通る
-最新技術やニュースをキャッチアップできない。理由は基礎を理解できてないから。ということでどちらもカバーするニュースサイトを作ってみました。YouTubeが見えるまでに起きていることをレイヤー別にアニメーションで解説する教材と、日々のニュースをレイヤーにマッピングして解説するページがあります。日々のニュースはClaudeのス</description><guid isPermaLink="false">https://qiita.com/okayus/items/abb0ecfb6ca82e5e5237?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>「AIに仕事を奪われる？」｜今、求人が爆増中の言語TOP5</title><link>https://qiita.com/nuco_d/items/2509c81f812f2ceb5206?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.888] はじめに
-AIがコードを書く時代、エンジニアはもう要らない？
-CodexやClaude Code、GitHub Copilotなど、AIがコードを書いてくれるツールはもうすっかり当たり前になりました。作りたいものを日本語で伝えるだけで、数秒でコードが返ってきます。
-ここまで来ると、「今からプログラミング言語を学んでも意味ないのでは……？」と不安になりますよね。
-この記事では、まず求人データを見ながら、AIの時代にエンジニアの仕事が本当に減っているのかを確かめます。そのうえで、この2年で求人が大きく増えたプログラミング言語TOP5を、実際にどんな求人が出ているのか、年収はどのくらいかと合わせて紹</description><guid isPermaLink="false">https://qiita.com/nuco_d/items/2509c81f812f2ceb5206?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 08:47:57 +0000</pubDate></item><item><title>エヌビディアのフアンCEOに米議会は何を問うのか、日本時間12月1日午後11時から聴取が始まる</title><link>https://forbesjapan.com/articles/detail/109110?s=ns</link><description>[score: 0.889] エヌビディアの最高経営責任者（CEO）、ジェンスン・フアンは米国時間2026年12月1日から、米議会で議員の質問に答える。初日の下院での聴取は、日本時間12月1日午後11時から始まる予定だ。
-フアンは中国のテクノロジー企業幹部との不倫疑惑を受けてCEOを辞任したが、わずか11日で復帰した。不倫相手と報じられた女性が経営していた企業には、エヌビディアの人工知能（AI）向け先端半導体を中国へ密輸した疑いがある。
-米下院の非公開聴取と上院の公開公聴会
-米下院の外交委員会と中国特別委員会は米東部時間12月1日午前9時から、フアンに対する非公開の聴取を実施し、聴取内容を書面で記録する。下院外交委員会は開</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109110?s=ns</guid><pubDate>Tue, 01 Dec 2026 05:43:55 +0000</pubDate></item><item><title>なんと日本は1人当たりのサイバー攻撃被害数がアメリカ以上、2026年だけで漏洩した個人情報は6億件以上</title><link>https://gigazine.net/news/20261201-japan-cyber-attack/</link><description>[score: 0.889] なんと日本は1人当たりのサイバー攻撃被害数がアメリカ以上、2026年だけで漏洩した個人情報は6億件以上
-経済紙のFinancial Timesが日本のサイバー攻撃の事例を取り上げ、「人口当たりでアメリカより被害が大きい」とする専門家の指摘を紹介しました。
-Japanese companies hit by surge in cyber attacks
-https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084
-2026年はサイバー攻撃の事例が多発し、日本では数カ月の間に複数の企業から被害が相次いで報告されました。
-【企業一覧】</description><guid isPermaLink="false">https://gigazine.net/news/20261201-japan-cyber-attack/</guid><pubDate>Tue, 01 Dec 2026 07:02:59 +0000</pubDate></item><item><title>金融洗脳？ 頻発する情報漏えい、「NISA口座数3400万」政策と個人投資家の未来</title><link>https://forbesjapan.com/articles/detail/108845?s=ns</link><description>[score: 0.890] 個人投資家・中小企業の資産形成と資産防衛を支援する「メデュ」代表取締役 鹿子木健氏は、『なぜ金融の勝者はいつも同じ顔ぶれなのか 教養としての金融市場』(講談社+α新書) など多数の著書をもつ投資コンサルタントである。以下、鹿子木氏の寄稿でお届けする。
-個人投資家はシステムまで管理できない
-2026年11月17日、楽天証券は、第三者による不正アクセスに伴い、顧客情報の一部が漏えいした可能性を公表した。氏名や住所、年収・金融資産などを含む情報は最大約447万口座、顧客コードとログインIDは最大約1125万口座が対象とされた。パスワード等の漏えい、本件に起因する不正取引は、公表時点で確認されていない</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/108845?s=ns</guid><pubDate>Tue, 01 Dec 2026 05:43:55 +0000</pubDate></item><item><title>米国のAI輸出規制に潜む落とし穴、中国の国産技術がエヌビディアを脅かす</title><link>https://forbesjapan.com/articles/detail/109039?s=ns</link><description>[score: 0.895] ドナルド・トランプ大統領は、ジェンスン・フアンのエヌビディア復帰を望み、取締役会も最終的に同意した。取締役会は米国時間2026年11月8日、外国情報機関がフアンを工作の標的にした可能性をめぐる独立調査の開始を発表した。調査を監督するのは、独立取締役で構成する委員会だ。11月12日にはフアンが社長、最高経営責任者（CEO）、取締役を辞任した。
-取締役会は復帰の可能性を公に否定してから1週間もたたない11月23日、全会一致でフアンを3つの役職に復帰させた。エヌビディアは、復帰を決める前に米政府高官から意見が寄せられたことを認めた。独立調査は11月29日時点でも続いていた。
-フアン復帰が示す米国のA</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109039?s=ns</guid><pubDate>Tue, 01 Dec 2026 07:41:32 +0000</pubDate></item><item><title>エヌビディアCEOの議会聴取、情報特別委員会を除外か　民主党幹部が共和党に怒り</title><link>https://www.cnn.co.jp/usa/35255661.html</link><description>[score: 0.900] エヌビディアCEOの議会聴取、情報特別委員会を除外か （CNN） 米下院情報特別委員会のジム・ハイムズ筆頭委員（民主党）は11月30日、米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）に対する聴取から情報特別委員会が外されたことを明らかにし、「国家安全保障上重大な問題」の「真相究明を遅らせる恐れがある」と怒りをあらわに警告した。 ハイムズ氏によれば、共和党のリック・クロフォード委員長が情報特別委員会の除外を決めた。 ハイムズ氏は声明で、「下院情報特別委員会は機密情報の報告を定期的に受けており、いかにして半導体の輸出規制がかいくぐられたのか、なぜエヌビディアの最先端半導体が中</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255661.html</guid><pubDate>Tue, 01 Dec 2026 08:24:50 +0000</pubDate></item><item><title>国費1480億円の“日本版スターリンク”始動　主導・楽天が挑む2年4カ月の大勝負</title><link>https://www.itmedia.co.jp/news/article/2612/01/2000003451/</link><description>[score: 0.906] 国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負 11月9日、楽天モバイルと米AST SpaceMobileが新会社Rakuten ASTを設立し、総務省が1480億円を補助する衛星ダイレクト通信サービス整備事業「J-LEO」の衛星網構築に向けた活動を開始した。 これにより、楽天はAST SpaceMobileの既存衛星網を使ったサービス「Rakuten最強衛星サービス」の開発と並行して、日本が主体となっ...</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/01/2000003451/</guid><pubDate>Tue, 01 Dec 2026 09:39:27 +0000</pubDate></item><item><title>アンソロピック、次世代モデルの事前学習を6週延期　ペース調整や規制を提案</title><link>https://www.watch.impress.co.jp/docs/news/2160837.html</link><description>[score: 0.911] Anthropicのダリオ・アモデイCEOは30日、AI開発の「減速」について説明するブログ記事「We Must Pace the Frontier, Part 2」(フロンティアの歩みを調整しなければならない Part 2)を投稿した。AI開発のペース調整や法規制などを提案しており、同社においても11月に予定していた最新のフロンティアモデルの公開を6週間遅らせるなどペース調整を行なっているという。</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2160837.html</guid><pubDate>Tue, 01 Dec 2026 05:31:36 +0000</pubDate></item></channel></rss>
+「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？
+12月1日 20:57
+【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは
+12月1日 19:13
+井林大臣「ホームドア整備進むよう働き</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de84746</guid><pubDate>Tue, 01 Dec 2026 20:58:03 +0000</pubDate></item><item><title>北朝鮮キム総書記 習主席と関係発展を確認 対米も議論か</title><link>https://news.web.nhk/newsweb/na/nd-20261202de84745</link><description>[score: 0.890] 中国を国賓として訪問している北朝鮮のキム・ジョンウン（金正恩）総書記は1日に習近平国家主席と会談し、両国の伝統的な友好関係をさらに発展させる考えを確認しました。
+トランプ大統領がキム総書記との会談に…
+あわせて読みたい
+北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談
+12月1日 22:07
+「ウクライナから連れ去られた子ども3万8600人超」米大学 報告
+12月1日 19:35
+中国 高性能な歩行型ロボットの輸出規制 軍事転用懸念
+12月1日 19:44
+イスラエル首相候補とトランプ大統領が電話会談
+12月1日 22:15
+アンソロピック 次世代暗号の脆弱性発見「現実的脅威なし」
+1</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de84745</guid><pubDate>Tue, 01 Dec 2026 19:59:56 +0000</pubDate></item><item><title>円相場 一時1ドル＝160円台後半に FRBの利上げ観測で</title><link>https://news.web.nhk/newsweb/na/nd-20261202de84751</link><description>[score: 0.891] 1日のニューヨーク外国為替市場では、アメリカのFRB＝連邦準備制度理事会が今後も利上げを進めるとの観測を背景に、円を売ってドルを買う動きが進み、円相場は一時、1ドル＝160円台後半まで値下がりしました…
+注目ワード
+あわせて読みたい
+北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談
+12月1日 22:07
+「ウクライナから連れ去られた子ども3万8600人超」米大学 報告
+12月1日 19:35
+中国 高性能な歩行型ロボットの輸出規制 軍事転用懸念
+12月1日 19:44
+イスラエル首相候補とトランプ大統領が電話会談
+12月1日 22:15
+アンソロピック 次世代暗号の脆弱性発見「現実的</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de84751</guid><pubDate>Tue, 01 Dec 2026 19:05:35 +0000</pubDate></item><item><title>【AWS AI系サービス入門】Kiro入門</title><link>https://qiita.com/uyoshimo0106/items/e978b787bd2353d32189?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.904] はじめに
+皆様、こんにちは。
+近年、AI技術の発展が目まぐるしく、さまざまなAIモデルやエージェントサービスが提供されています。
+サービスがたくさんあって名前だけは聞いたことあるけど、何なのか分からず追いつけていない方(自分も含め)がいらっしゃると思います。
+そこでAWSのAI系サービスを題材に【AWS AI系サービス入門】と題して主なAI系サービスの概要と使い方をシリーズ化してお届けしたいと思います！
+シリーズ第1回目はソフトウェア開発の支援を行うKiroについて説明していきます。
+概要
+Kiroとは高品質なソフトウェアを作るためのAIエージェント搭載の統合開発環境です。Kiroはローカルマ</description><guid isPermaLink="false">https://qiita.com/uyoshimo0106/items/e978b787bd2353d32189?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 01 Dec 2026 20:17:09 +0000</pubDate></item></channel></rss>
