@@ -1,148 +1,123 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Wed, 02 Dec 2026 21:08:27 +0000</lastBuildDate><item><title>公明 安保3文書改定めぐり政府への提言案まとめる</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85375</link><description>[score: 0.859] 安全保障関連の3文書の改定をめぐり、公明党は焦点の1つとなる防衛費について持続可能な防衛力整備を支える安定財源を確実に確保するよう求めるなどとした政府への提言の案をまとめました。
-この中では防衛力…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 03 Dec 2026 20:54:52 +0000</lastBuildDate><item><title>米製造業新規受注、10月は1.0％増と予想上回る 機械の需要旺盛 - Reuters</title><link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3h0cV9qemN3M3V3b0I0NXktZ2F0cTJuektxZUdLMEtub0hQTmZqaUVkV1dnd3VHa2VqRFhldFBUTkM1UG1UVGlqSkJlSDNXNXZ1aXNhNUg5ZzFqWUNmTk9rV3diVThzR1ZFWDlsNVMwejB0czF4NEZiYlhRVk1BNzhiWjQ3QQ?oc=5</link><description>[score: 0.861] 米製造業新規受注、10月は1.0％増と予想上回る 機械の需要旺盛 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3h0cV9qemN3M3V3b0I0NXktZ2F0cTJuektxZUdLMEtub0hQTmZqaUVkV1dnd3VHa2VqRFhldFBUTkM1UG1UVGlqSkJlSDNXNXZ1aXNhNUg5ZzFqWUNmTk9rV3diVThzR1ZFWDlsNVMwejB0czF4NEZiYlhRVk1BNzhiWjQ3QQ?oc=5</guid><pubDate>Thu, 03 Dec 2026 17:15:31 +0000</pubDate></item><item><title>エヌビディア法務トップ、対中販売条件巡る中国企業の意見を米政権に報告 - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9yNG5RS3cwMEVLcGplQkpFX081ekZKSFM2aF9ZV2VQOTRBV0F4X085dWxxQ2d4NGFuelBtaFhaclFISlpVd1hDdGpwcTlTaHYwY180b0h0b1pvbFJ3S2lzTWEzTmZSWFViRktEaWNhS3gyZ1ItRkJWZ2lNdWJ4ZWs?oc=5</link><description>[score: 0.861] エヌビディア法務トップ、対中販売条件巡る中国企業の意見を米政権に報告 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTE9yNG5RS3cwMEVLcGplQkpFX081ekZKSFM2aF9ZV2VQOTRBV0F4X085dWxxQ2d4NGFuelBtaFhaclFISlpVd1hDdGpwcTlTaHYwY180b0h0b1pvbFJ3S2lzTWEzTmZSWFViRktEaWNhS3gyZ1ItRkJWZ2lNdWJ4ZWs?oc=5</guid><pubDate>Thu, 03 Dec 2026 12:22:23 +0000</pubDate></item><item><title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title><link>https://zenn.dev/mavericks/articles/e56d1c99eaeedf</link><description>[score: 0.862] この記事は Mavs Advent Calendar 2026 の3日目の記事です。 昨日のAI時代の歩き方の記事で予告したとおり、今日はパッケージマネージャーの話です。 今のプロジェクトでは、モノレポに対応しやすく、安定して使えそうなものということで pnpm を選んでいました。 ただ、直近の追加機能もありますし、あらためて考えると npm、pnpm、Bun、結局どれが良いのかは変わってくるのかなと思い、自分ならどれを選ぶかを考え直してみました！ yarn は自分がほとんど使ってきていないので、この記事では割愛します。 記載内容は 2026年12月初旬時点のものです。どのツールもリリー...</description><guid isPermaLink="false">https://zenn.dev/mavericks/articles/e56d1c99eaeedf</guid><pubDate>Thu, 03 Dec 2026 16:20:30 +0000</pubDate></item><item><title>ビットコインが急落。暗号技術を脅かす、AIへの警告を受けて</title><link>https://www.businessinsider.jp/article/2612-bitcoin-price-crashes-ai-encryption-breakthrough-fears-crypto/</link><description>[score: 0.863] - AIを活用した暗号解読のブレークスルーへの懸念が高まるなか、ビットコインは3日（木・米時間）に下落した。
+- 国家安全保障局（NSA）などは、AIの進歩が重要な暗号システムに「重大な脅威」をもたらすと警告した。
+- こうしたシステムの一部は、ビットコインやイーサリアムなどの暗号資産を支える技術の基盤となっている。
+暗号を脅かす大規模なAIブレークスルーへの懸念が、ビットコインやその他の暗号資産を大きく押し下げている。
+国家安全保障局（NSA）と多数のテクノロジー企業が、新たな暗号標準への迅速な移行を求める声明を発表した後、デジタル資産の価格は3日（木・米時間）に約14％下落した。
+5万20</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-bitcoin-price-crashes-ai-encryption-breakthrough-fears-crypto/</guid><pubDate>Thu, 03 Dec 2026 16:06:14 +0000</pubDate></item><item><title>ChatGPTのdotsがPlusプランにも開放。自前VMとブラウザで先回りして働くパーソナルAIアシスタント</title><link>https://www.techno-edge.net/article/2026/12/03/5890.html</link><description>[score: 0.863] OpenAIは12月2日、ChatGPTの常時稼働型アシスタント「dots」を、日本を含む全世界のChatGPT Plus利用者に開放しました。
+これまで個人向けには月額100ドルからのProでないと使えなかったdotsが、月額20ドルのPlusでも利用できるようになります。
+■ 継続・先回りで働くAIパーソナルアシスタント
+dotsは、目標を伝えると会話を閉じた後も見張りや作業を続け、変化に気付けば先回りして知らせるAIアシスタント。
+OpenAIが挙げる使い方の例は、
+・定期的な請求内容を確認して、もっと安くなるプランを探す
+・買ったものが直後に値下げされていないかチェックして、価格保証や</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/03/5890.html</guid><pubDate>Thu, 03 Dec 2026 05:33:13 +0000</pubDate></item><item><title>米当局によるロシア人記者拘束「不当」、釈放なければ対応も＝ロ外務省 - Reuters</title><link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1E5T3NWLWl0R3FfTkUtZksxWmt3YnN3NXZ1MWVxdXFiendnRy1Wa011LS1DVjk1TmxtQlJMWnRaWGl6UmxOTU1FZmxjdkJUd0Fra05yblBIUzlLQzlOSDVNZ3E1elhzNWJycDY0OVFGaE5GWkctS3hoTGkyX3N5c2tya3JIWUE?oc=5</link><description>[score: 0.864] 米当局によるロシア人記者拘束「不当」、釈放なければ対応も＝ロ外務省 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1E5T3NWLWl0R3FfTkUtZksxWmt3YnN3NXZ1MWVxdXFiendnRy1Wa011LS1DVjk1TmxtQlJMWnRaWGl6UmxOTU1FZmxjdkJUd0Fra05yblBIUzlLQzlOSDVNZ3E1elhzNWJycDY0OVFGaE5GWkctS3hoTGkyX3N5c2tya3JIWUE?oc=5</guid><pubDate>Thu, 03 Dec 2026 14:23:20 +0000</pubDate></item><item><title>身体 Reliability Engineering</title><link>https://zenn.dev/knowledgework/articles/body-reliability-engineering</link><description>[score: 0.864] この記事は ナレッジワーク Advent Calendar 2026 3日目の記事です。 お久しぶりです yuma です。 AI によるパラダイムシフトの中でいかがお過ごしでしょうか？ AI がどれだけ発達しようと身体を動かす喜びは残り続けるだろうと感じています。 なので、今日は僕が実践している健康習慣を SRE っぽく紹介しようと思います。 コンセプトは意志の力に頼らず、頑張らなくても回る仕組みで睡眠・食事・運動を整えることです。 これを通じて皆さんが健康のためのアクションをひとつでもしてくれたら嬉しいです。 科学的な根拠はない部分もありますし、N = 1 なのであくまで参考程度にして...</description><guid isPermaLink="false">https://zenn.dev/knowledgework/articles/body-reliability-engineering</guid><pubDate>Thu, 03 Dec 2026 16:20:30 +0000</pubDate></item><item><title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title><link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link><description>[score: 0.864] Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表、Anthropicに関する発表） AI Factoriesは顧客のデータセンターにAI基盤を構築する AWS AI Factoriesは1年前に発表されたサービスです。顧客のデータセンター内にAWSがAWS TrainiumプロセッサやN……</description><guid isPermaLink="false">https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</guid><pubDate>Thu, 03 Dec 2026 15:44:00 +0000</pubDate></item><item><title>ロシア、ポーランドにミサイル迎撃を行わないよう警告「対抗措置取る」</title><link>https://www.afpbb.com/articles/-/3665544</link><description>[score: 0.865] ロシア、ポーランドにミサイル迎撃を行わないよう警告「対抗措置取る」 ロシア大統領府のドミトリー・ペスコフ報道官（2025年5月9日撮影）。(c)Alexander Zemlianichenko / POOL / AFP 【12月3日 AFP】ロシア大統領府（クレムリン）は3日、ポーランドに対し、ウクライナ上空でのロシアのミサイル迎撃を行わないよう警告した。マルコ・ルビオ米国務長官が、こうした迎撃について「問題になると...</description><guid isPermaLink="false">https://www.afpbb.com/articles/-/3665544</guid><pubDate>Thu, 03 Dec 2026 19:50:09 +0000</pubDate></item><item><title>【Hothotレビュー】 Air派も本気で乗り換え検討か!? 300g超軽い“触れる”16型MacBook Pro</title><link>https://pc.watch.impress.co.jp/docs/column/hothot/2161222.html</link><description>[score: 0.865] Hothotレビュー
+Air派も本気で乗り換え検討か!? 300g超軽い“触れる”16型MacBook Pro
+2026年12月3日 11:29
+Appleは変わらない。正確にいうと、無駄に変えることがない。多くのPCが毎年デザインを変更しているが、AppleのMacBookシリーズは、基本的に本体のデザインだけでなく、サイズすらも変更せずに何年も継続して販売する。それだけ一度決めたデザインにこだわりがあるということなのだろう。
+そんなAppleが「PROLED XDRディスプレイ」を搭載し、 Macとしては初めてメインディスプレイのタッチ操作に対応したMacBook Pro を10月28日に</description><guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2161222.html</guid><pubDate>Thu, 03 Dec 2026 12:05:58 +0000</pubDate></item><item><title>クールジャパン機構「期限待たず廃止すべき」有識者会議が結論</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85913</link><description>[score: 0.865] 500億円を超える累積赤字を抱える官民ファンド、「クールジャパン機構」をめぐり経営の実態について検証してきた経済産業省の有識者会議は、機構の今後のあり方について、存続の期限を待たずに速やかに廃止すべき…
 注目ワード
 あわせて読みたい
-防衛費 関連経費あわせて2031年度GDP比3％程度に 調整続く
-12月2日 12:16
-維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出”
-12月2日 17:37
-滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す
-12月3日 0:01
-ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも
-12月3日 0:02
-【詳しく】ルフィ強盗事件 死</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85375</guid><pubDate>Wed, 02 Dec 2026 16:39:03 +0000</pubDate></item><item><title>iOSアプリを作るならCloudKitは外せない - Lento con forza</title><link>https://kouki.hatenadiary.com/entry/2026/12/03/001136</link><description>[score: 0.859] iOSアプリを作るならCloudKitは外せない - Lento con forza これはkouki_dan ひとりアドベントカレンダー3日目の記事です。 p.hatena.ne.jp 僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベ...</description><guid isPermaLink="false">https://kouki.hatenadiary.com/entry/2026/12/03/001136</guid><pubDate>Wed, 02 Dec 2026 17:20:22 +0000</pubDate></item><item><title>トランプ氏指名の判事承認300人に、共和が民主多数派前に駆け込み - Reuters</title><link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxORE5pc2lrZWtJd1A1bFRQUnhIbldMaVVOWGpsVzRJV0xEeEt3d3MzMmE5M09BVDFNVDBmX0lkRGg2MVJFeUF1dFMxTkNSZlc3SUEwZW5aYVlMbEU5bjBWb19zeUxhdjJWMUlFTlVVdTBFbUJQamtVQ2ZIc1dWeno1bnVSdzlrelJ4cHVR?oc=5</link><description>[score: 0.859] トランプ氏指名の判事承認300人に、共和が民主多数派前に駆け込み Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiiwFBVV95cUxORE5pc2lrZWtJd1A1bFRQUnhIbldMaVVOWGpsVzRJV0xEeEt3d3MzMmE5M09BVDFNVDBmX0lkRGg2MVJFeUF1dFMxTkNSZlc3SUEwZW5aYVlMbEU5bjBWb19zeUxhdjJWMUlFTlVVdTBFbUJQamtVQ2ZIc1dWeno1bnVSdzlrelJ4cHVR?oc=5</guid><pubDate>Wed, 02 Dec 2026 20:11:59 +0000</pubDate></item><item><title>Epic Gamesのバージョン管理システム「Lore」、デスクトップクライアントがオープンソース化。VS Code向けの拡張機能も登場した｜ゲームメーカーズ</title><link>https://gamemakers.jp/article/2026_12_02_152596/</link><description>[score: 0.860] Epic Gamesのバージョン管理システム「Lore」、デスクトップクライアントがオープンソース化。VS Code向けの拡張機能も登場した｜ゲームメーカーズ 「Lore Desktop」は、手元のLoreリポジトリを閲覧・管理するためのデスクトップクライアントです。リポジトリのクローンや変更のコミット、ブランチの操作、競合の解決などがアプリ上で可能。Windows（x64）、mac... yuiseki %E3%81%82%E3%81%A8%E3%81%A7%E8%AA%AD%E3%82%80</description><guid isPermaLink="false">https://gamemakers.jp/article/2026_12_02_152596/</guid><pubDate>Wed, 02 Dec 2026 20:48:52 +0000</pubDate></item><item><title>通信アプリ上で476万件のIDやクレカ情報など公開、不正アクセス行為助長　容疑で京都の高校生を逮捕｜京都新聞デジタル　京都・滋賀のニュースサイト</title><link>https://www.kyoto-np.co.jp/articles/-/1837033</link><description>[score: 0.861] 通信アプリ上で476万件のIDやクレカ情報など公開、不正アクセス行為助長 容疑で京都の高校生を逮捕｜京都新聞デジタル 京都・滋賀のニュースサイト 秘匿性の高い通信アプリ上で、会員制映像配信サービスのログインに必要なアカウント情報や他人のクレジットカード情報を公開して、不正アクセスを助長したとしたとして、京都府警サイバー捜査課と京都府警下京署... yuiseki %E3%81%82%E3%81%A8%E3%81%A7%E8%AA%AD%E3%82%80</description><guid isPermaLink="false">https://www.kyoto-np.co.jp/articles/-/1837033</guid><pubDate>Wed, 02 Dec 2026 20:48:52 +0000</pubDate></item><item><title>小惑星の砂から生命に不可欠なリンの化合物を検出</title><link>https://news.web.nhk/newsweb/na/nd-20261202de85334</link><description>[score: 0.861] NASA＝アメリカ航空宇宙局の探査機が持ち帰った小惑星の砂から、生命に不可欠なリンの化合物が検出されたと、日本を中心とする国際研究グループが発表しました。グループによりますと、こうした化合物が地球外の…
+免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも
+12月3日 18:37
+北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意
+12月3日 20:54
+漫画家 つのだじろうさん死去「恐怖新聞」「うしろの百太郎」
+12月3日 12:50
+個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策
+12月3日 19:48
+ガソリン価格への補助 き</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85913</guid><pubDate>Thu, 03 Dec 2026 16:11:21 +0000</pubDate></item><item><title>Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け</title><link>https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17</link><description>[score: 0.866] この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、フロントエンドエンジニアの金城です。 Next.js（App Router）で開発中、たまに以下のエラーに出くわすことがあります。 「Server ActionかRoute HandlerでしかCookieを変更できない」という内容はわかるのでさっと対応することが多いのですが、いつも次のような疑問が浮かんできます。 そもそも、なぜこの制約があるのか？ "use server" を付ければ解決するのか？ Server ActionとRoute Handler、どちらに寄せるべきなのか？ そこで本記事では、この制...</description><guid isPermaLink="false">https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17</guid><pubDate>Thu, 03 Dec 2026 20:23:24 +0000</pubDate></item><item><title>“トランプ大統領 ヘグセス国防長官の後任を検討”米メディア</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85976</link><description>[score: 0.866] アメリカの有力紙はトランプ大統領がヘグセス国防長官の後任について周辺に意見を求めていると報じました。
+ヘグセス長官にはイランへの軍事作戦などをめぐり議会から批判が出ていて、交代すれば今後の国防予算案…
+あわせて読みたい
+イスラエル軍 ヨルダン川西岸で「違法な入植拠点を摘発」
+12月3日 21:24
+“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙
+11月29日 11:34
+スペースX “イランが攻撃に「スターリンク」利用”報道を否定
+11月30日 14:15
+【アメリカ中間選挙2026 特集ページ】
+NATO外相会合“ロシアの脅威高まる”抑止力の強化など確認
+12月3日 8:31
+中国</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85976</guid><pubDate>Thu, 03 Dec 2026 15:43:00 +0000</pubDate></item><item><title>中国による沖縄･尖閣の先制攻撃は99･99％ないのに…元防衛研究所所員が語る日本だけ｢台湾有事｣が過熱するワケ</title><link>https://president.jp/articles/-/123513</link><description>[score: 0.867] 中国による沖縄･尖閣の先制攻撃は99･99％ないのに…元防衛研究所所員が語る日本だけ｢台湾有事｣が過熱するワケ 「2027年までに台湾有事が起きる」のウソ ――五十嵐先生の新著は『台湾有事』（中公新書）というタイトルですが、当初はそれを書名にすることだけは避けたいと編集者に伝えていたそうですね。 【五十嵐】近年の日本での「台湾有事は自明の前提である」との語られ方に疑問や違和感を持っていました。いつ起きるのか、起き...</description><guid isPermaLink="false">https://president.jp/articles/-/123513</guid><pubDate>Thu, 03 Dec 2026 09:12:40 +0000</pubDate></item><item><title>“高市首相から「財務省なぎ倒すの手伝って」" 自民議員が説明</title><link>https://news.web.nhk/newsweb/na/nd-20261204de86010</link><description>[score: 0.869] 高市総理大臣は3日、自民党の議員連盟から介護報酬の引き上げなどの要望を受けました。このあと要望した議員は、記者団に対し、高市総理大臣が「財務省をなぎ倒すのを手伝ってほしい」と述べて、介護現場で働く人の…
+あわせて読みたい
+アイドルグループの画像をSNSに無断投稿か 会社員を書類送検
+12月3日 18:03
+免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも
+12月3日 18:37
+北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意
+12月3日 20:54
+漫画家 つのだじろうさん死去「恐怖新聞」「うしろの百太郎」
+12月3日 12:50
+体操 塚原光男さん死去 78歳 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261204de86010</guid><pubDate>Thu, 03 Dec 2026 18:40:59 +0000</pubDate></item><item><title>Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook</title><link>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</link><description>[score: 0.869] 佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ちになり（平均 6.4 体のうち実際に動いていたのは 2.8 体だけ）、84 回の並列マージのうち 47 回でコンフリクトが起きて合計 405 行のコードが失われ、初期 issue が片付いたあとは 158 ...</description><guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</guid><pubDate>Thu, 03 Dec 2026 20:23:24 +0000</pubDate></item><item><title>AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開</title><link>https://gigazine.net/news/20261203-how-to-reduce-token-usage/</link><description>[score: 0.870] AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開
+複数のAIモデルを共通のAPIで利用できるサービス「OpenRouter」が、AIエージェントのトークン使用量を実際に測定し、コストを削減するために有効な4つの方法を公開しました。
+How to Reduce Token Usage in AI Agents (Measured)
+https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/
+AIエージェントは作業を進めるたびにAIモデルを呼び出し、AIの動作を規定</description><guid isPermaLink="false">https://gigazine.net/news/20261203-how-to-reduce-token-usage/</guid><pubDate>Thu, 03 Dec 2026 12:44:23 +0000</pubDate></item><item><title>情報BOX：エヌビディアＣＥＯの上院公聴会証言の要点 - Reuters</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHNSX1oweGw0MFF2cGF3Ui1WR2pEY0NVTXBaMnBtSmRTVC1oTFBfU3FsUDBWSHhvTXJsNDJlZF94TlFOV25ZVU9zREZwbWJNbU1ITHVOc1hWV3NUMDUwY1I0LTQ5TWlDblJQZEJyNnVNd2Q1MnU0QzJaMTY0bXc3MTNVTW1DQnJQZzJWT3NR?oc=5</link><description>[score: 0.871] 情報BOX：エヌビディアＣＥＯの上院公聴会証言の要点 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHNSX1oweGw0MFF2cGF3Ui1WR2pEY0NVTXBaMnBtSmRTVC1oTFBfU3FsUDBWSHhvTXJsNDJlZF94TlFOV25ZVU9zREZwbWJNbU1ITHVOc1hWV3NUMDUwY1I0LTQ5TWlDblJQZEJyNnVNd2Q1MnU0QzJaMTY0bXc3MTNVTW1DQnJQZzJWT3NR?oc=5</guid><pubDate>Thu, 03 Dec 2026 19:26:39 +0000</pubDate></item><item><title>How to Stop AI Coding Assistants from Leaking Your API Keys (4-Layer Defense Guide)</title><link>https://dev.to/vinittailor/how-to-stop-ai-coding-assistants-from-leaking-your-api-keys-4-layer-defense-guide-j3l</link><description>[score: 0.871] You're debugging a failed Stripe charge in a Flutter app. You ask Cursor or Claude Code what went wrong, and the agent does the sensible thing: it reads the Debug Console, opens .env to check the config, and runs flutter run again to reproduce the error. In about ten seconds, your live secret key, a</description><guid isPermaLink="false">https://dev.to/vinittailor/how-to-stop-ai-coding-assistants-from-leaking-your-api-keys-4-layer-defense-guide-j3l</guid><pubDate>Thu, 03 Dec 2026 16:34:40 +0000</pubDate></item><item><title>同性カップルの海外の婚姻 国内で認める判断 家裁尼崎支部</title><link>https://news.web.nhk/newsweb/na/nd-20261204de86027</link><description>[score: 0.871] フランスで結婚した日本人とフランス人の同性カップルについて、神戸家庭裁判所尼崎支部は「憲法は同性婚を許容しており、婚姻は日本の法律上、有効に成立している」として、兵庫県尼崎市に対して、海外で作成された…
 注目ワード
 あわせて読みたい
-【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに
-12月2日 20:19
-政府 データセンター誘致に積極関与の方針を正式表明
-12月2日 18:42
-高市首相「いい肉の日」のSNS投稿“一部写真 権利者了承得ず”
-12月2日 18:13
-馬喰町突き落とし殺人事件“男性なら道連れにされるかも”供述
-12月2日 13:06
-支援金概要 “支給対象は勤労者の半数</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de85334</guid><pubDate>Wed, 02 Dec 2026 16:39:03 +0000</pubDate></item><item><title>RTL-SDR Blogドングルの選び方と購入先について</title><link>https://nishikazu0417.com/2026/12/02/2280/</link><description>[score: 0.862] RTL-SDR Blogドングルの選び方と購入先について 最近, SDR(Software Defined Radio: ソフトウェア定義無線)が盛り上がってきているので, 入門機として人気のRTL-SDR Blogドングルの購入について注意点を2点ほどまとめました. ・RTL-SDR Blogドングルの各モデル... yuiseki %E3%81%82%E3%81%A8%E3%81%A7%E8%AA%AD%E3%82%80</description><guid isPermaLink="false">https://nishikazu0417.com/2026/12/02/2280/</guid><pubDate>Wed, 02 Dec 2026 20:48:52 +0000</pubDate></item><item><title>「作成者は正気ですか？」ある神戸大学の教員が、教員必修のクイズの内容に異議をXへ投稿→人文系の存在意義に関する議論にまで発展する</title><link>https://togetter.com/li/2777850</link><description>[score: 0.863] 「作成者は正気ですか？」ある神戸大学の教員が、教員必修のクイズの内容に異議をXへ投稿→人文系の存在意義に関する議論にまで発展する 蓉堂居士 @rongtangjushi 神戸大学内の教員は必修の「研究倫理」のテキスト＆クイズの内容が、狂気の沙汰であり、唖然としている。 「人文学・社会科学系は、日本語で論文を書くために国際ルールに疎く、研究倫理が低い」という趣旨を学ばさせられ、さらにはクイズ形式で「正解」だと答えさせられる。 作成者は正気です...</description><guid isPermaLink="false">https://togetter.com/li/2777850</guid><pubDate>Wed, 02 Dec 2026 20:17:05 +0000</pubDate></item><item><title>統合ブラウザと Browser Use の使い分け、結局どっち？（VS Code 1.147）</title><link>https://qiita.com/shahin0809/items/a6ee5cabc6ada68d7649?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.863] はじめに
-こんにちは！一人アドカレ二日目！「ログイン済みのブラウザ、エージェントに触らせていいのかな…」と毎回ちょっと悩んでいた Microsoft Student Ambassador/Github Copilot User Group Japan運営のロホマン シャヒンです！
-この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の2日目です！
-この記事が少しでも参考になったら、ぜひいいね・共有をお願いします。
-間違っている箇所や「ここが分かりにくかった」という指摘は、やさ</description><guid isPermaLink="false">https://qiita.com/shahin0809/items/a6ee5cabc6ada68d7649?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 02 Dec 2026 20:40:14 +0000</pubDate></item><item><title>SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita</title><link>https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&amp;utm_medium=twitter&amp;utm_source=twitter_share</link><description>[score: 0.863] SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに 先日、AWS Certified Solutions Architect - Associate（SAA）に合格しました。 その後、AWSの学習教材である「AWS SimuLearn」に取り組み始め、クラウドプ</description><guid isPermaLink="false">https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&amp;utm_medium=twitter&amp;utm_source=twitter_share</guid><pubDate>Wed, 02 Dec 2026 16:29:55 +0000</pubDate></item><item><title>フアン氏、エヌビディア年次会議に予告なく登場＝報道 - Reuters</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2I2dUo3bU1WRXRJaFU5VFFqcWp6SnVQalVEX2M4VU5HSFRpdnRZb3EtU0pUSGJHYnlpemtEMVdEVjhFRXhnd1ptMmtKc2g3YmhBTV9zYzhKd3R4M0tHRXU4eHMzMEdKU2JmMFpRd3M5ak1qN1djcWN3N0JLc2xOZUFDa1BaS1k0blFZR2h3?oc=5</link><description>[score: 0.865] フアン氏、エヌビディア年次会議に予告なく登場＝報道 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2I2dUo3bU1WRXRJaFU5VFFqcWp6SnVQalVEX2M4VU5HSFRpdnRZb3EtU0pUSGJHYnlpemtEMVdEVjhFRXhnd1ptMmtKc2g3YmhBTV9zYzhKd3R4M0tHRXU4eHMzMEdKU2JmMFpRd3M5ak1qN1djcWN3N0JLc2xOZUFDa1BaS1k0blFZR2h3?oc=5</guid><pubDate>Wed, 02 Dec 2026 16:58:38 +0000</pubDate></item><item><title>維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出” | NHKニュース</title><link>https://news.web.nhk/newsweb/na/nd-20261202de85149</link><description>[score: 0.866] 安全保障関連の3文書の改定で焦点の1つとなっている防衛費をめぐって、日本維新の会の藤田共同代表は、財源は増税に頼らず、租税特別措置の廃止を含めた行財政改革などで捻出すべきだという考えを示しました。
-…
+アイドルグループの画像をSNSに無断投稿か 会社員を書類送検
+12月3日 18:03
+免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも
+12月3日 18:37
+北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意
+12月3日 20:54
+漫画家 つのだじろうさん死去「恐怖新聞」「うしろの百太郎」
+12月3日 12:50
+体操 塚原光男さん死</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261204de86027</guid><pubDate>Thu, 03 Dec 2026 20:32:12 +0000</pubDate></item><item><title>押井守監督が語る、「ボトムズ」を新たに作るための継承と線引き【『装甲騎兵ボトムズ 灰色の魔女』インタビュー前編】｜最新の映画ニュースならMOVIE WALKER PRESS</title><link>https://press.moviewalker.jp/news/article/1455804/</link><description>[score: 0.874] 押井守監督が語る、「ボトムズ」を新たに作るための継承と線引き【『装甲騎兵ボトムズ 灰色の魔女』インタビュー前編】｜最新の映画ニュースならMOVIE WALKER PRESS 1983年にテレビシリーズが放送され、以来40年以上にわたってファンに愛されてきた戦場ロボットアニメの金字塔「装甲騎兵ボトムズ」。その完全新作であり、サンライズ50周年記念作品として全二部作で劇場公開され... asakura-t</description><guid isPermaLink="false">https://press.moviewalker.jp/news/article/1455804/</guid><pubDate>Thu, 03 Dec 2026 13:05:43 +0000</pubDate></item><item><title>核兵器禁止条約会議議長「核の傘はリスク」参加働きかけ強化</title><link>https://news.web.nhk/newsweb/na/nd-20261204de86030</link><description>[score: 0.875] 国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。 …
 あわせて読みたい
-【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに
-12月2日 20:19
-馬喰町突き落とし殺人事件“男性なら道連れにされるかも”供述
-12月2日 13:06
-千葉 女性殺害 元交際相手に警察が女性に連絡しないよう指導
-12月2日 12:19
-大リーグ 労使交渉が合意に至らず「ロックアウト」実施
-12月2日 14:25
-北朝鮮キム総書記と中国習主席が再び意見交わす
-12月</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de85149</guid><pubDate>Wed, 02 Dec 2026 18:47:44 +0000</pubDate></item><item><title>独財務相、ＡＩ利益集中のリスク警告 欧州の独自対応呼びかけ - Reuters</title><link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0xCa2RpSXB3Um9Wc0xxOXczQ0Ztb0l3YUZvdWdGc3Bndzg3ajVvV25vdnB2UkhmNm5FcFJLSXNJRTFYRmh4aTN4V0p1UFg1VnFSWTR4Y0JsZk4xWFpqV0V2Nmt6MFVfSFBYOXhwc3hTR2U4RXZpcnVhV3k0U3VqRE5UVEtpcGpIOXJn?oc=5</link><description>[score: 0.867] 独財務相、ＡＩ利益集中のリスク警告 欧州の独自対応呼びかけ Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0xCa2RpSXB3Um9Wc0xxOXczQ0Ztb0l3YUZvdWdGc3Bndzg3ajVvV25vdnB2UkhmNm5FcFJLSXNJRTFYRmh4aTN4V0p1UFg1VnFSWTR4Y0JsZk4xWFpqV0V2Nmt6MFVfSFBYOXhwc3hTR2U4RXZpcnVhV3k0U3VqRE5UVEtpcGpIOXJn?oc=5</guid><pubDate>Wed, 02 Dec 2026 20:11:59 +0000</pubDate></item><item><title>米商務長官、17日に上院銀行委で証言へ エヌビディア巡り - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWnRyWWZFNkZ4Rkt3SFltbjdGMmQ0YkwtLTl3NEZTX28yWEp6S3BnUWFRRklOcXVMaERXdXBRMzh4cTJSNEJyTlIwTldQVENDMXVROTFKcVoyWnRRcVlkdEltUlA0Y3FQdE1TWDFPS3lqdm5sTl9iSjFtQ0JFeWc?oc=5</link><description>[score: 0.867] 米商務長官、17日に上院銀行委で証言へ エヌビディア巡り Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWnRyWWZFNkZ4Rkt3SFltbjdGMmQ0YkwtLTl3NEZTX28yWEp6S3BnUWFRRklOcXVMaERXdXBRMzh4cTJSNEJyTlIwTldQVENDMXVROTFKcVoyWnRRcVlkdEltUlA0Y3FQdE1TWDFPS3lqdm5sTl9iSjFtQ0JFeWc?oc=5</guid><pubDate>Wed, 02 Dec 2026 16:58:38 +0000</pubDate></item><item><title>2周年を迎えた MCP の現在地：Skills・Elicitation・Tasks を動かして確かめた</title><link>https://qiita.com/Syoitu/items/a8e162345511633f45a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.869] 前書き
-2026年11月24日で、MCP（Model Context Protocol）が公開から2周年を迎えました。
-直近1年で、MCP サーバーから手順書を配る Skills over MCP、作業の途中でユーザーに確認する Elicitation、長い処理をあとで受け取る Tasks の3つが、使える形で出そろいました。
-Claude Code でも v2.1.332 で Skills over MCP にベータ対応しています。
-ただ、名前だけ並べても「で、何がうれしいの？」 となりますよね。
-今回は、これまで困っていたことと今回の変更を対にして、3つを順に見ていきます！
-MCP と 2</description><guid isPermaLink="false">https://qiita.com/Syoitu/items/a8e162345511633f45a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 02 Dec 2026 20:40:14 +0000</pubDate></item><item><title>Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita</title><link>https://qiita.com/yuyanz/items/157311f02ee40910fc22</link><description>[score: 0.871] Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita はじめに Copilotに日程調整メールを書いてもらう。 ⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。 ⇒その場では直る。 ⇒次に別のチャットでメールを頼んだ際、また同じことを指摘する。 ・・・面倒ですよね。 これを解決する方法の１つとして、「いいなぁ」と思った記事を検証したので紹介します。 その場の...</description><guid isPermaLink="false">https://qiita.com/yuyanz/items/157311f02ee40910fc22</guid><pubDate>Wed, 02 Dec 2026 19:40:51 +0000</pubDate></item><item><title>武藤大使がロシア高官と会談 懸案解決へ 意思疎通継続で一致</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85378</link><description>[score: 0.871] ロシアに駐在する日本の武藤大使がロシア外務省の高官と会談し、日本側がロシアの治安機関に拘束されている北海道新聞の記者の即時解放などを求める中、懸案の解決に向けて意思疎通を継続することで一致しました。 …
+北朝鮮キム総書記 国賓訪中終え帰国へ 対米念頭に中朝の思惑は
+12月3日 11:49
+イスラエル野党議員「アラブ系政党頼らず」連立協議に影響も
+12月3日 17:53
+世界最大級の「野生生物のための橋」 カリフォルニア州で開通
+12月3日 15:55
+ロシア“北朝鮮が軍事支援一時停止”情報「でっちあげ」と否定
+12月3日 8:45
+NATO外相会合“ロシアの脅威高まる”抑止力</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261204de86030</guid><pubDate>Thu, 03 Dec 2026 20:32:12 +0000</pubDate></item><item><title>Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる</title><link>https://zenn.dev/kauche/articles/f8ca28fa05885f</link><description>[score: 0.876] この記事はカウシェ (Part 2) Advent Calendar 2026の3日目の記事です。 こんにちは、カウシェのつかびー(@tsukaby0) です。 カウシェは「100人で企業価値1兆円」を掲げていて、人数を増やさずにAIで価値を生む組織を目指しています。 エンジニアの間ではClaude Codeを使うのが当たり前になりましたが、社内を見渡すと、まだAIを使えていない業務や、活用がこれからの部署があります。そこで2026年10月から、Slackに常駐して依頼を受ける「AI社員」botを内製し、社内の一部業務を肩代わりさせています。 今回の記事では、その取り組みについてお話しし...</description><guid isPermaLink="false">https://zenn.dev/kauche/articles/f8ca28fa05885f</guid><pubDate>Thu, 03 Dec 2026 16:20:30 +0000</pubDate></item><item><title>「Claude」が自社データセンターで動くように　Anthropicが初のオンプレミス提供　AWSとタッグ</title><link>https://japan.cnet.com/article/35255772/</link><description>[score: 0.877] 米Amazon Web Services（AWS）と米Anthropicは米国時間12月2日、企業などが自社のデータセンターで生成AI「Claude」を動かせるようになったと発表した。Claudeのオンプレミス提供は初めて。機密データを外部に送らずにAIを利用できるため、厳格な情報管理や規制への対応が求められる金融機関や政府機関などでの活用を見込む。
+具体的には、顧客のデータセンター内にAWSがAI向けの計算機やネットワーク、ストレージなどを設置し、運用する「AWS AI Factories」を活用する。顧客は設置スペースと電力を用意し、システムの管理や運用はAWSが担う。
+開発者は、生成AI</description><guid isPermaLink="false">https://japan.cnet.com/article/35255772/</guid><pubDate>Thu, 03 Dec 2026 14:47:45 +0000</pubDate></item><item><title>安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も</title><link>https://news.web.nhk/newsweb/na/nd-20261203de86007</link><description>[score: 0.877] 安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ、こうした基本理念の維持が重要だという認識を示す方向で調整して…
 あわせて読みたい
-北海道新聞の記者拘束“取材以外の活動が理由”とロシア外務省
-12月3日 5:30
-北朝鮮キム総書記と中国習主席が再び意見交わす
-12月2日 19:30
-米エヌビディア スペースXと連携し宇宙でデータセンター構築へ
-12月2日 12:53
-“投資の神様”バフェット氏 死去 96歳 国内外から追悼
-12月2日 19:45
-「水のノーベル賞」受賞の国連大学教授 “水破産”に危機感
-</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85378</guid><pubDate>Wed, 02 Dec 2026 20:40:59 +0000</pubDate></item><item><title>StackChanに𝕏のDMが届いたことを教えてもらいたい！</title><link>https://qiita.com/Kaitou/items/5a0ba79667924eb03f17?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] 先日、ずっと欲しかったStackChanをいただいてしまったので、僕の秘書として運用すべくあれやこれやをいじってみようと考えています。
-手始めに𝕏のDM（チャット）の通知に気づかないことが多いので、その取り漏らしを減らすべくStackChanに手伝ってもらうためにいじってみました。
-StackChan歴、1ヶ月未満なのでお手柔らかにお願いします🙏🏻
-【はじめに】たどり着いた構成
-StackChanとの会話機能を残したまま、外部からの自動通知機能を加える場合は、下記のような構成にして実現しています。
-- stackchan-idf
-- sanoTTS-jp
-- Gemini Live
-- Ope</description><guid isPermaLink="false">https://qiita.com/Kaitou/items/5a0ba79667924eb03f17?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 02 Dec 2026 20:40:14 +0000</pubDate></item><item><title>炬燵どらごんとは何者だったのか―発信力の虚像とネット言論の脆弱さ｜炬燵どらごん</title><link>https://note.com/okotatsudoragon/n/nbd967c168df8</link><description>[score: 0.874] 炬燵どらごんとは何者だったのか―発信力の虚像とネット言論の脆弱さ
-～X大量凍結の氷河期に考える、発信力の虚像とネット言論の脆弱さ～
-おこたつ生きとったんかワレ
-久々にnoteを更新する。というか、5年ぶりだし初めてのちゃんとした記事だな。「炬燵どらごん」として公に向けた発信をするのは、久し振りのこととなる。このハンドルネームに心当たりのある方は「何してたんだ？」「生きとったんかワレ」と思われるだろうが、X（旧Twitter）アカウントが凍結されても人は死なない。Xという便所のクソ拭き紙が使えなくなったくらいで健康を損ねている場合ではないのだ。
-しっかりと生きている。仕事は充実しているし、欲しい</description><guid isPermaLink="false">https://note.com/okotatsudoragon/n/nbd967c168df8</guid><pubDate>Wed, 02 Dec 2026 20:17:05 +0000</pubDate></item><item><title>AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で</title><link>https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000</link><description>[score: 0.874] AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で これはウェブサステナビリティ Advent Calendar 2026 3日目の記事です。「サステナビリティ」というものにどう接するかの考えを書いてみます。 adventar.org AIのない世界にはもう戻れない 昨今、AIのためのデータセンターへの反対運動が起きたりしていて、AIと環境問題は相反するもの、敵対するもののように語られたり...</description><guid isPermaLink="false">https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000</guid><pubDate>Wed, 02 Dec 2026 20:06:28 +0000</pubDate></item><item><title>ガソリン価格への補助 きょうから段階的に縮小 12月中に5円分</title><link>https://news.web.nhk/newsweb/na/nd-20261202de85335</link><description>[score: 0.875] 政府によるガソリン価格に対する補助が3日から段階的に縮小されます。補助の水準はレギュラーガソリン1リットルあたりで3日からは2円分縮小され、今月中にはあわせて5円分縮小される予定です。
-中東情勢を…
+北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意
+12月3日 20:54
+アイドルグループの画像をSNSに無断投稿か 会社員を書類送検
+12月3日 18:03
+免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも
+12月3日 18:37
+漫画家 つのだじろうさん死去「恐怖新聞」「うしろの百太郎」
+12月3日 12:50
+体操 塚原光男さん死去 78歳 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de86007</guid><pubDate>Thu, 03 Dec 2026 20:04:36 +0000</pubDate></item><item><title>ウーバーイーツ 加盟店との契約めぐり公取委が聴き取り</title><link>https://news.web.nhk/newsweb/na/nd-20261204de86020</link><description>[score: 0.878] フードデリバリー大手の「ウーバーイーツジャパン」が、店頭と同じ価格で商品を提供するサービスをめぐって、一部の加盟店と契約する際に、他のデリバリー業者との取り引きを制限していた可能性があるとして、公正取…
+注目ワード
 あわせて読みたい
-滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す
-12月3日 0:01
-ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも
-12月3日 0:02
-【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに
-12月2日 20:19
-高市首相「いい肉の日」のSNS投稿“一部写真 権利者了承得ず”
-12月2日 18:13
-馬喰町突き落とし殺人事件“男性なら道連れにされ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de85335</guid><pubDate>Wed, 02 Dec 2026 20:40:59 +0000</pubDate></item><item><title>運動習慣のある60代女性 就労率や社会参加の意識が高い傾向に</title><link>https://news.web.nhk/newsweb/na/nd-20261202de85326</link><description>[score: 0.879] 健康的に生活できる期間を示す「健康寿命」への意識が高まる中、長期間運動を続ける女性は運動習慣のない女性に比べて、働いている人の割合や社会参加への意識が高い傾向があるという調査結果がまとまりました。専門…
+アイドルグループの画像をSNSに無断投稿か 会社員を書類送検
+12月3日 18:03
+免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも
+12月3日 18:37
+北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意
+12月3日 20:54
+漫画家 つのだじろうさん死去「恐怖新聞」「うしろの百太郎」
+12月3日 12:50
+体操 塚原光男さん死</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261204de86020</guid><pubDate>Thu, 03 Dec 2026 20:04:36 +0000</pubDate></item><item><title>エヌビディアの法務責任者がフアンと異なる証言、対中輸出巡り米政権にも疑念</title><link>https://forbesjapan.com/articles/detail/109295?s=ns</link><description>[score: 0.879] 米下院議員は米国時間12月2日夜、エヌビディアの法務責任者ティム・テターが非公開聴取で、ジェンスン・フアン最高経営責任者（CEO）の12月1日の議会証言と複数の点で食い違う証言をしたと明らかにした。
+人工知能（AI）半導体を手がけるエヌビディアは、米国の輸出規制を順守していたのか。中国への半導体販売を認める過程で、トランプ政権はどのような役割を果たしたのか。
+億万長者でもあるフアンは12月3日午前10時（日本時間12月4日午前0時）から開かれる米上院銀行委員会の公開公聴会に出席する予定だ。公開証言を数時間後に控え、輸出規制の順守と政権の関与を巡る疑念が一段と強まった。
+フアンのCEO辞任と復帰</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109295?s=ns</guid><pubDate>Thu, 03 Dec 2026 11:14:14 +0000</pubDate></item><item><title>消費税 定数削減 野党は並行審議認めず 会期延長の見方も</title><link>https://news.web.nhk/newsweb/na/nd-20261204de86032</link><description>[score: 0.880] 国会の会期末が迫る中、与党側は、参議院で食料品の消費税減税関連法案の審議を積み重ねるとともに、衆議院議員の定数削減法案を早期に審議入りさせ、ともに会期内に成立させたい考えです。
+これに対し野党側は、…
 あわせて読みたい
-滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す
-12月3日 0:01
-ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも
-12月3日 0:02
-【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに
-12月2日 20:19
-高市首相「いい肉の日」のSNS投稿“一部写真 権利者了承得ず”
-12月2日 18:13
-馬喰町突き落とし殺人事件“男性なら道連れに</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261202de85326</guid><pubDate>Wed, 02 Dec 2026 20:40:59 +0000</pubDate></item><item><title>トークンとバジェットを燃やしていけ - Hatena Developer Blog</title><link>https://developer.hatenastaff.com/entry/2026/12/01/180000</link><description>[score: 0.880] トークンとバジェットを燃やしていけ - Hatena Developer Blog こんにちは。CTOのid:motemenです。 以前にも書いたとおり、はてなでは「バリューストリームを激流にする」というスローガンのもと、AIによってプロダクト開発と組織を変革させる取り組みを続けています。 激流に... yuiseki %E3%81%82%E3%81%A8%E3%81%A7%E8%AA%AD%E3%82%80</description><guid isPermaLink="false">https://developer.hatenastaff.com/entry/2026/12/01/180000</guid><pubDate>Wed, 02 Dec 2026 20:48:52 +0000</pubDate></item><item><title>【速報】AWSが1.1兆パラメータの怪物「Amazon Ergo」を投下！発表直後に日本語で競合7モデルとガチバトルさせたら、まさかの弱点が見えた</title><link>https://qiita.com/s3kzk/items/13c482f46ff4cadeff6e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] こんにちは、はしもと（仮名）です。
-はじめに
-日本時間の 12 月 2 日未明（現地時間 12 月 1 日）、AWS re:Invent 2026 の基調講演で、Amazon がオープンウェイトモデル Amazon Ergo を発表しました（Amazon の発表）。総パラメータは 1.1 兆、1 トークンあたりに動くのは 550 億の MoE（Mixture of Experts）モデルです。重みは Hugging Face で公開され、同じ日から Amazon Bedrock でも呼び出せます。
-発表のニュースは英語圏で次々に出ていますが、日本語で実際にどれくらい使えるのかは、発表資料からは</description><guid isPermaLink="false">https://qiita.com/s3kzk/items/13c482f46ff4cadeff6e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 02 Dec 2026 20:40:14 +0000</pubDate></item><item><title>円相場 一時1ドル＝161円台半ば 市場介入への警戒感も高まる</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85393</link><description>[score: 0.882] 2日の外国為替市場では、アメリカのFRB＝連邦準備制度理事会が利上げを継続していくという観測を背景に、円を売ってドルを買う動きが進み、一時およそ4か月ぶりに1ドル＝161円台半ばまで値下がりしました。…
+片山財務相がベッセント長官と会談 為替など高い警戒感で一致
+12月4日 4:04
+アイドルグループの画像をSNSに無断投稿か 会社員を書類送検
+12月3日 18:03
+免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも
+12月3日 18:37
+北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意
+12月3日 20:54
+漫画家 つのだじろうさん死去「恐怖新</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261204de86032</guid><pubDate>Thu, 03 Dec 2026 20:32:12 +0000</pubDate></item><item><title>“疑惑の女性がフアン氏にエヌビディアへ就職依頼”米メディア</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85993</link><description>[score: 0.882] エヌビディアのジェンスン・フアンCEOと親密な関係にあり、中国の情報機関との関係が疑われている女性がフアン氏に対し、エヌビディアで働くことを求めていたとの証言をアメリカメディアが報じました。
+これ…
 あわせて読みたい
-片山財務相と米ベッセント財務長官 オンライン会談へ調整
-12月3日 5:22
-北朝鮮キム総書記 訪中 米朝首脳会談の可能性は 専門家に聞く
-12月2日 22:22
-米エヌビディア スペースXと連携し宇宙でデータセンター構築へ
-12月2日 12:53
-“投資の神様”バフェット氏 死去 96歳 国内外から追悼
-12月2日 19:45
-「水のノーベル賞」受賞の国連大学教授 “水破産</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85393</guid><pubDate>Wed, 02 Dec 2026 20:40:59 +0000</pubDate></item><item><title>国会会期末へ 与党“2法案会期内成立を”野党“延長か判断を”</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85369</link><description>[score: 0.882] 国会の会期末が来週12日に迫るなか、与党側は食料品の消費税減税関連法案と衆議院議員の定数削減法案を参議院で並行して審議し、会期内に成立させたいとしています。これに対して野党側からは丁寧な審議が必要だと…
-あわせて読みたい
-滋賀 日野町事件で検察 弁護団に“証拠の目的外使用”留意促す
-12月3日 0:01
-ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも
-12月3日 0:02
-【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに
-12月2日 20:19
-高市首相「いい肉の日」のSNS投稿“一部写真 権利者了承得ず”
-12月2日 18:13
-馬喰町突き落とし殺人事件“男性なら道連れに</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85369</guid><pubDate>Wed, 02 Dec 2026 20:40:59 +0000</pubDate></item><item><title>Lean4で『Vibe証明』駆動開発</title><link>https://qiita.com/dsol_takatsuru/items/4d3412f4d2b35635af03?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.882] この記事はNTTドコモソリューションズ Advent Calendar 2026 2日目の記事です。
-こんにちは、NTTドコモソリューションズの高鶴と申します。ネットワーククラウド事業本部という部署で、NWインフラ管理等のシステム開発の技術面をサポートする仕事をしています。
-1. 『Vibe証明』駆動開発とは？
-私が最近試しているやり方に、適当な名前を付けてみたものです。
-やることは単純:
-- 人間が「プログラムに何を保証してほしいか」をLeanで書く
-- 実装と証明はAIに頑張ってもらう
-- Leanに証明を機械的に検査してもらう
-ポイントは
-- AIが証明を間違えても、Leanがその証明が</description><guid isPermaLink="false">https://qiita.com/dsol_takatsuru/items/4d3412f4d2b35635af03?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 02 Dec 2026 20:40:14 +0000</pubDate></item><item><title>設計は意思決定。ほぼやり直しの手戻りを経て学んだこと</title><link>https://qiita.com/Gaakuu/items/a7100996dcff690a5ded?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] この記事は リンクアンドモチベーション Advent Calendar 2026 の2日目の記事です。
-はじめに
-株式会社リンクアンドモチベーションの青木です。
-AIの進化で、実装はAIに任せられるようになりました。一方で設計は、人間が勘所を理解していないとAIを使ってもうまくいかないと感じています。
-私は今年、いくつかの機能の設計を担当しました。その中には、設計をほぼやり直すことになった大きな手戻りもありました。
-この記事では、その経験からの学びを2点まとめます。
-1. 仕様から逆算して設計しない
-私の最初の失敗は、設計を仕様起点で考えてしまっていたことです。
-仕様を満たす動作をするシステム</description><guid isPermaLink="false">https://qiita.com/Gaakuu/items/a7100996dcff690a5ded?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 02 Dec 2026 20:40:14 +0000</pubDate></item><item><title>北海道新聞の記者拘束“取材以外の活動が理由”とロシア外務省</title><link>https://news.web.nhk/newsweb/na/nd-20261203de85389</link><description>[score: 0.892] ロシアの治安機関に拘束された北海道新聞の記者についてロシア外務省の報道官は、取材以外の活動を行っていたことが拘束された理由だと主張し、記者への対応は最終的には裁判所が判断すると説明しました。日本側は即…
-あわせて読みたい
-武藤大使がロシア高官と会談 懸案解決へ 意思疎通継続で一致
-12月3日 5:32
-ロシア拘束の北海道新聞記者 妻が手記を公開【全文掲載】
-11月26日 14:01
-北海道新聞記者の妻の手記 ロシア国営メディアも報じる
-11月28日 5:25
-高市首相 プーチン氏との意見交換踏まえ"北方墓参再開で努力"
-12月1日 19:15
-ことしの検索大賞に「りくりゅう」 俳優部門では中島</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85389</guid><pubDate>Wed, 02 Dec 2026 20:40:59 +0000</pubDate></item><item><title>Claude Code実装中の「この場合はどうしますか？」をなくしたくて、実装を任せきるスキルを作った</title><link>https://qiita.com/Katsu30/items/0ce8587aa2702bc49747?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.900] この記事は「Schoo Advent Calendar 2026」の2日目です。
-AI にコードを書いてもらっていると、途中の承認や確認の質問で何度も手が止まってしまいます。書き終わったあとも、本当に合っているのかを結局自分で確かめ直すことになりがちです。
-この記事では、この悩みをどう考えて、どんなスキルを作って解いたのかを紹介します。
-この記事で分かること
-- AI に実装を任せると、どこで止まり、なぜ仕上がりを信頼できないのか
-- 人の判断を作戦書のレビュー1回に集め、残りを関門で確かめる体制の作り方
-- 3か月運用して見えた良かった点・困った点と、そのまま試せるスキルの例
-2つのスキルで</description><guid isPermaLink="false">https://qiita.com/Katsu30/items/0ce8587aa2702bc49747?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 02 Dec 2026 20:40:14 +0000</pubDate></item></channel></rss>
+エヌビディアCEO 半導体のう回輸出の可能性を認める
+12月4日 4:51
+エヌビディア フアンCEO 議会下院の非公開聴取に疑惑否定
+12月2日 14:41
+アイドルグループの画像をSNSに無断投稿か 会社員を書類送検
+12月3日 18:03
+免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも
+12月3日 18:37
+北～西日本 急な雷雨 突風に注意 北海道 雪によ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85993</guid><pubDate>Thu, 03 Dec 2026 20:32:12 +0000</pubDate></item><item><title>フアン氏は先端半導体開発に専念を、トランプ氏 エヌビディア調査巡り - Reuters</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE5mMlNtYms5eDZMRzhIV0lqSmU1SmxJN3hwN2l3ajdRS3ZOai15cTdpSmRzTUszTFN1NnNmMWU4MmlxNExCUG05RGwxNUgyLXUydE9VYi1QclFuSWtGWmduSkpHMWhSeGhhVVl6MUdfMlF4OVUwaEFBWHhJZXRISE9TR3ZCVEd1NGVhMHV3?oc=5</link><description>[score: 0.889] フアン氏は先端半導体開発に専念を、トランプ氏 エヌビディア調査巡り Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE5mMlNtYms5eDZMRzhIV0lqSmU1SmxJN3hwN2l3ajdRS3ZOai15cTdpSmRzTUszTFN1NnNmMWU4MmlxNExCUG05RGwxNUgyLXUydE9VYi1QclFuSWtGWmduSkpHMWhSeGhhVVl6MUdfMlF4OVUwaEFBWHhJZXRISE9TR3ZCVEd1NGVhMHV3?oc=5</guid><pubDate>Thu, 03 Dec 2026 18:19:50 +0000</pubDate></item></channel></rss>
