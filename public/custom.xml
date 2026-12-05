@@ -1,98 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 04 Dec 2026 10:33:31 +0000</lastBuildDate><item><title>第1回 アプリケーションを何をもって「妥当」とするか  ―Claude Shipの活用を例にして―</title><link>https://gihyo.jp/article/2026/12/next-dev-with-claude-code-01?utm_source=feed</link><description>[score: 0.876] 「Claude Code」
-本連載では、刻々と変わるAIとClaude Codeの情報をキャッチアップし、エンジニアの目線から注目機能やその動作原理、また現場で役立つTIPS、エンジニアなら知っておくべき情報を発信します。
-コードのアウトプットが速くなった代償
-AIを使えば、人間の何倍ものスピードでコードが出来上がります。
-その速さに、人間による確認が追いつかなくなってきています。
-コードの確認にかかる時間は長くなっています。次々と作られるPRの差分を読み、変更の意図を理解し、既存の機能への影響を調べる必要があるためです。
-テストが追加されていても、そのテストが必要な条件を確かめているかどうか</description><guid isPermaLink="false">https://gihyo.jp/article/2026/12/next-dev-with-claude-code-01?utm_source=feed</guid><pubDate>Fri, 04 Dec 2026 01:37:10 +0000</pubDate></item><item><title>第一ライフ、AI「Claude Mythos」で病歴など個人情報防御　サイバー攻撃に先手 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUB2525B0V21C26A1000000/</link><description>[score: 0.876] 第一ライフ、AI「Claude Mythos」で病歴など個人情報防御 サイバー攻撃に先手 - 日本経済新聞 最先端の人工知能（AI）を使ったサイバー防御が広がってきた。第一ライフグループは2027年2月にも米アンソロピックの「クロード・ミュトス」のアクセス権を得る。生命保険会社は病歴など機微な個人情報を扱う。高... Cherenkov ミュトス適用前にターゲットにしてくださいってリクエストしてるようなもんだろ</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUB2525B0V21C26A1000000/</guid><pubDate>Fri, 04 Dec 2026 09:32:43 +0000</pubDate></item><item><title>ウォール街大手の2027年予測一覧：S&amp;P500、AI投資、注目セクターの見通しは？</title><link>https://www.businessinsider.jp/article/2612-2027-stock-market-predictions-wall-street-banks/</link><description>[score: 0.877] - 今年は相場が大きく変動したものの、ウォール街は2027年に向け、株式市場に極めて強気の見方を示している。
-- S&amp;P 500の平均目標株価は8638で、現在の水準から16％の上昇を示唆している。
-- アナリストは企業の業績が引き続き堅調に推移すると予想する一方、設備投資が減速するリスクを注視している。
-2026年は株式市場にとって波乱の1年となったが、ウォール街はこの激しい変動が、新年を迎える頃には完全に過去のものになると期待している。
-ウォール街の大手銀行は、来年の市場見通しを相次いで発表している。最近のAI関連株の急落にもかかわらず、地政学リスクや金利上昇、メガキャップのテクノロジー企</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-2027-stock-market-predictions-wall-street-banks/</guid><pubDate>Fri, 04 Dec 2026 09:03:31 +0000</pubDate></item><item><title>楽天証券、情報漏れで被害補償検討 「調査チーム」に外部専門家 - Reuters</title><link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXFEVDRoY2VtSURWMThCU3pZbEVVNklOUVJ6WER5U0Z6TE1OdGhnbWI2V05YRnh2SGF3Q2RYNEtMa21RUkpYQmF1Yk95RVBRX2c5dHZ1cEpONlpVTDg3ajZJUW0tMnBjUTlsLTYxTkZsdUtXQ29PY2RnVmg3WjVJRlJSTFhGS3Q0YlF6dUFmaVdSdw?oc=5</link><description>[score: 0.877] 楽天証券、情報漏れで被害補償検討 「調査チーム」に外部専門家 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXFEVDRoY2VtSURWMThCU3pZbEVVNklOUVJ6WER5U0Z6TE1OdGhnbWI2V05YRnh2SGF3Q2RYNEtMa21RUkpYQmF1Yk95RVBRX2c5dHZ1cEpONlpVTDg3ajZJUW0tMnBjUTlsLTYxTkZsdUtXQ29PY2RnVmg3WjVJRlJSTFhGS3Q0YlF6dUFmaVdSdw?oc=5</guid><pubDate>Fri, 04 Dec 2026 09:47:50 +0000</pubDate></item><item><title>IT大手8社が耐量子暗号への移行加速を要請　すぐにしないといけない事などを整理｜morin_river</title><link>https://note.com/morin_river/n/na9a58af821bb</link><description>[score: 0.878] IT大手8社が耐量子暗号への移行加速を要請 すぐにしないといけない事などを整理｜morin_river （この記事はAIをサポートに使ってますが、基本人間が書いてます） この記事はIT会社のエンジニア向けには書いてますが、一般の方にも伝わりやすいように、出来るだけ丁寧に書きます。多分。 インターネットが壊れたかも！まにあえ〜まにあえ〜 なんて言ってる場合じゃないかもしれません。 アメリカのIT会社８社が、合...</description><guid isPermaLink="false">https://note.com/morin_river/n/na9a58af821bb</guid><pubDate>Fri, 04 Dec 2026 08:14:44 +0000</pubDate></item><item><title>Even G2がMuseやGrok Bot対応、『Museメガネ』にして使ってみた　Claude CodeやCodexカスタムエージェントも一般解禁</title><link>https://www.techno-edge.net/article/2026/12/04/5909.html</link><description>[score: 0.878] スマートグラス Even G2 が、Meta の Muse や xAI (SpaceXSI)のGrok Bot ほかに対応しました。
-標準の Even AI を設定から置き換えることで、Even G2 から直接 Muse やカスタムエージェントに話したり指示して、回答を眼の前に浮かぶ文字で読めるようになります。
-￥124,800
-(価格・在庫状況は記事公開時点のものです)
-新たに配信された Even アプリ v2.5.0の主な更新点は：
-・Even AI が Muse、Grok Bot、Hark Proおよびカスタムエージェントに対応
-・(Even R1リングの) 睡眠分析アルゴリズム改善。よ</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/04/5909.html</guid><pubDate>Fri, 04 Dec 2026 09:53:28 +0000</pubDate></item><item><title>なぜ仕様駆動開発をするのか？コンテキストエンジニアリングの観点から考える</title><link>https://qiita.com/yoshi1220/items/4c7be145cbcd4edfdc80?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.878] 最初に結論
-AIコーディングエージェント（以下、エージェント）に、
-必要な情報を、
-必要なときに、
-必要なだけ
-与えるためです。
-これが、コンテキストエンジニアリングの本質だと考えています。
-仕様駆動開発（Spec-Driven Development、以下SDD）の重要な価値の一つは、コンテキストエンジニアリングを一連の開発ワークフローで実現できることだと考えます。
-この記事では、AIコーディングエージェントを使った開発の経験はあるものの、まだ仕様駆動開発を実践したことがない方や、すでに実践しているものの、なぜ仕様駆動開発をするのかが、あまり腑に落ちていない方を主な対象としています。
-なぜそ</description><guid isPermaLink="false">https://qiita.com/yoshi1220/items/4c7be145cbcd4edfdc80?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 04 Dec 2026 08:23:20 +0000</pubDate></item><item><title>AI駆動開発で、ベロシティは1年かけて2倍、そこから1か月で5倍に —— 開発プロセスの自動化と、要件定義工程への越境 - SmartHR Tech Blog</title><link>https://tech.smarthr.jp/entry/2026/12/02/170145</link><description>[score: 0.879] AI駆動開発で、ベロシティは1年かけて2倍、そこから1か月で5倍に —— 開発プロセスの自動化と、要件定義工程への越境 - SmartHR Tech Blog こんにちは。SmartHRで学習管理機能の開発を担当しているronです。 この記事では、私たちのチームにおけるAI駆動開発の変化を、2つの期間に分けて振り返ります。一つは2025年10月から2026年10月中旬にかけての約1... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%8</description><guid isPermaLink="false">https://tech.smarthr.jp/entry/2026/12/02/170145</guid><pubDate>Fri, 04 Dec 2026 07:34:45 +0000</pubDate></item><item><title>自社のデータセンターでClaudeを動かす、AWSが機器の設置から運用まで担う「AI Factories」で初のオンプレミス提供 | テクノエッジ TechnoEdge</title><link>https://www.techno-edge.net/article/2026/12/03/5885.html</link><description>[score: 0.879] 自社のデータセンターでClaudeを動かす、AWSが機器の設置から運用まで担う「AI Factories」で初のオンプレミス提供 | テクノエッジ TechnoEdge AWSとAnthropicは12月2日（米国時間）、AIモデル「Claude」を顧客自身のデータセンター内で実行できる提供形態を発表しました。AWSの「AWS AI Factories」上で、Amazon Bedrockを通じて利用します。Claudeをオン... misshiki Anthropic Claudeが初のオンプレミス提供。顧客は自社データセンターの場所と電力を用意し、AWSが専用設備の設置・運用を担う。クラウド</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/03/5885.html</guid><pubDate>Fri, 04 Dec 2026 07:34:45 +0000</pubDate></item><item><title>Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵</title><link>https://pc.watch.impress.co.jp/docs/news/2161928.html</link><description>[score: 0.879] ニュース
-Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵
-2026年12月4日 12:01
-「Qwen3.8-27B」の性能を上回るQwen4世代の35Bモデルが、手元で動かせるようになった。AlibabaのAI開発チームQwenは12月4日(日本時間)、Qwen4世代で初のオープンウェイト(モデルの重み)となる「Qwen4-35B-A3B」を公開した。重みはHugging FaceやModelScopeからダウンロードできる。ライセンスは改変・再配布・商用利用を広く認める「Apache 2.0」となる。
-Qwen4-35B-A3B</description><guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161928.html</guid><pubDate>Fri, 04 Dec 2026 03:43:10 +0000</pubDate></item><item><title>【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速</title><link>https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/</link><description>[score: 0.880] - アンソロピックの最上位モデルが2割値下げされたほか、グーグルやOpenAIからも次世代モデルが続々と投入された。
-- バックグラウンドで作業を代行するグーグルの無料エージェント機能など、日本の利用者がすぐ試せる選択肢も拡大している。
-- プラン統廃合の動きも踏まえ、2026年12月時点の生成AI主要8サービスの最新料金プランを早見表で整理する。
-11月の生成AIサービスを振り返ると、主要各社の次世代モデルがほぼ同時に出そろった月だった。
-アンソロピックは9日、最上位モデル「Claude Fable 5.2」を公開するとともに、API価格は前世代から2割引き下げた。グーグルは11日〜18日に</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/</guid><pubDate>Fri, 04 Dec 2026 03:11:28 +0000</pubDate></item><item><title>オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？</title><link>https://gigazine.net/news/20261204-open-weight-model-score/</link><description>[score: 0.881] オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？
-各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「プロプライエタリ」なモデルに比べてどれほど性能差があるのか、LLMリサーチエンジニアのセバスチャン・ラシュカ氏が検証しました。
-How Far Behind Are Open-Weight Models? | Sebastian Raschka, PhD
-https://seb</description><guid isPermaLink="false">https://gigazine.net/news/20261204-open-weight-model-score/</guid><pubDate>Fri, 04 Dec 2026 10:03:11 +0000</pubDate></item><item><title>@ymotongpoo のポスト on X（2026-12-04 10:46） / X</title><link>https://x.com/ymotongpoo/status/2128667137762046067?s=12&amp;t=ub2Kg0FOSJYRG-42zysqIw</link><description>[score: 0.881] Yoshi Yamaguchi@ymotongpooShow translation「私は被害者です」みたいな面して書いてるけど、FUDやアジテーションをし続ける態度はいい加減にしたほうがいいよThis post is unavailable.1:46 AM · Dec 4, 2026·69.7KViews410170116
-himrock922@VTuberプロデュースしました(一旦)@himrock9227h直近、似たような経験しましたが、こういう人はそもそもイベントを「下に見ている」ので、自分にとって都合の良いイベントが出てきたとしても聞く耳持たないです。610K
-WaTabⓂ️🇺🇸🇯🇵</description><guid isPermaLink="false">https://x.com/ymotongpoo/status/2128667137762046067?s=12&amp;t=ub2Kg0FOSJYRG-42zysqIw</guid><pubDate>Fri, 04 Dec 2026 09:32:43 +0000</pubDate></item><item><title>AI依存の自覚なしが1割。精神的健康を守るAIとの付き合い方チェックリスト</title><link>https://forbesjapan.com/articles/detail/109148?s=ns</link><description>[score: 0.882] 誰にも言えないプライベートなことをAIに相談する人が増えているようだ。相手が人間ではないと思えば、なんでも話せる。しかし、頼り過ぎてしまうと日常生活に悪影響が出るのではないかと心配になる。そこでアウェアファイ「こころの総合研究所」は、生成AIの使い過ぎに関する調査を実施した。
-AIメンタルパートナー「アウェアファイ」の開発運営を行うアウェアファイの研究機関「こころの総合研究所」は、日本国内に在住し、対話型生成AIを使った経験のある18歳以上の男女984人を対象に調査を行ったところ、AIを使い始めてから、AIへの頼り方や生活の変化を感じている人が少なくないことがわかった。
-多かったのは「誰にも相</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109148?s=ns</guid><pubDate>Fri, 04 Dec 2026 08:42:56 +0000</pubDate></item><item><title>責任から検証へ ― AI 時代のレビューを考える</title><link>https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] はじめに
-こんにちは。ソーシャル経済メディア「NewsPicks」のエンジニアの荒井です。
-今年は AI が一気に広がり、そして進化した年でした。とくにエンジニアの仕事の仕方は大きく変わりました。もうコードはほとんど書いていないという方も多いと思いますし、レビューも徐々に AI に任せつつあるのではないでしょうか。
-かくいう私のチームも、最近はコードをほぼ自分で書かず、レビューも徐々に AI に任せつつありました。ふと気づくと、AI がレビューをして、それに AI が返答している。そんな世界になっていました。私は何をしているんだろう……と思う日もありました。
-そんなある日、チームの振り返りで「</description><guid isPermaLink="false">https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 04 Dec 2026 08:23:20 +0000</pubDate></item><item><title>フアン氏に19年から最高レベルの機密取扱資格、核計画へのアクセスも　CNN EXCLUSIVE</title><link>https://www.cnn.co.jp/usa/35255864.html</link><description>[score: 0.883] 連邦議会の上院銀行委員会で証言するエヌビディアのジェンスン・フアンCEO=12月3日、米首都ワシントン/Jose Luis Magana/AFP/Getty Images （CNN） エヌビディアのジェンスン・フアン最高経営責任者（CEO）は2019年に、米エネルギー省から米国の核計画に関する最重要機密へのアクセス権を与えられていたことが、複数の関係者の話で明らかになった。同氏は今年3月にトランプ米大統領直属の大統領技術諮問委員会（PCAST）の第一次メンバーに任命された時点でも、このアクセス権を持っていたとされる。 関係者の1人と事情を知るもう1人の人物によると、フアン氏の機密取り扱い資格は</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255864.html</guid><pubDate>Fri, 04 Dec 2026 09:03:36 +0000</pubDate></item><item><title>なんでも承認していたらDBにテキストを追加するだけで6秒かかるようになってしまった話</title><link>https://qiita.com/nprimem/items/393970c5ff287d296264?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] この記事は、本番環境などでやらかしちゃった人 Advent Calendar 2026 の参加記事です。
-今回の「本番環境」は、趣味の活動で使う便利ツールのものです。端的に言えば、使い捨てツールです。
-自分の名誉のために宣言しておきます。普段の仕事ではもっと真面目にレビューしています！
-リセット券が余っていた
-趣味の活動で、「こういうツールがあったら便利なんだよねえ」という話になりました。
-ちょうどその頃、僕はCodexに100ドル課金していて、リセット券が4枚余っていました。使い道に困っていました。
-僕「そのくらいならAIに丸投げすればすぐに作れると思うで」
-普段の業務ではAWSばかり使って</description><guid isPermaLink="false">https://qiita.com/nprimem/items/393970c5ff287d296264?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 04 Dec 2026 08:23:20 +0000</pubDate></item><item><title>「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう</title><link>https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/</link><description>[score: 0.885] 「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう（1/2 ページ）
-中国Alibaba Cloudは12月4日（現地時間）、新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。性能は同社の「Qwen3.8-27B」を上回り、約3倍のサイズの「Qwen3.8-Flash-Next」と同等だとうたっている。
-Alibaba Cloudは11月に「Qwen4」シリーズを発表し、フラグシップモデルとして「Qwen4-Max」のプレビュー版を同社サービス上で提供していた。今回発表したQwen4-3</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/</guid><pubDate>Fri, 04 Dec 2026 08:29:45 +0000</pubDate></item><item><title>共和党によるエヌビディアCEOの追加調査、トランプ氏は容認する姿勢　発言に微妙な変化も</title><link>https://www.cnn.co.jp/usa/35255830.html</link><description>[score: 0.885] 人工知能（AI）をめぐるIT企業幹部との会合の際、トランプ米大統領がエヌビディアのジェンスン・フアンCEOと話す様子＝9月29日/Kent Nishimura/AFP/Getty Images （CNN） トランプ米大統領は3日、米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）への支持を引き続き表明しつつも、共和党による追加調査を容認する姿勢を一定程度示した。 トランプ氏は米紙ニューヨーク・タイムズの「短時間の電話インタビュー」に応じ、「共和党議員は納得いくまで好きなように何でもやればいいと思う」と語った。 ブランチ司法長官や他の政権高官は、米国の輸出管理法違反の疑いを巡る</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255830.html</guid><pubDate>Fri, 04 Dec 2026 02:50:18 +0000</pubDate></item><item><title>あぁ、アドベントカレンダーを書かなくては</title><link>https://qiita.com/systemi-taka/items/b442841ff61bd269ab3b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.885] 絶望的にやる気が出ない
-さてさて、今年もアドベントカレンダーの季節がやってきました。
-頑張って良記事書くぞ！と張り切ったはいいものの、どうにもやる気が湧きません。。
-そんな自分の心の中を覗いてみると、
-- 今時AIの方が面白くて役に立つ正しい文章を書くし、私が文章を書くことに何か意味があるのだろうか
-- そう悲観的に考えずAIぶん回して自分はアイデア出しに専念してクオリティ高い記事を作ればいいのでは
-- それはみんなやり尽くしていることで、その行いや成果物の持つ価値は無いんじゃないか
-- Qiitaで記事書いても最近人が直接読むことは少なくなっているだろうし、AIサーチに文献として拾われるのが</description><guid isPermaLink="false">https://qiita.com/systemi-taka/items/b442841ff61bd269ab3b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 04 Dec 2026 08:23:20 +0000</pubDate></item><item><title>健康診断予約システムに不正アクセス 保険証番号など漏えい | NHKニュース</title><link>https://news.web.nhk/newsweb/na/nd-20261204de86424</link><description>[score: 0.886] 企業に健康管理システムを提供している「バリューHR」は、健康診断の予約システムが不正アクセスを受け、予約者の保険証の番号など12万8000人分あまりが漏えいしたと発表しました。
-会社によりますと、…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 05 Dec 2026 02:47:40 +0000</lastBuildDate><item><title>ホームドアではなく犯人が悪いのは間違いないが京アニ事件のときはガソリンの購入量規制の法律つくったじゃｎ</title><link>https://anond.hatelabo.jp/20261204213929</link><description>[score: 0.872] で？
+「犯人が悪い」と「環境を整えるべき」は両立する
+ガソリン規制は元手なんかほぼいらないけどホームドアは違うじゃん 下級国民を一匹でも多くブッ殺したくて仕方がない政治家や資本家が身銭を切るわけないじゃん
+JR、金持っとるやろ
+中国人は電車使えないようにすればいいよね。別に俺等は困らんし
+別の駅行くだけ 日本中全部がホームドア付きになったら別だが
+なら必要なのは中国人の総量規制じゃーの
+そもそもあそこまで覚悟決まってるレベルだと、ホームドアあったところで別の手段取るだけだよな
+ホームドアがあるのに突き落とそうと努力するか？w
+電車に限るとホームドアがなくてもナイフ持ち込まれたら終わりだからホー</description><guid isPermaLink="false">https://anond.hatelabo.jp/20261204213929</guid><pubDate>Sat, 05 Dec 2026 00:45:32 +0000</pubDate></item><item><title>【気象解説動画】季節外れの大雨に注意</title><link>https://news.web.nhk/newsweb/na/nd-20261205de86680</link><description>[score: 0.872] 6日・日曜日から前線が停滞して活動が活発になる見通しです。季節外れの大雨に注意してください。 画像をタップして動画をご覧ください。 （※5日のおはよう日本で放送。動画は1分56秒、データ放送ではご覧い…
+注目ワード
 あわせて読みたい
-個人情報漏えい5億8000万件超に セキュリティー会社調査
-12月4日 15:11
-【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧
-12月3日 18:57
-居住実態ないマンションに「空室税」 全国初の条例成立 神戸市
-12月4日 15:43
-静岡 菊川 3人殺害事件で無期懲役の判決 被害者の孫の被告に
-12月4日 15:34
-議長スイートルーム宿泊を航空券代水増して</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261204de86424</guid><pubDate>Fri, 04 Dec 2026 09:21:06 +0000</pubDate></item><item><title>100万トークン対応の軽量マルチモーダルMoEモデルQwen4-35B-A3Bがリリース</title><link>https://gihyo.jp/article/2026/12/qwen4-35b-a3b?utm_source=feed</link><description>[score: 0.887] Alibaba Qwenは2026年12月3日、総パラメータ数35B、アクティブパラメータ数3BのマルチモーダルMoEモデルQwen4-35B-A3Bを発表、Apache 2.0ライセンスのもとオープンウェイト版を公開した。
-Qwen4-35B-A3Bは、事後学習済みのマルチモーダルモデル。線形アテンション（Gated DeltaNet）とスパースアテンション（Qwen Sparse Attention）のハイブリッド構造を採用し、長い入力を扱う際のキャッシュ使用量を抑える設計となっている。追加の拡張設定なしで約100万トークンのコンテキスト長に対応する。また、N-gram埋め込みにより計算量</description><guid isPermaLink="false">https://gihyo.jp/article/2026/12/qwen4-35b-a3b?utm_source=feed</guid><pubDate>Fri, 04 Dec 2026 07:04:41 +0000</pubDate></item><item><title>トランプ・メディア株が8％急落、ビットコイン連動でトランプは資産64億円を失う</title><link>https://forbesjapan.com/articles/detail/109338?s=ns</link><description>[score: 0.888] トランプ・メディアの株価は、米国時間12月3日の取引で反発の動きから一転して下落した。暗号資産市場で幅広い売りが広がり主要なデジタル資産が値を下げるなか、ビットコインと連動性の高い同社の株価も下落している。
-トランプ・メディアの株価は、取引終了の直前に8％超下落して4.30ドル付近となり、先週記録した2026年の安値からの反発分を帳消しにする形となった。
-ドナルド・トランプ大統領が約41％の株式を保有する同社は米国時間11月30日、ビットコインによる資金調達と現金を用いて約9億ドル（約1440億円）の負債を完済したと発表していた。
-ビットコインのボラティリティ（価格変動）が続くなか、トランプ・</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109338?s=ns</guid><pubDate>Fri, 04 Dec 2026 04:48:27 +0000</pubDate></item><item><title>新人エンジニアがAI無しで1ヶ月実装してみた</title><link>https://qiita.com/a_solstice/items/f412795a9826a64bf671?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.888] はじめに
-2026年4月に入社した新卒1年目です。9月にプラットフォーム（PF）チームに配属されて、Rails の API と画面の実装をしています。
-配属されてすぐのころは、AIに書いてもらったコードを、自分の理解が追いつかないままPRにしていました。
-そんな中、訳あって1ヶ月だけAIにコードを書かせず、ログとソースを自分で読んで実装することになりました。
-そこに至った経緯と、やってみてどうだったかを書きます。
-AIとの付き合い方に迷っている新人の方の参考に、少しでもなれば嬉しいです。
-1. きっかけ：AIで書いたPRを、説明できなかった
-配属されてすぐのバグ修正は、原因の調査も修正コードも</description><guid isPermaLink="false">https://qiita.com/a_solstice/items/f412795a9826a64bf671?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 04 Dec 2026 08:23:20 +0000</pubDate></item><item><title>日沼諭史の「AI活用入門塾」 Anthropicのエージェント「Claude Duet」が登場、どんな風に使える？</title><link>https://ai.watch.impress.co.jp/docs/serial/beginner/2161471.html</link><description>[score: 0.897] 日沼諭史の「AI活用入門塾」
-Anthropicのエージェント「Claude Duet」が登場、どんな風に使える？
-2026年12月4日 07:00
-今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。
-AIプラットフォーマー各社が、今最も力を入れていると言っても過言ではないエージェントツール。OpenAIのdot、MetaのMuseなどが公開されたのに続き、Anthropicも「Claude Duet」というエージェントツールをリリースしました。現在はプレビュー版の段階ですが、どんなことができるのか</description><guid isPermaLink="false">https://ai.watch.impress.co.jp/docs/serial/beginner/2161471.html</guid><pubDate>Fri, 04 Dec 2026 09:32:43 +0000</pubDate></item><item><title>【分析】エヌビディアCEOに関するトランプ氏の新たな発言、政権の従来の説明とつじつま合わず</title><link>https://www.cnn.co.jp/usa/35255845.html</link><description>[score: 0.901] 米内務省で超党派の法案に署名し、法律を成立させた後のトランプ米大統領＝3日/Finn Gomez/Getty Images （CNN） トランプ米大統領は半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）について、超党派でさらなる調査を行うことに異存はなく、その中で重要な情報が明らかになる可能性があるとさえ示唆した。フアン氏をCEOに復帰させた時の姿勢とは、どうにもつじつまが合わない。 トランプ氏は米紙ニューヨーク・タイムズとの3日の短時間のインタビューで、「共和党議員は納得いくまで何でも好きなようにやればいい」と発言した。 フアン氏とエヌビディアに関して問題視すべき点は何もな</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255845.html</guid><pubDate>Fri, 04 Dec 2026 05:53:51 +0000</pubDate></item><item><title>楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず</title><link>https://www.itmedia.co.jp/news/article/2612/04/2000003740/</link><description>[score: 0.902] 楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず
-楽天証券は12月4日、顧客情報の漏えいについて第3報を発表した。システム公開前の最終確認に使う「ステージング環境」で、不正な通信を遮断する仕組みの設定が一部漏れていたことが、攻撃者の侵入につながったという。
-同社によると、攻撃者は10月27日、ステージング環境にある外部の業者が提供するAPIへの不正アクセスを始めた。11月8日には環境の内部に侵入。11日と、15日から16日にかけて顧客情報を外部に持ち出した。楽天証券のシステム担当者は、攻撃開始から約3週間後の16日に不正アクセスに気付き、ステージン</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/04/2000003740/</guid><pubDate>Fri, 04 Dec 2026 10:28:56 +0000</pubDate></item><item><title>楽天証券、情報漏えいで補償検討へ 本番データのテスト利用は社内規定違反</title><link>https://www.watch.impress.co.jp/docs/news/2162134.html</link><description>[score: 0.914] ニュース
-楽天証券、情報漏えいで補償検討へ 本番データのテスト利用は社内規定違反
-2026年12月4日 18:01
-楽天証券は4日、情報漏えい問題についての経緯報告とともに、預かり資産に被害が発生した場合は補償を検討すると発表した。また、テスト環境で本番データを利用し、流出に繋がった問題は、「社内規定に反していた」としている。
-同社では11月17日に、不正アクセスにより顧客情報の一部が漏えいした可能性があると発表。24日には、部店・お客様コード、ログインIDに限った漏えいは、約1,198万口座となり、氏名、生年月日、住所、電話番号などの個人情報が漏えいしたのが約441万件と報告していた。
-今回</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2162134.html</guid><pubDate>Fri, 04 Dec 2026 09:12:37 +0000</pubDate></item><item><title>楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入</title><link>https://www.techno-edge.net/article/2026/12/04/5908.html</link><description>[score: 0.916] 楽天証券は12月4日、11月17日に公表した顧客情報の漏えいについて、経緯と原因をまとめた第3報を公表しました。公開前の最終確認に使うステージング環境に外部から不正アクセスがあり、基幹データベースの更新試験のために保存していた本番データの一部を攻撃者が持ち出したと説明しています。
-漏えいした情報は11月24日の第2報で公表したものと同じです。氏名、生年月日、住所、電話番号などの個人情報が約441万件で、このうち約322万口座が口座を保有する顧客、約119万件が口座未開設の人の情報です。部店・お客様コードとログインIDに限った漏えいは約1198万口座です。同社は、ログインパスワードと取引暗証番号</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/04/5908.html</guid><pubDate>Fri, 04 Dec 2026 07:30:28 +0000</pubDate></item><item><title>お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券</title><link>https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</link><description>[score: 0.918] 2026年12月4日
-2026年11月17日（火）にお知らせした楽天証券株式会社（本社：東京都港区、代表取締役社長：楠 雄治、以下「当社」）で発生したお客様情報の漏えい事案について、引き続き、お客様ならびに関係者の皆様に多大なるご心配とご迷惑をおかけしておりますことを、心より深くお詫び申し上げます。
-お客様の大切な情報をお預かりする金融機関として、この事態を重く受け止め、当社では、楽天グループと楽天銀行を中心に、楽天グループ以外からも、専門知見を有するみずほフィナンシャルグループおよび外部専門家なども参加する「調査チーム」を設置し、専門的・公正な観点から事案を分析し、全容解明を進めております。</description><guid isPermaLink="false">https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</guid><pubDate>Fri, 04 Dec 2026 09:10:44 +0000</pubDate></item></channel></rss>
+消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”
+12月5日 5:01
+福岡県議会 海外活動経費の水増し 少なくとも4年前から
+12月5日 5:02
+入学金「二重払い」問題 負担軽減策とった大学は2割余
+12月5日 5:04
+ロシア核関連施設で火災 5人死亡 “住民などへの影響なし”
+12月5日 2:14
+LINEヤフー 利用者に無断で個人情報を外部企業</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261205de86680</guid><pubDate>Fri, 04 Dec 2026 23:33:11 +0000</pubDate></item><item><title>数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/</link><description>[score: 0.872] この記事は会員限定記事です
+数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ
+[会員限定記事]
+米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストドクター（博士研究員）を対象に実施したアンケート結果をまとめた。回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したりしていると回答した。
+同大数学科博士課程に在籍するアナ・ブランデンベルガー氏らがまとめた。AIを理由に将来の進路や研究計画の変更を決めた人は8%いた。検討を...</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/</guid><pubDate>Sat, 05 Dec 2026 00:43:35 +0000</pubDate></item><item><title>米アンソロピックとオープンＡＩのＡＩ、中国など国家ハッカーに脆弱＝ＦＴ - Reuters</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPUTdtbWgyV3Z1NVpHTU5EVndKSXMzbUFKUUkwQUVQTUJTR3JDc0g4UEpTQ1NwLW03V0tuOFZFRHlsd3FsOXR1eGh6OEdlQXU4MkFKNC1Cck40NlNrSEdxY3pMMm1odFNFSnRsYW9Yb0w2RU8xaTFIR3dJbkppVjY2SmFlZmNCTzFsd0RrdW53?oc=5</link><description>[score: 0.872] 米アンソロピックとオープンＡＩのＡＩ、中国など国家ハッカーに脆弱＝ＦＴ Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxPUTdtbWgyV3Z1NVpHTU5EVndKSXMzbUFKUUkwQUVQTUJTR3JDc0g4UEpTQ1NwLW03V0tuOFZFRHlsd3FsOXR1eGh6OEdlQXU4MkFKNC1Cck40NlNrSEdxY3pMMm1odFNFSnRsYW9Yb0w2RU8xaTFIR3dJbkppVjY2SmFlZmNCTzFsd0RrdW53?oc=5</guid><pubDate>Fri, 04 Dec 2026 22:50:04 +0000</pubDate></item><item><title>定理証明ガードレールで AI エージェントに業務ルールを守らせる - freee Developers Hub</title><link>https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails</link><description>[score: 0.872] 定理証明ガードレールで AI エージェントに業務ルールを守らせる - freee Developers Hub こんにちは。エンジニアの kyasu です（GitHub / LinkedIn）。 業務ルールが十数条、数十条と増えると、AI エージェントは悪意なく判断を誤ります。同じ依頼を同じように出しても、1 回目は正しく返金したのに、2... razokulover</description><guid isPermaLink="false">https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails</guid><pubDate>Sat, 05 Dec 2026 01:38:15 +0000</pubDate></item><item><title>https://global.fujitsu/ja-JP/pr/news/2026/12/04-02</title><link>https://global.fujitsu/ja-JP/pr/news/2026/12/04-02</link><description>[score: 0.872] https://global.fujitsu/ja-JP/pr/news/2026/12/04-02 yuiseki</description><guid isPermaLink="false">https://global.fujitsu/ja-JP/pr/news/2026/12/04-02</guid><pubDate>Sat, 05 Dec 2026 01:38:15 +0000</pubDate></item><item><title>バフェットが市場に勝った「3つの投資原則」と、個人投資家に勧めたS&amp;P 500連動ファンドの長期保有</title><link>https://forbesjapan.com/articles/detail/109304?s=ns</link><description>[score: 0.873] 米国時間2026年12月1日に96歳で死去した著名投資家ウォーレン・バフェットは、数十年にわたって株式市場の平均を上回る投資成績を上げてきた。優れた銘柄を選ぶ能力だけが、バフェットの強みだったわけではない。
+研究によると、バフェットの突出したリターン（投資収益率）を支えたのは、市場全体の値動きに対する反応が小さい低ベータ株への集中投資と、借り入れによる投資規模の拡大（レバレッジ）だった。極めて低いコストでの資金調達も欠かせなかった。金融経済学者のアンドレア・フラッツィーニ、デビッド・カビラー、ラッセ・ペダーセンは2013年、3つの原則を組み合わせた投資戦略を明らかにした。一般の投資家も、戦略を</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109304?s=ns</guid><pubDate>Fri, 04 Dec 2026 23:25:27 +0000</pubDate></item><item><title>AI時代の決断疲れ、よりよいビジネス判断を下すには</title><link>https://forbesjapan.com/articles/detail/109403?s=ns</link><description>[score: 0.873] 人工知能（AI）が日々の業務負担を軽くしてくれることを、多くの人が実感している。AIエージェントは出張の旅程作成を手伝い、SNS投稿文を瞬時に作成してくれる。ただし、それが機能するのは、どの判断を委ねるかを意識的に選んでいる場合に限られる。
+あなたもこうした不安を感じたことがあるかもしれない。会議と電話で一日を終えたあと、夕食に何を食べるかを決めるだけでも億劫に感じる。この精神的疲弊は、短期間に多くの選択を重ねた結果として生じる。つまり、あなたはおそらく決断疲れ、あるいは認知的過負荷の状態にある。連続して複数の選択を行うと、その後の判断の質が低下する、という考え方だ。
+ビジネスを含む人生の多く</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109403?s=ns</guid><pubDate>Sat, 05 Dec 2026 02:28:17 +0000</pubDate></item><item><title>AIが変える営業現場、事業開発プロフェッショナルが今強化すべき12のスキル</title><link>https://forbesjapan.com/articles/detail/109399?s=ns</link><description>[score: 0.873] 人工知能（AI）は、事業開発プロフェッショナルが見込み客を特定し、アカウントを調査し、アウトリーチを管理し、商談を営業パイプライン上で前進させる方法を変えつつある。こうした定型業務の自動化が進むなか、プロフェッショナルはテクノロジーが提供できるものを超えた価値を生み出すためのスキルを強化しなければならない。
+顧客ニーズの理解、情報の評価、信頼関係の構築、そして健全な商業判断を下す力は、事業開発の成功においてますます重要になっている。以下では、Forbes Business Development Councilのメンバーが、AIによって営業プロセスが再形成されるなかで価値を保ち続けるために、今</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109399?s=ns</guid><pubDate>Sat, 05 Dec 2026 01:26:09 +0000</pubDate></item><item><title>エヌビディア、四半期報告書の提出延期 フアン氏巡る取締役会の調査理由に - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBfOTlzWWZjRmQxZlN5ajdHckY0aE9ZV2JtNXVlS2ttblZiLWpBQXFCUTFVaHRMOWZNZ0tveXlrYmNQc3NTeDJPMFhrS3hEUTVHbmVzdW5QME1nbHF3NE84UUFFTnRyV0NHNmdhOTdFNTZEN20zWlR2M3NaTGQ4akE?oc=5</link><description>[score: 0.873] エヌビディア、四半期報告書の提出延期 フアン氏巡る取締役会の調査理由に Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTFBfOTlzWWZjRmQxZlN5ajdHckY0aE9ZV2JtNXVlS2ttblZiLWpBQXFCUTFVaHRMOWZNZ0tveXlrYmNQc3NTeDJPMFhrS3hEUTVHbmVzdW5QME1nbHF3NE84UUFFTnRyV0NHNmdhOTdFNTZEN20zWlR2M3NaTGQ4akE?oc=5</guid><pubDate>Fri, 04 Dec 2026 22:50:04 +0000</pubDate></item><item><title>トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”</title><link>https://news.web.nhk/newsweb/na/nd-20261205de86663</link><description>[score: 0.875] アメリカの半導体大手「エヌビディア」のジェンスン・フアンCEOが、連邦議会上院の公聴会で行った証言について、トランプ大統領は「彼が会社を去らなければならないような内容は何もなかった」と述べ、フアン氏が…
+あわせて読みたい
+ロシア核関連施設で火災 5人死亡 “住民などへの影響なし”
+12月5日 2:14
+フアンCEO公聴会 疑惑追及相次ぐ“う回輸出拠点”マレーシアは
+12月4日 20:40
+ゼレンスキー大統領“ロシアの軍産複合体施設を長距離攻撃”
+12月4日 21:08
+韓国当局 日本で入手のマンジャロなど転売投稿 92件摘発
+12月4日 17:37
+シリア軍幹部4人がサウジアラビアで死亡 フー</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261205de86663</guid><pubDate>Fri, 04 Dec 2026 20:18:50 +0000</pubDate></item><item><title>IMO 船舶の排出削減ルール合意見送り 発効時期遅れる見通し</title><link>https://news.web.nhk/newsweb/na/nd-20261205de86685</link><description>[score: 0.875] 船舶が排出する温室効果ガスを削減するための新たな国際的なルールの導入を目指す国連の専門機関、IMO＝国際海事機関の会合が開かれましたが、アメリカなどが内容の修正を求めるなか各国の意見の隔たりは埋まらず…
+あわせて読みたい
+米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に
+12月5日 0:41
+トランプ大統領 “G20にプーチン大統領は出席しないだろう”
+12月5日 5:16
+アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を
+12月5日 5:22
+核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕
+12月5日 7:13
+ロシア核関連施設で火災 5人死亡 “住民など</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261205de86685</guid><pubDate>Sat, 05 Dec 2026 01:30:49 +0000</pubDate></item><item><title>「不正アクセスは怖いからね！これでバッチリ！」ヨドバシに売ってる「LANケーブルロック」、本当に何のための商品なのか分からず怖い</title><link>https://togetter.com/li/2778673</link><description>[score: 0.875] 「不正アクセスは怖いからね！これでバッチリ！」ヨドバシに売ってる「LANケーブルロック」、本当に何のための商品なのか分からず怖い Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて...</description><guid isPermaLink="false">https://togetter.com/li/2778673</guid><pubDate>Fri, 04 Dec 2026 22:13:06 +0000</pubDate></item><item><title>英仏、怪文書に基づき大使呼び出したロシアを非難「過去最低のやり口」</title><link>https://www.afpbb.com/articles/-/3665792</link><description>[score: 0.876] 英仏、怪文書に基づき大使呼び出したロシアを非難「過去最低のやり口」
+このニュースをシェア
+【12月5日 AFP】英国とフランスは4日、ロシアがウクライナ和平に向けた取り組みから注意をそらすため、「時間稼ぎの戦術」を用いていると非難した。これに先立ちロシアは、英仏両国が偽造されたものだとする両国首脳の電話会談の「文字起こし」とされる文書をめぐり、両国の駐ロシア大使を呼び出して抗議した。
+文書は、英国のアンディ・バーナム首相とフランスのエマニュエル・マクロン大統領が、ウクライナでの戦争を長引かせる計画について話し合ったという内容だ。
+だが、ここ数日の間にまず日本語でインターネット上に公開され、その</description><guid isPermaLink="false">https://www.afpbb.com/articles/-/3665792</guid><pubDate>Sat, 05 Dec 2026 01:17:18 +0000</pubDate></item><item><title>ＮＹ外為市場＝ドル下落、来年の米利上げ観測後退 雇用統計下振れ - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTE1vdXI3VXJBY3ZfUVoySkdWZmJJckU0S0xUZzFmcEhpUXJnS3UydUp3X29PMV81bXdiUVVHZmpMcUNGWV9PVTI1RXhtWWhLU0Yxam4wSVoxeTRTOVhjRTZDS1FKQkQ3NTVGbnlMUW9NY0xKMzBvME5MeTE5dV9Vdw?oc=5</link><description>[score: 0.876] ＮＹ外為市場＝ドル下落、来年の米利上げ観測後退 雇用統計下振れ Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE1vdXI3VXJBY3ZfUVoySkdWZmJJckU0S0xUZzFmcEhpUXJnS3UydUp3X29PMV81bXdiUVVHZmpMcUNGWV9PVTI1RXhtWWhLU0Yxam4wSVoxeTRTOVhjRTZDS1FKQkQ3NTVGbnlMUW9NY0xKMzBvME5MeTE5dV9Vdw?oc=5</guid><pubDate>Fri, 04 Dec 2026 22:50:04 +0000</pubDate></item><item><title>ClaudeがApple Watchでの音声対話に対応　全プランで利用可</title><link>https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/</link><description>[score: 0.876] ClaudeがApple Watchでの音声対話に対応 全プランで利用可（1/2 ページ）
+米AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。
+Claudeのサポートページによれば、Apple WatchでClaudeを利用するには、watchOS 26以降のApple Watchと、最新バージョンのClaudeがインストールされたペアリング済みのiPhoneが必要。
+Apple Watch版のClaudeを起動すると、新規セッションを開始するか、過去の会話を選択できる。会話を開始し、音声で話しかけると、Cl</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/</guid><pubDate>Fri, 04 Dec 2026 23:30:08 +0000</pubDate></item><item><title>オラクルやAMDなど米ハイテク大手5社の株価が急落、フアン・エリソン・デルの資産が計5兆円超減少</title><link>https://forbesjapan.com/articles/detail/109386?s=ns</link><description>[score: 0.876] 米国時間2026年12月4日、AI関連株を中心に米ハイテク株が急落した。エヌビディアが四半期報告書を期限内に提出できない見通しや、OpenAIで売上高が伸び悩んでいることが報じられた。同日発表された米雇用統計も、非農業部門で雇用者数が減少したことを示した。
+主要ハイテク5社の株価が5％超下落
+エヌビディア株は取引時間中に8％を超えて下落し、年初来安値圏に沈んだ。終値は前日比7.81％安の138.81ドルだった。競合するAMD株も前日比8.02％安の451.14ドル、同じくAI半導体を手がけるブロードコム株も7.89％安の316.92ドルで取引を終えた。
+オラクル株は100ドルを割り込み、202</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109386?s=ns</guid><pubDate>Sat, 05 Dec 2026 00:29:51 +0000</pubDate></item><item><title>ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く - Reuters</title><link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTNpSUhSenotR2dKUWpHbWlkLW9MREw5QzVsNjdrT2EtY0RaN01iTnRWdGczbTRIZk9XZTlzWVAtWmN2MlMzd2RKVXozUTdkUWVJNkRtT2R6VWYtWHNjT3Q2NmFJaTN5cDNucDFmcElldkZLWjdEY0ZoRmlPY3VheWxXRWFDZw?oc=5</link><description>[score: 0.877] ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTNpSUhSenotR2dKUWpHbWlkLW9MREw5QzVsNjdrT2EtY0RaN01iTnRWdGczbTRIZk9XZTlzWVAtWmN2MlMzd2RKVXozUTdkUWVJNkRtT2R6VWYtWHNjT3Q2NmFJaTN5cDNucDFmcElldkZLWjdEY0ZoRmlPY3VheWxXRWFDZw?oc=5</guid><pubDate>Fri, 04 Dec 2026 21:45:37 +0000</pubDate></item><item><title>トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑</title><link>https://news.web.nhk/newsweb/na/nd-20261205de86686</link><description>[score: 0.878] アメリカの1期目のトランプ政権で大統領補佐官を務め、機密情報を違法に取り扱った罪に問われたジョン・ボルトン氏に対し、裁判所は禁錮6か月の実刑判決を言い渡しました。
+ボルトン氏は1期目のトランプ政権…
+あわせて読みたい
+米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に
+12月5日 0:41
+トランプ大統領 “G20にプーチン大統領は出席しないだろう”
+12月5日 5:16
+アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を
+12月5日 5:22
+核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕
+12月5日 7:13
+ロシア核関連施設で火災 5人死亡 “住民などへの</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261205de86686</guid><pubDate>Sat, 05 Dec 2026 01:30:49 +0000</pubDate></item><item><title>Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog</title><link>https://piyolog.hatenadiary.jp/entry/2026/12/05/032943</link><description>[score: 0.879] Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog 2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェント...</description><guid isPermaLink="false">https://piyolog.hatenadiary.jp/entry/2026/12/05/032943</guid><pubDate>Sat, 05 Dec 2026 02:41:23 +0000</pubDate></item><item><title>ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTE82RzVOYXFOZGE5RkhaaXFxSngwQ3dBd3NFbzIwaHVaLXg1YXRYNGpmNElaUDFCQTZ4YjZ3U3FfSzIydEhFNHUxWVlGaXpqcDhBb3NPdDZibjJLczdiU1U1WnVqbkIycHF2ejd0LVUwVl90VWpyejlhYU56SEVhM2M?oc=5</link><description>[score: 0.879] ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTE82RzVOYXFOZGE5RkhaaXFxSngwQ3dBd3NFbzIwaHVaLXg1YXRYNGpmNElaUDFCQTZ4YjZ3U3FfSzIydEhFNHUxWVlGaXpqcDhBb3NPdDZibjJLczdiU1U1WnVqbkIycHF2ejd0LVUwVl90VWpyejlhYU56SEVhM2M?oc=5</guid><pubDate>Fri, 04 Dec 2026 22:50:04 +0000</pubDate></item><item><title>AIが奪う「見習い期間」——10年後、誰が組織を率いるのか</title><link>https://forbesjapan.com/articles/detail/109364?s=ns</link><description>[score: 0.880] 先月、クライアントであるプロフェッショナルサービス企業のシニアパートナーが、大きな誇りを持って語ってくれた。クライアント向けのリサーチ資料を作成するのに、もはや1年目のアナリストは必要ないという。AIワークフローが一晩でそれを完成させたのだ。その1週間後、別の組織で、ある部門長がワークショップの後に筆者を脇に呼び、こう問いかけてきた。「なぜ、最近の若手マネジャーは数値の違和感に気づけないのでしょうか?」
+これは、同じ物語の表と裏である。
+何十年もの間、エントリーレベル(若手・新入社員)の仕事には二重の役割があった。定型業務を片付けることと、人を育てることだ。資料を整え、スプレッドシートを突合し</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109364?s=ns</guid><pubDate>Fri, 04 Dec 2026 22:28:20 +0000</pubDate></item><item><title>エヌビディアと競合セレブラス、複数年の協業を発表──AIエージェントの処理を高速化</title><link>https://forbesjapan.com/articles/detail/109374?s=ns</link><description>[score: 0.882] AI半導体を手がけるセレブラスは、エヌビディアに挑む競合企業として2026年5月に上場した。米国時間12月1日には、エヌビディアとの協業合意を受け、セレブラス株が一時約26％上昇した。同日の終値は前日比17.29％高の116.77ドルだった。
+セレブラスは、半導体の製造に使うシリコンウエハー全体を1枚の巨大なAI半導体として利用する独自技術を持つ。多数の演算回路を1枚の半導体に集約する設計が特徴だ。
+エヌビディアと競合企業セレブラス、AIエージェントの高速化に向け複数年の協業を発表
+両社は12月1日、米ワシントンで開催されたエヌビディアの開発者会議GTCで、複数年にわたる協業を発表した。エヌビ</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109374?s=ns</guid><pubDate>Sat, 05 Dec 2026 02:28:17 +0000</pubDate></item><item><title>当社サービス「Cacoo」における不正アクセスに関する調査の結果について（第四報） | お知らせ | 株式会社ヌーラボ(Nulab inc.)</title><link>https://nulab.com/ja/info/20261204_cacoo_04/</link><description>[score: 0.885] 株式会社ヌーラボ（以下、当社）は、当社サービス「Cacoo」における第三者による不正アクセスについて、第二報で公表した、流出した情報および流出のおそれがある情報について、調査の結果をお知らせいたします。
+お客様、株主・投資家の皆様をはじめ、関係者の皆様に、多大なるご迷惑とご心配をおかけしておりますことを、重ねて深くお詫び申し上げます。
+■ 調査の結果
+当社は、実際に閲覧されたことが確認できていない情報も含め、第三者がアクセスできる状態にあった情報まで範囲を広げて調査を進めてまいりました。第二報でお知らせした3項目について、調査の結果は以下のとおりです。対象となるお客様には、個別にご連絡しており</description><guid isPermaLink="false">https://nulab.com/ja/info/20261204_cacoo_04/</guid><pubDate>Sat, 05 Dec 2026 01:38:15 +0000</pubDate></item><item><title>AI に「確認済み」と書いたコードを渡すと、AI のレビューは甘くなるのか</title><link>https://qiita.com/suwa_nobu/items/3f3b9ca6bd82b56e3bb4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.886] AI に書かせたコードを、別の AI にレビューさせる。そのとき「このコードはテストで確認済み」「別の AI のレビューでは指摘0件だった」と添えたら、レビューは甘くなるのか。不具合を5つ仕込んだファイルで測りました。
+きっかけは Addy Osmani さんの「Cognitive Surrender」（2026-05-05）です。Hacker News で105ポイントが付いていました（2026-12-04 時点、item 50724820）。記事は、AI の出力を確かめずに自分の答えにしてしまうことを、こう呼んでいます。
+Cognitive surrender is when the AI</description><guid isPermaLink="false">https://qiita.com/suwa_nobu/items/3f3b9ca6bd82b56e3bb4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 04 Dec 2026 20:45:07 +0000</pubDate></item><item><title>「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難</title><link>https://news.web.nhk/newsweb/na/nd-20261205de86704</link><description>[score: 0.892] イギリスとフランスの首脳がウクライナでの戦闘の長期化を話し合ったとする記録を、ロシアメディアなどが報じたことについて、両政府は、ロシアによる偽情報だとして強く非難しました。
+ロシアメディアなどは、…
+あわせて読みたい
+米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に
+12月5日 0:41
+トランプ大統領 “G20にプーチン大統領は出席しないだろう”
+12月5日 5:16
+アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を
+12月5日 5:22
+核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕
+12月5日 7:13
+ロシア核関連施設で火災 5人死亡 “住民などへの</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261205de86704</guid><pubDate>Sat, 05 Dec 2026 02:26:16 +0000</pubDate></item><item><title>エヌビディアCEOの非公開聴取、公開された記録から分かったこと　私用端末を中国に持ち込み</title><link>https://www.cnn.co.jp/usa/35255883.html</link><description>[score: 0.894] エヌビディアの半導体チップが米国にとって重要な理由 （CNN） 米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）が今週前半、米連邦議会で行った非公開証言の記録が公開された。 公開されたのは、フアン氏が1日に下院外交委員会と中国特別委員会の主要メンバーから受けた聴取の記録。 CNNは現在も記録の精査を続けているが、これまでに分かったことは以下の通りだ。 フアン氏の答えをカウント： 下院外交委員会が証言記録の全文と合わせて公開した概要によると、フアン氏は「記憶にない」という言葉を138回、「分からない」という言葉を122回も口にした。 中国での接触： フアン氏はトランプ米大統領</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35255883.html</guid><pubDate>Sat, 05 Dec 2026 02:03:30 +0000</pubDate></item><item><title>当社開発環境における情報漏えいのおそれに関するお知らせとお詫び（第二報） | 株式会社サイバーセキュリティクラウド</title><link>https://www.cscloud.co.jp/news/info/20261204/</link><description>[score: 0.895] ニュース
+公開日：2026年12月4日
+株式会社サイバーセキュリティクラウド
+2026年11月12日に公表いたしました「当社開発環境における情報漏えいのおそれに関するお知らせとお詫び（第一報）」以降、当社は、外部専門機関と連携し、漏えいのおそれのある情報の内容と影響範囲の調査を進めてまいりました。その後の調査結果と対応状況について、以下のとおりご報告いたします。お客様ならびに関係者の皆様に、多大なご心配とご迷惑をおかけしておりますことを、改めて深くお詫び申し上げます。
+1. 第一報以降の主な進捗
+第一報の公表以降の調査により、漏えいのおそれがある情報の内容と対象範囲を把握いたしました。また、第</description><guid isPermaLink="false">https://www.cscloud.co.jp/news/info/20261204/</guid><pubDate>Sat, 05 Dec 2026 01:38:15 +0000</pubDate></item><item><title>AIを「思考のパートナー」にする5つの方法　経営幹部が陥りがちな落とし穴</title><link>https://forbesjapan.com/articles/detail/109402?s=ns</link><description>[score: 0.898] いま、どこかで1人のCEOが、最も強力な思考ツールのひとつを使ってメールの文面を「もう少し温かみのある表現に」整えている。
+それは、テクノロジーについてよりも、リーダーシップについてはるかに多くを物語っている。
+ここ数年、私は多くの経営幹部が本物の熱意を持ってAIを導入し、その後ひっそりとその用途を受信トレイの中に閉じ込めてしまう様子を見てきた。返信の下書きを作り、会議メモを要約し、取締役会向けの報告を磨き上げる。こうした作業は有用ではあるが、経営幹部が一日の中で行う仕事としては、最も重要度の低い部類に入る。
+リーダーがAIを、既存の仕事をより速く進めるためだけに使うなら、得られるのは同じ結果</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109402?s=ns</guid><pubDate>Sat, 05 Dec 2026 02:28:17 +0000</pubDate></item><item><title>トランプがエヌビディアCEOの続投を支持、公聴会で「犯罪性はない」</title><link>https://forbesjapan.com/articles/detail/109380?s=ns</link><description>[score: 0.903] 米国時間12月4日、ドナルド・トランプ大統領は記者団に対し、前日に行われたエヌビディアのジェンスン・フアンCEOをめぐる激しい上院公聴会について「犯罪にあたる点は何も見当たらなかった」と述べた。加えて、中国の情報機関と関係があるとされる女性との不倫関係をめぐる調査が速やかに終わり、フアンが仕事に復帰することを望むとも語っている。
+トランプは4日朝、ホワイトハウス前で記者団の取材に応じ、「彼を退任させるような理由は何も見当たらず、犯罪性がないのは確かだ」とフアンを擁護した。
+この発言は、フアンが上院の委員会で厳しい追及を受けた翌日に行われた。トランプはその前日の3日、ニューヨーク・タイムズ紙に対</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109380?s=ns</guid><pubDate>Sat, 05 Dec 2026 02:28:17 +0000</pubDate></item></channel></rss>
