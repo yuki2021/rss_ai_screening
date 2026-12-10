@@ -1,125 +1,172 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 10 Dec 2026 09:11:26 +0000</lastBuildDate><item><title>なぜ会議で「沈黙」が生まれるのか？ 4つの思考タイプから見る対話の仕組み</title><link>https://qiita.com/hime_devlog/items/f8629f6052b57f413eaa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] この記事はWHI Advent Calendar 2026の10日目の記事です。
-みなさんは、人の何気ない一言から、どれくらい考えごとをしますか？
-例えば、誰かがこんなことを言ったとします。
-「人はなぜ、わかってほしいと思うんだろう？」
-この一言に対する反応は、大きく4つの傾向があるような気がします。
-① 考えながらその場で話すタイプ
-※【流し読み推奨】思考の途中経過をそのまま書き出したものです
-「わかってほしい」ってそもそもどういう状態？
-「わかる」って何をもってわかるなの？
-自分と相手の考えが同一になること？
-共感してもらえること？
-だったら、言葉だけの共感でも人は納得するのだろうか。
-私</description><guid isPermaLink="false">https://qiita.com/hime_devlog/items/f8629f6052b57f413eaa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>北朝鮮発射 弾道ミサイルの可能性があるもの すでに落下か</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89623</link><description>[score: 0.873] 防衛省は10日午後、北朝鮮から弾道ミサイルの可能性があるものが発射されたと発表しました。海上保安庁によりますとこれまでのところ船舶への被害の情報は確認されていないということです。
-防衛省は10日午…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 10 Dec 2026 21:08:57 +0000</lastBuildDate><item><title>Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行　一部データの漏えいも確認</title><link>https://internet.watch.impress.co.jp/docs/news/2163761.html</link><description>[score: 0.865] ニュース
+Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行
+一部データの漏えいも確認
+2026年12月10日 18:04
+株式会社Cygamesは12月10日、緊急メンテナンス中の同社運営のゲームについて、一部データの漏えいや今後の対応などの情報を発表した。
+同社では、NHNテコラス株式会社が管理するサーバーへの不正アクセスが確認されたことから、運営する一部ゲームで12月7日から緊急メンテナンスを実施していた。
+NHNテコラスでは不正アクセスについて12月7日に第1報を発表。12月6日の18時05分に不正アクセスが発生し、翌7日の13</description><guid isPermaLink="false">https://internet.watch.impress.co.jp/docs/news/2163761.html</guid><pubDate>Thu, 10 Dec 2026 19:17:51 +0000</pubDate></item><item><title>全国銀行協会 約8000人分の借入額の情報が漏えいのおそれ</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89901</link><description>[score: 0.865] 全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。
+全国銀行協会により…
 あわせて読みたい
-広島 歯科医院で院長と患者死亡 銃創はそれぞれ1か所
-12月10日 13:29
-陸自隊員死亡“病院に行きたくないと言われた”と参加者が説明
-12月10日 12:00
-米エヌビディア フアンCEOの年間基本給1ドルに減額と公表
-12月10日 11:17
-足利事件で再審無罪 菅家利和さん死去 80歳
-12月10日 12:25
-ロシア拘束の北海道新聞記者「元気です」 来年3月まで勾留延</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89623</guid><pubDate>Thu, 10 Dec 2026 07:44:37 +0000</pubDate></item><item><title>Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供</title><link>https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/</link><description>[score: 0.873] Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供（1/2 ページ）
-米Googleは12月9日（現地時間、以下同）、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。2027年1月9日までの試験運用とし、終了後は提供の枠組みを変更する可能性があるとしている。
-対象となるAIエージェントは以下の通り。
-- Amp
-- fx
-- Hermes Agent
-- omp
-- Ope</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/</guid><pubDate>Thu, 10 Dec 2026 05:30:38 +0000</pubDate></item><item><title>開発環境から実行したバッチで本番DBを全消しした話 - Qiita</title><link>https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0</link><description>[score: 0.874] 開発環境から実行したバッチで本番DBを全消しした話 - Qiita はじめに 本番環境などでやらかしちゃった人 Advent Calendar 2026の記事です。 今回は、私が社会人2年目くらいのときに、とある予約サイトの移行の検証で本番DBを全消ししてしまった話をします。 何が起きたのか 環境の構成 当時の環境は、Webサーバーが本番用と開発用の2台、DBサーバーが1台という構成でした。 本番用...</description><guid isPermaLink="false">https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0</guid><pubDate>Thu, 10 Dec 2026 08:07:14 +0000</pubDate></item><item><title>@uma_musu のポスト on X（2026-12-10 15:11） / X</title><link>https://x.com/uma_musu/status/2130908134424338927</link><description>[score: 0.874] このたびは、長期にわたるメンテナンスにより、お客さまにご心配とご迷惑をおかけしておりますことを、心よりお詫び申し上げます。
-現在、12/23のサービス再開を目指して、復旧作業を進めております。
-お客さまのゲームデータの安全を最優先に対応しており、作業の状況によってはサービス再開が遅れる場合がございます。
-作業進捗に関しましては、お客さまにお伝えできる状況になりましたら改めてご案内します。
-【サーバー環境の移行について】
-「ウマ娘 プリティーダービー」は、これまでNHNテコラス社が管理するサーバーで運用してまいりました。
-今回の不正アクセスを受け、サービスの早期再開が既存サーバーでは難しいと判断</description><guid isPermaLink="false">https://x.com/uma_musu/status/2130908134424338927</guid><pubDate>Thu, 10 Dec 2026 07:37:59 +0000</pubDate></item><item><title>ADK × Agent Identity で、MCPに「ユーザーごとの OAuth」で接続する - Agent Runtime で 3-legged OAuth を通すまで</title><link>https://qiita.com/yosuke47/items/4cd20fe5e7fce7366b65?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] はじめに
-社内向けの AI エージェントに Slack や Google Drive などの SaaS を触らせたいとき、一番の悩みどころは 「誰の権限で SaaS にアクセスするか」 です。
-- 共有のボットトークンで済ませると、エージェントは全員に同じ情報を見せてしまう
-- かといってユーザーごとに OAuth を実装すると、トークンの保存・暗号化・更新を自前で抱えることになる
-Google Cloud の Agent Identity には、外部サービスの OAuth クライアントを「コネクタ（Auth Provider）」として登録し、ユーザーごとのトークンを Google 側で保管・</description><guid isPermaLink="false">https://qiita.com/yosuke47/items/4cd20fe5e7fce7366b65?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>マイクロソフトがExchange利用者に緊急警告、修正パッチなしの重大な脆弱性</title><link>https://forbesjapan.com/articles/detail/109602?s=ns</link><description>[score: 0.874] マイクロソフトのメールサーバーソフト「Exchange Server」の利用者に影響する脆弱性の悪用が、すでに始まっている。この脆弱性は、ウェブページに不正なスクリプトを紛れ込ませ、閲覧した人のブラウザーで実行させる「クロスサイトスクリプティング」（cross-site scripting、XSS）と呼ばれる種類のものだ。深刻度を示す共通脆弱性評価システム（CVSS）のスコアは、10点満点中9.3に達する。
-私がすでに報じたとおり、「CVE-2026-145693」という番号が付いたこの脆弱性は、Exchange Serverの「Outlook Web Access」（OWA、ブラウザーからメ</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109602?s=ns</guid><pubDate>Thu, 10 Dec 2026 08:13:37 +0000</pubDate></item><item><title>BigQueryの行アクセスポリシーで作るAI Readyなデータ基盤｜5つの機能を検証</title><link>https://qiita.com/s-kato-iret/items/c507a7ac71cf39eb12b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] はじめに
-この記事は KDDIアイレット株式会社 Advent Calendar 2026 の10日目の記事です。
-「社内データを AI エージェントに使わせたいけど、見せてはいけないデータまで AI が読んでしまわないか不安……」そんな悩みを持つ方は多いのではないでしょうか。
-本記事では、BigQuery の行アクセスポリシーを中心に、ポリシータグ（列レベルのアクセス制御）・承認済みビュー・Knowledge Catalog（旧 Dataplex）を実際に設定し、「AI が使う人本人の権限でだけデータに触れる」仕組みを画面付きで検証しました。この記事を読むと、AI に見せる範囲を AI ごと</description><guid isPermaLink="false">https://qiita.com/s-kato-iret/items/c507a7ac71cf39eb12b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>安全保障3文書の有識者会議 11日に報告書とりまとめへ</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89435</link><description>[score: 0.875] 安全保障関連の3文書の改定に向けて、政府の有識者会議は、11日に報告書をとりまとめる方向で調整しています。
-防衛費をめぐっては、国債の発行を前提とせず歳出改革などを行って財源の確保を図り、国民の負担…
+ノーベル賞授賞式 そ※合憲三さんにメダル授与
+12月11日 6:00
+陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も
+12月10日 18:33
+100歳 要介護5の母親殺害 80歳息子に拘禁刑5年求刑 【詳しく】
+12月10日 22:30
+エルニーニョ現象 過去最大の強さ更新 一時的に大雪のおそれも
+12月10日 19:53
+インターネット広告 利用者の個人情報など5</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89901</guid><pubDate>Thu, 10 Dec 2026 17:39:58 +0000</pubDate></item><item><title>「もはや総理は正気ではない」政界の重鎮（84）　文科相の続投・自衛隊員の死亡事件をめぐって高市政権に痛烈苦言（女性自身） - Yahoo!ニュース</title><link>https://news.yahoo.co.jp/articles/69656f6c0d2519b0c3f357b148b70852e50084d8</link><description>[score: 0.865] 「もはや総理は正気ではない」政界の重鎮（84） 文科相の続投・自衛隊員の死亡事件をめぐって高市政権に痛烈苦言（女性自身） - Yahoo!ニュース 高市早苗首相（写真：共同通信）（WEB女性自身）《高市総理が本気で、官僚を使って議員会館で金儲けをするこの文部科学大臣を適任だと思っているなら、もはや総理は正気ではない。》 【写真あり】「総理は正気ではない」苦言を呈した政界の重鎮（84） X上で痛烈な言葉を放ったのは、元衆院議員の小沢一郎氏（84）。長年...</description><guid isPermaLink="false">https://news.yahoo.co.jp/articles/69656f6c0d2519b0c3f357b148b70852e50084d8</guid><pubDate>Thu, 10 Dec 2026 20:05:14 +0000</pubDate></item><item><title>【台湾戦争】戦争に直面した国家の5つの運命／日米同盟のタブー"プランB"／中国ロシアが批判する日本の"軍国主義"の真意／高市発言と台湾有事／ウクライナ戦争と自衛隊《テレビ東京：豊島晋作×小泉悠》</title><link>https://www.youtube.com/watch?v=y-Z810iWF5E</link><description>[score: 0.865] 【台湾戦争】戦争に直面した国家の5つの運命／日米同盟のタブー"プランB"／中国ロシアが批判する日本の"軍国主義"の真意／高市発言と台湾有事／ウクライナ戦争と自衛隊《テレビ東京：豊島晋作×小泉悠》 ▼前編はこちら https://youtu.be/Mah9XRnAi-I ▼豊島キャスターの新著は以下から購入できます。 『なぜ誰も戦争を止められないのか 国際政治学で読み解く日本人の未来』(KADOKAWA） https://www.amazon.co.jp/dp/4043302002 いつも楽待チャンネルをご視聴いただき、ありがとうございます！ 楽待では、一緒に働く仲間...</description><guid isPermaLink="false">https://www.youtube.com/watch?v=y-Z810iWF5E</guid><pubDate>Thu, 10 Dec 2026 19:55:16 +0000</pubDate></item><item><title>Copilot Workspaces があればいいのでは説</title><link>https://qiita.com/Rinatamu/items/059955991086a9ef6bbe?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.867] Copilot
+Microsoft の生成AIサービスの総称ですが、本当に最近は色々増えてきました。
+増えてきたというよりは、いろんな製品にくっついてきた感がありますね。
+Copilot 画面だけでも
+- Copilot Chat
+- Copilot Project
+- Copilot Workspaces
+- Agent Builder
+- Copilot Cowork
+- Copilot Code
+と、本当にいくつも機能が用意されていて本当にどれ使っていけばいいのか迷いまくるという意見もちらほら聞きます。
+そんな私ですが、最近はエージェントもそこそこに、Copilot Workspaces</description><guid isPermaLink="false">https://qiita.com/Rinatamu/items/059955991086a9ef6bbe?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item><item><title>GMO系でまた情報漏洩、顧客712件のメアドなど　サーバー管理に不備 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/</link><description>[score: 0.868] GMO系でまた情報漏洩、顧客712件のメアドなど サーバー管理に不備 - 日本経済新聞 GMOインターネットグループは10日、傘下企業が手掛けるサーバー貸し出しサービスで不正アクセスがあり、顧客情報が漏洩したと発表した。対象となる顧客の契約数は712件。流出した情報を悪用したとみられる不審な... asakura-t WPで安心を売りにしてたのか…。どういう構成で「あんしん」と言ってたのかはちょっと気になるし、何をやらかしたのかも気になるところ。</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/</guid><pubDate>Thu, 10 Dec 2026 14:39:30 +0000</pubDate></item><item><title>MicrosoftのAI製品はどれを使えばいいの？（M365 Copilot・Cowork・Code・Copilot Studio・Foundry 選定ディシジョンツリー）</title><link>https://qiita.com/katohiro_fi/items/c6014e1b6d8319d3e5c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.870] はじめに
+M365 Copilot、Copilot Cowork、Copilot Code、M365 Pre-Built Agent(Researcher などの Microsoft 製のエージェント)、Agent Builder、Copilot Studio、Microsoft Foundry…
+Microsoft の AI製品 は種類が多くて、どういうときにどれを使えばいいのか悩みますよね。
+ということで今回、ユースケース、機能、非機能を踏まえて、どれを使えばいいかを1本のディシジョンツリーにまとめてみました。
+2026年12月10日時点の公開情報をもとにしています。Frontier（Mi</description><guid isPermaLink="false">https://qiita.com/katohiro_fi/items/c6014e1b6d8319d3e5c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item><item><title>イスラエル議会、アイゼンコット新政権を承認 ネタニヤフ長期政権に幕 - Reuters</title><link>https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWVfbjRxWnpwelJKRnFGMUt5YWlJNGgtUHdDY0hHVVBiX2RfWDg4SnRxSFI2NTZKSGpyOGJwYkxWbHJXOEttQUJQRjNWRUYzVUhpSG5vem5vQWprcmxoZjNWM1hHQ3VzZ1hhSk00Q05vdWhTVkN1ZVNLSjh3Q0FrV19ZN2l3MTg?oc=5</link><description>[score: 0.870] イスラエル議会、アイゼンコット新政権を承認 ネタニヤフ長期政権に幕 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWVfbjRxWnpwelJKRnFGMUt5YWlJNGgtUHdDY0hHVVBiX2RfWDg4SnRxSFI2NTZKSGpyOGJwYkxWbHJXOEttQUJQRjNWRUYzVUhpSG5vem5vQWprcmxoZjNWM1hHQ3VzZ1hhSk00Q05vdWhTVkN1ZVNLSjh3Q0FrV19ZN2l3MTg?oc=5</guid><pubDate>Thu, 10 Dec 2026 20:55:08 +0000</pubDate></item><item><title>Fable5.2で自動車教習所ドライビングスクールを作った</title><link>https://qiita.com/yangon/items/2fb1d6902bc7a6f6e534?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.870] ブラウザを開くだけで、教習所で運転できます。 インストールもアカウントも不要です。スマホも傾けてハンドル操作できます。
+👉 今すぐ遊ぶ：https://github30.github.io/fable52-ds/
+👉 ソースコード：https://github.com/GitHub30/fable52-ds
+これを、私は1行もコードを書かず、Claude Code（Fable 5.2）への日本語の指示だけで作りました。ゲームエンジンは Rust、描画は WebGPU を直接叩くレンダラーで、Three.js などの3Dライブラリは使っていません。最初の push から公開まで約3時間、現在の姿</description><guid isPermaLink="false">https://qiita.com/yangon/items/2fb1d6902bc7a6f6e534?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item><item><title>アプリのリリースフローを改善した話</title><link>https://zenn.dev/mitene/articles/mitene-release-flow-2026</link><description>[score: 0.870] MIXI DEVELOPERS Advent Calendar 2026の10日目の記事です。 「家族アルバム みてね」（以下 みてね）でモバイルアプリエンジニアをしている hicka04 です。 みてねでは、基本的に(※)2週間に1回のペースでアプリのリリースを行っております。(※連休や祝日等による例外あり) AIによってたくさんの機能を追加/改善できるようになった今、「最大で2週間待たないとユーザーに機能を届けることができない」というボトルネックになっていました。 しかし、そのままリリース間隔を狭めてしまうとリリース作業が負荷になってしまうことがわかりました。 本記事では、リリース間...</description><guid isPermaLink="false">https://zenn.dev/mitene/articles/mitene-release-flow-2026</guid><pubDate>Thu, 10 Dec 2026 18:46:50 +0000</pubDate></item><item><title>当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ</title><link>https://corporate.kakaku.com/news/20261210</link><description>[score: 0.870] 当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ 当社サービスの開発・検証環境への不正アクセスによる 情報漏えいに関するお詫びとお知らせ yuiseki</description><guid isPermaLink="false">https://corporate.kakaku.com/news/20261210</guid><pubDate>Thu, 10 Dec 2026 09:42:44 +0000</pubDate></item><item><title>広島 歯科医院で院長と患者死亡 強い口調のやりとり後に殺害か</title><link>https://news.web.nhk/newsweb/na/nd-20261211de89917</link><description>[score: 0.871] 9日、広島市の歯科医院で院長と患者が死亡し近くから拳銃が見つかった事件で、当時院内にいた関係者の話などから、強い口調のやりとりのあと患者が拳銃で院長を撃って殺害し、自殺したとみられることが、捜査関係者…
 あわせて読みたい
-広島 歯科医院で院長と患者死亡 銃創はそれぞれ1か所
-12月10日 13:29
-北朝鮮 弾道ミサイルの可能性があるもの発射 被害確認されず
-12月10日 17:37
-陸自隊員死亡“病院に行きたくないと言われた”と参加者が説明
-12月10日 12:00
-米エヌビディア フアンCEOの年間基本給1ドルに減額と公表
-12月10日 11:17
-青山学院大 原晋監督が来月の箱根駅伝を最後</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89435</guid><pubDate>Thu, 10 Dec 2026 08:47:37 +0000</pubDate></item><item><title>一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）</title><link>https://www.cygames.co.jp/news/id-25214/</link><description>[score: 0.875] 一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス） ゲームの企画・開発・運営事業を展開する株式会社Cygames（本社：東京都渋谷区、代表取締役社長：渡邊耕一）の一部ゲームタイトルにおいて、NHN テコラス株式会社（以下、NHN テコラス社）が管理するサーバーへの不正アクセスが確認されたため、12月7日（月）から緊急メンテナンスを実施しております。 また、12月8日（...</description><guid isPermaLink="false">https://www.cygames.co.jp/news/id-25214/</guid><pubDate>Thu, 10 Dec 2026 06:46:25 +0000</pubDate></item><item><title>生成AIを使ってちゃんとテックブログを書く</title><link>https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</link><description>[score: 0.876] この記事はレバテック開発部Advent Calendar 2026 10日目の記事です。 こんにちは、LT開発部のもりたです。Software Design誌での連載をやっております。 といいつつ連載はもう終盤。今年はこの雑誌連載を含め一年ず〜っと何かしらの文章を書いていました。執筆にはもちろん生成AIを使っていたわけですが、今回はそのまとめとして、生成AIを使ってまともな記事を書くためにどんなふうに使ったか？ というのを整理したいと思います。 まずは生成AIなしでの書き方を整理します。自分がどのように記事を書いているのかをここで言語化し、生成AIで代替可能なところを切り出します。 手順...</description><guid isPermaLink="false">https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</guid><pubDate>Thu, 10 Dec 2026 06:35:46 +0000</pubDate></item><item><title>米エヌビディア フアンCEOの年間基本給1ドルに減額と公表</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89395</link><description>[score: 0.877] アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…
+ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」
+12月11日 5:01
+トランプ大統領 中国との貿易摩擦「休戦」延長の意向
+12月11日 4:43
+楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性
+12月11日 1:21
+放課後児童クラブで8人搬送 児童が催涙スプレー誤噴射か 石川
+12月10日 23:47
+100歳 要介護5の母親殺害 80歳息子</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de89917</guid><pubDate>Thu, 10 Dec 2026 20:45:11 +0000</pubDate></item><item><title>AI が書いたテストを人は信じられるか</title><link>https://note.com/ydn_/n/n62b6aa5d0168</link><description>[score: 0.873] AI が書いたテストを人は信じられるか
+私が信じるのは AI が書いたテストそのものではなく、そのテストを確かめる方法です。
+テストが通ったという結果だけでは、そのテストが確かめるべきこと、つまり守るはずの振る舞いを確かめているかは分かりません。
+だから見るのは結果ではなく、確かめ方のほうです。
+ただし確かめるべきことそのものを決めるのは人です。
+テストが通ることは根拠になりにくい
+AI が書いたテストを信じるかどうかを、通ったかどうかで決めるのは危うい面があります。
+理由は 2 つあります。
+1 つ目は、テストの期待値が今の実装に寄りやすいことです。
+期待値は、テストが「こうなるはず」と置く</description><guid isPermaLink="false">https://note.com/ydn_/n/n62b6aa5d0168</guid><pubDate>Thu, 10 Dec 2026 16:01:25 +0000</pubDate></item><item><title>Anthropic、Claude Code v2.1.339を公開 Bedrock・Vertex・Foundry経由で「/model」からHaiku 5.5を選択可能に</title><link>https://ai.watch.impress.co.jp/docs/news/2163748.html</link><description>[score: 0.874] ニュース
+Anthropic、Claude Code v2.1.339を公開
+Bedrock・Vertex・Foundry経由で「/model」からHaiku 5.5を選択可能に
+2026年12月10日 17:33
+Anthropicは12月7日、AIコーディングツール「Claude Code」のv2.1.339を公開した。Amazon Bedrock、Google CloudのVertex AI、Microsoft Foundryのいずれかを経由して利用する場合に、モデル選択コマンド「/model」から「Claude Haiku 5.5」を選べるようになった。
+Claude Haiku 5.</description><guid isPermaLink="false">https://ai.watch.impress.co.jp/docs/news/2163748.html</guid><pubDate>Thu, 10 Dec 2026 12:49:02 +0000</pubDate></item><item><title>「反撃能力」の長射程ミサイル 北海道の上富良野駐屯地に配備</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89865</link><description>[score: 0.874] 防衛省が「反撃能力」としても使うとする陸上自衛隊の長射程ミサイルの配備が11日、北海道の上富良野駐屯地で始まりました。長射程ミサイルのうち地上発射型の配備は3か所目で、ことしに入って「反撃能力」の保有…
 あわせて読みたい
-エヌビディア半導体不正輸出で中国人起訴 輸出を手配か
-12月9日 9:56
-FRB利上げ決定 来年さらに2回の利上げ想定 円相場への影響焦点
-12月10日 8:23
-ロシア拘束の北海道新聞記者「元気です」 来年3月まで勾留延長
-12月10日 5:07
-ホンダ 新社長に49歳四竈氏“宗一郎さんに肩たたいてほしい”
-12月10日 12:50
-広島 歯科医院で院長と患者死亡 患者は</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89395</guid><pubDate>Thu, 10 Dec 2026 02:36:13 +0000</pubDate></item><item><title>中国産AI「Kimi K3.1 Pro」は「Claude Mythos 5と同水準」英AIセキュリティ研究所が企業ネットワーク侵入試験で判定</title><link>https://www.techno-edge.net/article/2026/12/10/5964.html</link><description>[score: 0.879] 英国のAIセキュリティ研究所（AISI）は12月8日、模擬的な企業ネットワークへのサイバー攻撃を自律的に実行する試験で、中国Moonshot AIのAIモデル「Kimi K3.1 Pro」がAnthropicの「Claude Mythos 5」と同水準の結果を示したと発表しました。Kimi K3.1 Proは誰でも入手、実行、改変ができるオープンウェイトのモデルです。
-AISIは今回、従来より防御を強めた3種類の試験環境（サイバーレンジ）を新設しました。「Doing Life」は小規模な企業ネットワークを模した23段階の攻撃課題で、各端末でウイルス対策ソフトがリアルタイムに稼働します。この環境</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/10/5964.html</guid><pubDate>Thu, 10 Dec 2026 07:35:07 +0000</pubDate></item><item><title>ChatGPT 広告、米国での購入率がグーグルの3割強──「3つの条件」で出稿を判断する</title><link>https://forbesjapan.com/articles/detail/109018?s=ns</link><description>[score: 0.879] OpenAIは2026年2月9日に米国でChatGPT 広告の試験提供を開始し、8月11日には日本での提供開始を発表した。10月21日時点で提供国は89カ国に達し、広告を出稿した広告主は累計10万を超えた。同日、OpenAIはChatGPTの週間利用者数が12億人を超えたことも明らかにした。
-12月10日時点で、日本に拠点を置く法人も広告管理画面から直接出稿できる。OpenAIによると、広告サービスはまだベータ版（試験提供段階）で、広告主や業種、広告キャンペーンの種類を横断して成果を比較する公式の基準はない。
-ChatGPT 広告では予算を用意しても十分に配信できない事例がある
-2026年、私</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109018?s=ns</guid><pubDate>Thu, 10 Dec 2026 03:16:53 +0000</pubDate></item><item><title>米国債利回り格差、2年ぶり低水準 追加利上げ巡り景気減速懸念 - Reuters</title><link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNS1NwOVhCR1NuY2lRMjNBWDJTVlduN0RTTDc1NEkzZVFOd1l5VFZHV25JYXJld0NTV1R0WnYzbmIzQ1daWnlmZXhreTU0YlNwZFJUbnNsUG5OUmIyWnpITHJaV2k0ektzNjQwVWNPQXFoZmFVZnMzNTVXXzV1cWRmZjJZOV81SVpQS3lPQXBueXV1dDFBZkJ6U0dETQ?oc=5</link><description>[score: 0.880] 米国債利回り格差、2年ぶり低水準 追加利上げ巡り景気減速懸念 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwFBVV95cUxNS1NwOVhCR1NuY2lRMjNBWDJTVlduN0RTTDc1NEkzZVFOd1l5VFZHV25JYXJld0NTV1R0WnYzbmIzQ1daWnlmZXhreTU0YlNwZFJUbnNsUG5OUmIyWnpITHJaV2k0ektzNjQwVWNPQXFoZmFVZnMzNTVXXzV1cWRmZjJZOV81SVpQS3lPQXBueXV1dDFBZkJ6U0dETQ?oc=5</guid><pubDate>Thu, 10 Dec 2026 07:58:02 +0000</pubDate></item><item><title>社会人を迎えるみんなへ</title><link>https://qiita.com/kawaige-nai/items/12de0f0320c8eac518c7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.882] 書いていること
-社会人1年目の経験を通じて感じたことをまとめています。
-リアリティを重視しているので、これから社会人を迎える方に刺さると嬉しいです。
-あくまで僕の経験に基づく考えなので、これが正、これが全てではないです。
-読んでほしい人
-- これから社会人になる方
-- 初めて一人暮らしをする方
-自己紹介
-社会人1年目のエンジニアです。
-- 2025年5月：内定者インターン開始
-- 2026年1月：引越し（初一人暮らしスタート）
-- 2026年4月：入社
-- 2026年現在：複数サービスの開発と運用をやっています
-それではスタート！！！
-社内編
-①伝わる報連相
-僕も得意ではないですが、相談や質問</description><guid isPermaLink="false">https://qiita.com/kawaige-nai/items/12de0f0320c8eac518c7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>OpenAIのサイバー防御戦略「Daybreak」　次世代モデルはミュトスの2倍の能力</title><link>https://www.watch.impress.co.jp/docs/news/2163639.html</link><description>[score: 0.882] ニュース
-OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力
-2026年12月10日 15:52
-OpenAIは9日、サイバーセキュリティイベント「Intelligence at Work: Cyber Tokyo 2026」を開催した。AIを活用したサイバー防御の取り組み「Daybreak」の全体像や最新のサイバー特化モデルなどを紹介した。
-OpenAIでは、攻撃者に悪用される前に、防御側がAIを活用して脆弱性を発見し、対処できる機会を「Defender's Window」と呼んでいる。この機会を活かすための取り組みがDaybreakで、脆弱性の発見からコ</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2163639.html</guid><pubDate>Thu, 10 Dec 2026 07:10:13 +0000</pubDate></item><item><title>完全にAIに実装を任せるようになるまで</title><link>https://zenn.dev/morikauche/articles/200afa8ab676ee</link><description>[score: 0.882] この記事はカウシェ (Part 2) Advent Calendar 2026の10日目の記事です。 こんにちは、カウシェでモバイルエンジニアをしているmorikawaです。 2年前の12月にジョインして現在丸2年となりました。 今回はカウシェにジョインしてからのAIの使い方、実装の任せ方の変化について書きます。 入社した頃は、仕様を読んで、自分でコードを書いて、メンバーにレビューをお願いする。そんな普通の開発をしていました。 AIはというと、たまに調べものに使うくらい。分からないことをちょっと聞いてみる程度で、仕事の中心にはまったく入っていませんでした。 転機は、カウシェとして「開発で...</description><guid isPermaLink="false">https://zenn.dev/morikauche/articles/200afa8ab676ee</guid><pubDate>Thu, 10 Dec 2026 06:35:46 +0000</pubDate></item><item><title>【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY</title><link>https://teleport.jp/dataiscity/feature-meta-muse-2/</link><description>[score: 0.882] 【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY Facebookは、嫌ならやめればよかった。MetaのAI「Muse」は違う。使わない人も周りの人を通じて巻き込まれ、使う人にもMuseが何をするかは分からず、被害は店や取引先や見知らぬ人にまで及ぶ。それでも規約は、Museがしたことの責任を使う人に負わせ、日本の規約ではMetaの責任を原則250ドルまでとする。英国の規約に、こ...</description><guid isPermaLink="false">https://teleport.jp/dataiscity/feature-meta-muse-2/</guid><pubDate>Thu, 10 Dec 2026 07:56:48 +0000</pubDate></item><item><title>人としての判断を失わないために</title><link>https://qiita.com/Seria_GovCloud/items/234b8a13a5be0cce9671?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] 生成AIの利用で失われるもの
-このアドカレのタイトルは 「人が書きましたカレンダー」 です。
-こんなタイトルの企画が催されるということは、人が文章を書く機会が急速に減っているという証左であり、同時にこれは、うっすらとした危機感や不安感を募らせる世相を反映しているのではないかと思います。
-小説、論文、ビジネスメール、行政文書、世の中には様々な文章がありますが、共通するのはそれを仕上げるために人が思考することです。
-中には定型的でフォーマットが決まっているものもありますが、全く思考を伴わないものはほぼありません。
-どのような構成にするか。意図はちゃんと伝わるか。誤字脱字はないか。用字用句は適切か。</description><guid isPermaLink="false">https://qiita.com/Seria_GovCloud/items/234b8a13a5be0cce9671?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>Gemini Notebook、Gemini 4で誤答93%減　Web検索の無効化も</title><link>https://www.watch.impress.co.jp/docs/news/2163741.html</link><description>[score: 0.883] ニュース
-Gemini Notebook、Gemini 4で誤答93%減 Web検索の無効化も
-2026年12月10日 17:20
-Googleは、AIを活用した情報整理・リサーチツール「Gemini Notebook」のチャット機能を強化した。最新の推論モデル「Gemini 4」の採用により、回答の精度や情報検索能力、応答速度を向上。Google AIの有料会員向けに順次提供している。
-Gemini 4では、複数の資料を横断した情報の整理や、複雑なデータの分析、段階的な推論の精度が向上。仕事や学習、日常生活での利用を想定した評価指標「NotebookBench」では、Gemini 3との比較</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2163741.html</guid><pubDate>Thu, 10 Dec 2026 08:39:30 +0000</pubDate></item><item><title>AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes</title><link>https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html</link><description>[score: 0.883] AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes はじめに 一連の連続不正アクセス事案について、JPCERT/CCでは、引き続き、さまざまな民間のセキュリティ専門組織／アナリストらと連携しながら、AIペンテストツール悪用の攻撃インフラを追跡・対処しています。本記事では、攻撃インフラ追跡から見えてきた、一連の攻撃者の行動パターンなどについて紹介しながら、同様...</description><guid isPermaLink="false">https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html</guid><pubDate>Thu, 10 Dec 2026 05:32:32 +0000</pubDate></item><item><title>【重要】不正アクセスによる情報流出に関する調査結果のご報告 | 最新情報 | Studio</title><link>https://studio.design/ja/whats-new/unauthorized-access-2026-10-report</link><description>[score: 0.883] 【重要】不正アクセスによる情報流出に関する調査結果のご報告
-2026年10月16日にお知らせした不正アクセスについて、外部の専門機関による調査が完了しました。流出した可能性のある情報の範囲と件数、二次被害の調査結果、原因と再発防止策をご報告します。
-Information
-平素よりStudioをご利用いただき、誠にありがとうございます。
-2026年10月16日にお知らせした、弊社が利用するクラウド環境への不正アクセスについて、外部の専門機関による調査が完了しました。本お知らせでは、第一報で続報としてお伝えするとしていた3つの事項（対象の範囲と件数、二次被害の調査結果、原因と再発防止策）について</description><guid isPermaLink="false">https://studio.design/ja/whats-new/unauthorized-access-2026-10-report</guid><pubDate>Thu, 10 Dec 2026 03:34:35 +0000</pubDate></item><item><title>SESから自社開発に転職したQAエンジニアが感じた、役割の変化とAI時代に活きた経験</title><link>https://qiita.com/skataoka/items/2a4bdd30486255fcf083?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.887] はじめに
-こんにちは！ KIYOラーニング株式会社でQAエンジニアをしている @skataoka です。
-今回初めて記事を投稿します
-SESで約4年QAエンジニアとして働いた後、2026年7月にKIYOラーニング株式会社へ転職しました。現在は主にAirCourseのQAを担当しています。
-転職して約5か月が経ち、仕事の進め方や開発チームとの関わり方などさまざまな変化がありました。
-中でも大きく変わったのが、QAエンジニアとしての 「役割」と「品質に対する視点」 です。また、SES時代に身につけた力が、AIを活用した今の業務に意外な形で活きていることにも気づきました。
-この記事では、SES時代と</description><guid isPermaLink="false">https://qiita.com/skataoka/items/2a4bdd30486255fcf083?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>駆け出しエンジニアがAI承認マシーンにならないために</title><link>https://zenn.dev/counterworks/articles/5859b9b190a47f</link><description>[score: 0.889] 駆け出しエンジニアがAI承認マシーンにならないために
+安全保障3文書の有識者会議 11日に報告書とりまとめへ
+12月10日 21:58
+ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」
+12月11日 5:01
+トランプ大統領 中国との貿易摩擦「休戦」延長の意向
+12月11日 4:43
+楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性
+12月11日 1:21
+放課後児童クラブで8人搬送 児童が催涙スプレー</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89865</guid><pubDate>Thu, 10 Dec 2026 20:45:11 +0000</pubDate></item><item><title>不適切会計のエア・ウォーター 伊藤忠と資本提携 経営基盤強化</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89864</link><description>[score: 0.874] 不適切な会計処理が明らかになり、経営の立て直しを進めている大阪市に本社がある産業ガス大手の「エア・ウォーター」は、大手商社の伊藤忠商事と資本業務提携を締結したと発表しました。海外における販路拡大などで…
+あわせて読みたい
+楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性
+12月11日 1:21
+放課後児童クラブで8人搬送 児童が催涙スプレー誤噴射か 石川
+12月10日 23:47
+米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点
+12月11日 2:19
+陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も
+12月10日 18:33
+エルニーニョ現象 過去最大の</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89864</guid><pubDate>Thu, 10 Dec 2026 19:41:41 +0000</pubDate></item><item><title>@oikon48 のポスト on X（2026-12-10 09:48） / X</title><link>https://x.com/oikon48/status/2130826993566617811?a=up_AZ5Km_Dcn--aOvEM&amp;s=12</link><description>[score: 0.875] Claude Code/ClaudeアプリのPRは、約45日ごとに倍増するペース。その中で、人間のレビューをボトルネックにしない工夫が参考になる。
+『どのPRに人間のレビューが必要か』をどう決めているか。人間が全部承認する前提だと、AIレビュアーを足しても結局人間がボトルネックになる。そこで、リスクに応じて人間の関与を減らす仕組みを作っている。
+・分類器(classifier)を使ったリスク判定:
+プロダクトの種類、リスクのある箇所、直すのにコストがかかる箇所をシステムに記述し、「この変更に人間の判断が必要か」をモデルに判定させる。高リスクなら人間2人、低リスクでシグナルがすべて緑なら人間1人</description><guid isPermaLink="false">https://x.com/oikon48/status/2130826993566617811?a=up_AZ5Km_Dcn--aOvEM&amp;s=12</guid><pubDate>Thu, 10 Dec 2026 16:36:23 +0000</pubDate></item><item><title>@iwashi86 のポスト on X（2026-12-10 17:00） / X</title><link>https://x.com/iwashi86/status/2130935551603724692</link><description>[score: 0.875] 流行中のソフトウェアファクトリーは完全無人の工場ではなく、実態は高度な開発ツール群という話。
+・実はこの言葉は1968年に提唱された古い概念
+・70年代には日米で実際に構築された
+・Hitachi社は設計の標準化と教育で、遅延案件を74%から7%へ減らすことに成功
+・ただ、米SDC社の工場は複雑な市警案件に耐えられず、最終的には廃止に
+・2026年初頭には、目標達成までAIを反復させるRalphループが一気に広まった
+・ただ、Claude Codeなどがループ処理を簡単なコマンドに統合し、数ヶ月で廃れた
+・その後、人間がコードを読まない完全自動のダークファクトリーが話題に
+・しかし、エンジニア</description><guid isPermaLink="false">https://x.com/iwashi86/status/2130935551603724692</guid><pubDate>Thu, 10 Dec 2026 15:36:08 +0000</pubDate></item><item><title>地方財政審 東京都提案の交付税見直し具体策は“不適当”</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89879</link><description>[score: 0.875] 東京とそれ以外の地域との税収格差の是正をめぐり、総務省の地方財政審議会は、東京都が提案している地方交付税制度の見直しの具体策では自治体間の財政力格差を拡大させるおそれがあることなどから不適当だとする意…
+あわせて読みたい
+楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性
+12月11日 1:21
+放課後児童クラブで8人搬送 児童が催涙スプレー誤噴射か 石川
+12月10日 23:47
+米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点
+12月11日 2:19
+陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も
+12月10日 18:33
+エルニーニョ現象 過去最大の</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89879</guid><pubDate>Thu, 10 Dec 2026 18:40:14 +0000</pubDate></item><item><title>ベーシストがAI音楽を批判しようとしたら、思ったよりすごくて困った話</title><link>https://qiita.com/Hayashi-sapeet/items/127ecec7a13f6ede3f73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] はじめに
+こんにちは、Sapeetの林です。
+この記事は Sapeet Advent Calendar 2026 の10日目の記事です。
+普段はエンジニアとして働いていますが、プライベートではバンドでベースを弾いています。
+最近は、文章を送るだけでボーカル入りの曲が丸ごとできあがるAI音楽が当たり前になってきました。
+たとえば音楽配信サービスのDeezerによると、2026年6月には、1日に新しくアップロードされる曲の半分以上、平均で約9万曲がAIで作られた曲だったそうです（Deezerの発表）。
+さらに、Deezerと調査会社Ipsosの調査では、日本を含む8か国の約9,000人に、AIの曲</description><guid isPermaLink="false">https://qiita.com/Hayashi-sapeet/items/127ecec7a13f6ede3f73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item><item><title>iOS版「Rakuten Link」、“意図しない通話料の発生”を防止可に　iPhoneのデフォルト通話アプリへの設定で</title><link>https://www.itmedia.co.jp/mobile/articles/2612/10/news077.html</link><description>[score: 0.878] iOS版「Rakuten Link」、“意図しない通話料の発生”を防止可に iPhoneのデフォルト通話アプリへの設定で iOS版「Rakuten Link」、“意図しない通話料の発生”を防止可に iPhoneのデフォルト通話アプリへの設定で 楽天モバイルが提供するコミュニケーションアプリ「Rakuten Link」のiOS版がバージョン4.1.0へとアップデートされ、iPhoneの「デフォルトの通話アプリ」に設定できるようになった。これまでAndroid版では利用できて...</description><guid isPermaLink="false">https://www.itmedia.co.jp/mobile/articles/2612/10/news077.html</guid><pubDate>Thu, 10 Dec 2026 17:38:28 +0000</pubDate></item><item><title>Claude Codeにラズパイを1台あげたので、Tailscaleでどこからでも安全に繋げられるようにしてみた</title><link>https://qiita.com/tosuri13/items/7b0e8eb558418427bbb1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] こんにちは👋
+Claude Codeで快適なAI駆動開発ライフを送っているのですが、検証目的で自由にMac端末を触らせると、謎スクリプトを追加して環境汚染したり、メモリを大量占有したりなど、やんちゃ行動を繰り返してきます(かわいいね)。
+やんちゃ行動を都度咎めるのにも疲れてきたので、自由に遊べる端末としてRaspberry Pi 4を購入してClaudeに与えてみました。毎日とても元気に遊んでいて楽しそうです。ただ、Claudeに色々任せていると、外出先から「今どういう状況なの？」とClaudeに聞きたくなる場面がちょくちょく出てきます。
+単純にSSHで繋いでポート開放するだけでもいいのですが</description><guid isPermaLink="false">https://qiita.com/tosuri13/items/7b0e8eb558418427bbb1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item><item><title>設計書を書くと API ができる仕組みを、一人で作った</title><link>https://qiita.com/yangzaiqi/items/5011dc4cd6c23f20d7ce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] この記事は SEIYU&amp;TRIAL Advent Calendar 2026 の 10 日目の記事です。
+前日は自分の 2 本目「ドキュメントとコードのずれを、AI で棚卸しする仕組みを作った」でした。
+個人で作っている仕組みの話、全 4 回の 3 回目です。今日は設計書から API を作る「工場」 の話です。
+- 8 日目: 自作ゲームを SLO で監視する
+- 9 日目: ドキュメントをコードと一致させ続ける
+- 10 日目(この記事): 設計書から API を自動で作る
+- 11 日目: 障害対応の仕組みを、弱いローカル LLM で試す
+14:39 に設計書を出して、15:01 に AP</description><guid isPermaLink="false">https://qiita.com/yangzaiqi/items/5011dc4cd6c23f20d7ce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item><item><title>文字書きオタク、Museに文章傾向を分析されてみた</title><link>https://qiita.com/nishinsoba_2_/items/dd0cd3c03c40bdd0fb03?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.882] こんにちは。
+エンジニアのみなさんにいつもお世話になりっぱなしのしがない名無しのCSです。
+アドカレにただならぬ憧れがあった私、先日酔った勢いで「私もアドカレやりたくてえ！」と内心びくびくしながら言ったら普通にOKをいただいてしまいました。そうです弊社のエンジニアさんはみんなめちゃくちゃ優しい。ありがてえありがてえ。
+おかげで毎日楽しくお仕事ができています。
+そんな優しい弊社のエンジニアのみなさんが書いてるちゃんとしたアドカレ記事はこちらです。
+ちなみにアドカレに憧れていた理由はただ一つ。私が大好きだった某仮面ライダー龍騎で「アドベント」って言うからです。
+実は小学生キッズの頃の私の目覚まし時</description><guid isPermaLink="false">https://qiita.com/nishinsoba_2_/items/dd0cd3c03c40bdd0fb03?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item><item><title>楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性</title><link>https://news.web.nhk/newsweb/na/nd-20261210de89902</link><description>[score: 0.882] 楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。 …
+あわせて読みたい
+【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧
+12月10日 20:38
+ノーベル賞授賞式 そ※合憲三さんにメダル授与
+12月11日 6:00
+陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も
+12月10日 18:33
+100歳 要介護5の母親殺害 80歳息子に拘禁刑5年求刑 【詳しく】
+12月10日 22:30
+エルニーニョ現象 過去最大の強さ更新 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261210de89902</guid><pubDate>Thu, 10 Dec 2026 17:39:58 +0000</pubDate></item><item><title>ノーベル平和賞のピレイ氏、ＩＣＣ加盟国に支援要請 米制裁で活動に支障 - Reuters</title><link>https://news.google.com/rss/articles/CBMihAFBVV95cUxOLXhiWXBET01MQllFWUZhTGY0MjZBVTRKYnhIS2d1TmJPRkF6aXl2VVBqQzhYZDdUWmVOdi1LRWdyNFpjZ0JLZGRTTlVDTTMxb1dpTmIyU1IwZ2Z4Sk9qMUY2Um84a1VrWjZGbUlzSk1UbEdDQmo3ZC1SUkdEd0lIN1pST1A?oc=5</link><description>[score: 0.884] ノーベル平和賞のピレイ氏、ＩＣＣ加盟国に支援要請 米制裁で活動に支障 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihAFBVV95cUxOLXhiWXBET01MQllFWUZhTGY0MjZBVTRKYnhIS2d1TmJPRkF6aXl2VVBqQzhYZDdUWmVOdi1LRWdyNFpjZ0JLZGRTTlVDTTMxb1dpTmIyU1IwZ2Z4Sk9qMUY2Um84a1VrWjZGbUlzSk1UbEdDQmo3ZC1SUkdEd0lIN1pST1A?oc=5</guid><pubDate>Thu, 10 Dec 2026 16:59:09 +0000</pubDate></item><item><title>イスラエル議会が新政権を信任 ネタニヤフ首相退任</title><link>https://news.web.nhk/newsweb/na/nd-20261211de89921</link><description>[score: 0.884] イスラエルの議会は10日、最大野党のアイゼンコット党首を首相とする新政権の信任投票を行い、賛成多数で信任しました。新政権はただちに発足し、中東情勢に大きな影響を与えてきたネタニヤフ首相は退任しました。…
+あわせて読みたい
+ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」
+12月11日 5:01
+トランプ大統領 中国との貿易摩擦「休戦」延長の意向
+12月11日 4:43
+米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点
+12月11日 2:19
+「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初
+12月10日 23:40
+プーチン大統領 管理下の外国企業は“ウクライナ軍を</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de89921</guid><pubDate>Thu, 10 Dec 2026 20:45:11 +0000</pubDate></item><item><title>プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す</title><link>https://news.web.nhk/newsweb/na/nd-20261211de89914</link><description>[score: 0.888] ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。
+ロシアのプーチン大統領は10日…
+あわせて読みたい
+ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」
+12月11日 5:01
+トランプ大統領 中国との貿易摩擦「休戦」延長の意向
+12月11日 4:43
+米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点
+12月11日 2:19
+「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初
+12月10日 23:40
+プーチン大統領 管理下の外国企業は“ウクライナ軍を支援</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de89914</guid><pubDate>Thu, 10 Dec 2026 20:45:11 +0000</pubDate></item><item><title>ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」</title><link>https://news.web.nhk/newsweb/na/nd-20261211de89915</link><description>[score: 0.893] ノーベル平和賞の授賞式が行われ、ICC＝国際刑事裁判所の裁判官などを務めたナビ・ピレイ氏が「私は生涯を正義の追求にささげてきた。正義こそが平和に不可欠だ」と演説し、法の支配の重要性を強調するとともに、…
+あわせて読みたい
+トランプ大統領 中国との貿易摩擦「休戦」延長の意向
+12月11日 4:43
+米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点
+12月11日 2:19
+「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初
+12月10日 23:40
+プーチン大統領 管理下の外国企業は“ウクライナ軍を支援”
+12月10日 22:27
+ロシア拘束の北海道新聞記者「元気です」 来年3月</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de89915</guid><pubDate>Thu, 10 Dec 2026 20:45:11 +0000</pubDate></item><item><title>我々新卒エンジニアは何を伸ばせばいいのか</title><link>https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.896] 本記事は セゾンテクノロジー Advent Calendar 2026 10日目の記事です。
 はじめに
-こんにちは。株式会社カウンターワークスでインターンをしています、たかきです。
-この記事では、ソフトウェアエンジニアとしての土台がないうちは、成長の機会を自分から作る必要がある、という考えについて書きます。
-これは、経験の浅いわたしが、AIに頼るのを我慢して自力をつけたら、よりAIを使いこなせるようになった経験をもとに、楽な方へ流されないための戒めも込めて書いたものです。
-楽に成果が出せる今
-今のAIは、ジュニア不要論という言葉が出てくるくらいには、開発を担えるようになっています。
-AIに任せれば、未経験者でも簡単なアプリケーション</description><guid isPermaLink="false">https://zenn.dev/counterworks/articles/5859b9b190a47f</guid><pubDate>Thu, 10 Dec 2026 09:04:50 +0000</pubDate></item><item><title>Metaに、あなたの人生を預けていいのか。 — Data is CITY</title><link>https://teleport.jp/dataiscity/feature-meta-muse/</link><description>[score: 0.891] Metaに、あなたの人生を預けていいのか。 — Data is CITY Metaは2026年9月、パーソナルAI「Muse」を出し、10月23日に日本でも提供を始めた。メールを読み、予定を組み、買い物を代わりにし、家族や友人のことを覚える相棒だ。人間とエージェントは相棒になるべきだと考える開発者である筆者が、読者と考えたいことは三つ。あなたは断れない（相手がMuseを使えば、あなたが送った...</description><guid isPermaLink="false">https://teleport.jp/dataiscity/feature-meta-muse/</guid><pubDate>Thu, 10 Dec 2026 07:56:48 +0000</pubDate></item><item><title>AIの書く文章が嫌いな私はこうやってAIに文章を書かせています</title><link>https://qiita.com/4mdy/items/9f62693198832a703fb8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.891] この記事は リンクアンドモチベーション Advent Calendar 2026 の9日目の記事です。
-モチベーションクラウドのPdMをしています。4mdy(シモディ)です。
-1日目に書いた記事「良い要求・要件定義書は、国語力から生まれる」では、ソフトウェア開発の文章には「国語力」が欠かせないと書きました。
-今回は、その国語力をAIにどう持たせているかの話になります。
-はじめに
-最初に言っておくと、私はAIの書いた文章があまり好きではありません（あくまで個人の好みの話です）。
-読書が趣味で、年間50〜60冊くらいは本を読みます。小説も好きで、読むだけで目の前に情景が浮かぶような素敵な文章にたく</description><guid isPermaLink="false">https://qiita.com/4mdy/items/9f62693198832a703fb8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>豪政府、16歳未満ＳＮＳ禁止「成果上がる」 法律施行1年で - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTE9WOFR5V0U5Y3hYMTVUTUpkalpOTlctVFRrNUJYWlVJZExVU19SWTJhZDMxamdJc0RDeDN1UElXU1dCRms4U09KY0pGTlgtcV83M29mVTlHRWp1d3g3STZETDM4cUl2S2dTanVpUUJIcUc2czB4cjNLTk9VZy1DUQ?oc=5</link><description>[score: 0.891] 豪政府、16歳未満ＳＮＳ禁止「成果上がる」 法律施行1年で Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE9WOFR5V0U5Y3hYMTVUTUpkalpOTlctVFRrNUJYWlVJZExVU19SWTJhZDMxamdJc0RDeDN1UElXU1dCRms4U09KY0pGTlgtcV83M29mVTlHRWp1d3g3STZETDM4cUl2S2dTanVpUUJIcUc2czB4cjNLTk9VZy1DUQ?oc=5</guid><pubDate>Thu, 10 Dec 2026 05:57:12 +0000</pubDate></item><item><title>暗号のコードを頼むと、Claude に断られるようになったのか</title><link>https://qiita.com/suwa_nobu/items/e91b3df453fe1aa031cd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.901] 最近、セキュリティの問題が続いています。それも、AI を使ってセキュリティを突破していると聞きます。なので、2026年12月8日に Anthropic が暗号を破る使い方への対策を発表したのを見て、私が最初に思ったのは「やっと対策をしたのか」でした。
-一方で、Hacker News には「暗号の質問まで止められた」という書き込みも出ていました。アプリにデータの暗号化を足したり、ログインのトークンを作ったりするコードを Claude に書かせている人は多いと思います。やっと入った対策は、そうした普通の暗号の作業まで止めるのか。確かめることにしました。
-やったことは、暗号にかかわる17の課題を、C</description><guid isPermaLink="false">https://qiita.com/suwa_nobu/items/e91b3df453fe1aa031cd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 08:51:35 +0000</pubDate></item><item><title>【無料】Xで大バズり！本物の知識がガンガン手に入る最強の調べ事スキル『imozuru』が凄すぎた！【Claude code・Codex・Antigravity対応】</title><link>https://www.youtube.com/watch?v=m9zP7CT0jgs</link><description>[score: 0.908] 【無料】Xで大バズり！本物の知識がガンガン手に入る最強の調べ事スキル『imozuru』が凄すぎた！【Claude code・Codex・Antigravity対応】 imozuru：https://github.com/MaryCache/imozuru Qiita記事：https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299 AIで調べたその情報、本当に正しいですか？ 今回はClaude code・Codex・Antigravityなど... masayuki-as %E3%81%82%E3%81%A8%E3%81%A7%E8%AA%A</description><guid isPermaLink="false">https://www.youtube.com/watch?v=m9zP7CT0jgs</guid><pubDate>Thu, 10 Dec 2026 04:38:32 +0000</pubDate></item></channel></rss>
+AIの台頭で、新卒の勉強する機会が減るという話をよく聞きます。自分も入社前から、これからどうやって自分が成長していくのか、どんな環境に身を置くといいのかを考えていました。当時は、新人研修でAIを使わせる派と使わせない派に分かれて議論しているのもよく見ましたね。
+自分は当時から今AIにできることはAIに任せるべきだと考えています。
+なので当時、私はAIを使わせてください(切実) と思っていました。
+(結果として弊社では無事研修でAIが使用できました。ありがとう)
+AIによって無くなる経験
+この</description><guid isPermaLink="false">https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 10 Dec 2026 20:51:34 +0000</pubDate></item></channel></rss>
