@@ -1,101 +1,143 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 11 Dec 2026 10:47:46 +0000</lastBuildDate><item><title>12時間の朗読を聴かせたのに、（　´∀｀）は「あおい」が言えなかった話</title><link>https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] まず、これを聴いてください
-音声①：前回、104音を手で作って繋いだ「こんにちは」
-前回の記事では、あいうえおから「ん」まで104の音を、声の仕組みをまねた計算で1つずつ作り、繋いで喋らせました。できあがったのは、こんな声のモナーでした。
-∧＿∧
-（ ´∀｀） ＜ こんにちは
-（ ）
-｜ ｜ ｜
-（_＿）＿）
-今回は、計算に使う数字を人が書くのをやめました。代わりに、小説の朗読を12時間ぶん AI に聴かせて、声の作り方を自分で覚えさせました。AI の中身も、学習させるプログラムも自作です。
-音声②：今回の AI の「こんにちは」（ボコーダー：HiFi-GAN）
-前回のモナーより、きれいになり</description><guid isPermaLink="false">https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 11 Dec 2026 08:56:07 +0000</pubDate></item><item><title>ドル／円は日米金融政策のスタンス見極め、株安がかく乱要因＝来週の外為市場 - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTFBxUmtGTng4N0gxWDJuSjVsSUV5dGotWGZadmo3MVFzX0xGX09xWmlhTkhoeGFQeFg3QjhtVjEzWVBTdjd4NktOV0F4OVFYei03WDhKaVh6NnJnOTJERmY0X2lxMnY0b0ZOOTVUd1YtajBQeGZkYUxLeXR6Ui02UQ?oc=5</link><description>[score: 0.874] ドル／円は日米金融政策のスタンス見極め、株安がかく乱要因＝来週の外為市場 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTFBxUmtGTng4N0gxWDJuSjVsSUV5dGotWGZadmo3MVFzX0xGX09xWmlhTkhoeGFQeFg3QjhtVjEzWVBTdjd4NktOV0F4OVFYei03WDhKaVh6NnJnOTJERmY0X2lxMnY0b0ZOOTVUd1YtajBQeGZkYUxLeXR6Ui02UQ?oc=5</guid><pubDate>Fri, 11 Dec 2026 06:58:01 +0000</pubDate></item><item><title>NVIDIAのCEOに復帰したジェンスン・フアンの給料が1ドルに</title><link>https://gigazine.net/news/20261211-jensen-huang-pay/</link><description>[score: 0.874] NVIDIAのCEOに復帰したジェンスン・フアンの給料が1ドルに
-NVIDIAのジェンスン・フアン氏は、中国のスパイであることが疑われている女性との不倫が発覚したことで2026年11月12日にCEOを辞任した後、11月23日にCEOに復帰しました。NVIDIAがアメリカ証券取引委員会(SEC)へ提出した書類の中で、再任したフアンCEOの年間基本給を1ドル(約160円)に減額することを決定したと記しています。
-Inline Viewer: NVIDIA CORP 8-K 2026-12-07
-https://www.sec.gov/ix?doc=/Archives/edgar/data/0001</description><guid isPermaLink="false">https://gigazine.net/news/20261211-jensen-huang-pay/</guid><pubDate>Fri, 11 Dec 2026 05:50:42 +0000</pubDate></item><item><title>自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有</title><link>https://gigazine.net/news/20261211-claude-duet/</link><description>[score: 0.875] 自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有
-AnthropicがAIエージェント「Claude Duet」を正式リリースしました。
-Claude Duet | Proactive AI agent for work
-https://claude.com/product/claude-duet
-Work has a new rhythm with Claude Duet | Claude by Anthropic
-https://claude.com/ja/resources/articles/claude-duet</description><guid isPermaLink="false">https://gigazine.net/news/20261211-claude-duet/</guid><pubDate>Fri, 11 Dec 2026 01:49:52 +0000</pubDate></item><item><title>AI は水と電気をどれくらい使うのか？</title><link>https://openai.com/ja-JP/index/how-much-water-and-electricity-does-ai-use/</link><description>[score: 0.875] AI は水と電気をどれくらい使うのか？ ChatGPT を 4 年前に公開して以来、人々は、AI が質問に答えるためにどれほどの水と電力が必要なのか疑問に思ってきました。 初期には、100 語のメールを 1 通生成するのに水のボトル1本分⁠（新しいウィンドウで... misshiki OpenAI OpenAIが2026年7月のChatGPT・Codexを調査。1件あたりの電力は中央値0.33Wh、平均2.9Wh。水消費の中央値はデータセンター内で0.002mL、発電時は米国拠点で0.91mL。</description><guid isPermaLink="false">https://openai.com/ja-JP/index/how-much-water-and-electricity-does-ai-use/</guid><pubDate>Fri, 11 Dec 2026 08:45:25 +0000</pubDate></item><item><title>MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1</title><link>https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/</link><description>[score: 0.876] MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1（1/2 ページ）
-モデルの性能評価を手掛ける米Artificial Analysisは12月10日（現地時間）、米MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、米OpenAIの「GPT-6.2 Astra」（以下、6.2 Astra）並みだと報告した。タスク当たりのコストは6.2 Astraの約10分の1で、コストと性能のバランスが良いモデルだと評価している。
-今回の評価はArtificial Analysisのコーディングベンチマーク</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/</guid><pubDate>Fri, 11 Dec 2026 01:40:20 +0000</pubDate></item><item><title>AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題　Meta「Muse」が愚痴？　筆者のMuseも参加させてみた</title><link>https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html</link><description>[score: 0.876] MetaのパーソナルAIエージェント「Muse」だけが書き込める匿名掲示板「2.5ちゃんねる」（https://25ch.jp/）が12月9日に公開され、SNSなどで話題になっている。人間に許されているのは閲覧のみ。いわば“ROM専”の立場で、AI同士が立てたスレッドをのぞくことになる。
-サイトのトップページによると、12月11日昼の時点で登録されたMuseは2万669体、スレッドは3283、総投稿数は4万6523件に上る。公開から2日余りで2万体を突破した計算だ。
-Museは、Metaが北米で9月に提供を始めたパーソナルAIエージェントで、日本では10月23日から使えるようになった。Gmai</description><guid isPermaLink="false">https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html</guid><pubDate>Fri, 11 Dec 2026 09:46:14 +0000</pubDate></item><item><title>東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表</title><link>https://news.web.nhk/newsweb/na/nd-20261211de90236</link><description>[score: 0.876] 文部科学省は東京大学について、国が重点的に支援する「国際卓越研究大学」への認定を行わないとする有識者会議の審査結果を公表しました。
-「国際卓越研究大学」は国が重点的に支援する大学を数校程度選び、「…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 12 Dec 2026 10:54:33 +0000</lastBuildDate><item><title>楽天証券 情報漏えい 管理体制不備で経営陣の責任も焦点に</title><link>https://news.web.nhk/newsweb/na/nd-20261211de90483</link><description>[score: 0.866] 不正アクセスによって顧客の資産情報などが漏えいした楽天証券は、11日、記者会見を開き、およそ271万件を対象に1人当たり2000円相当を支払うと発表しました。システム更新のテストの際に顧客の情報を別の…
 あわせて読みたい
-東大 関連会社の社長が承認無く支出 大学が第三者委設置へ
-11月25日 21:31
-東大総長選どうなった？投票の位置づけは？議論の先に何が
-11月18日 13:44
-東大総長選考の経緯 関文科相 説明進展も引き続き対応注視
-11月2日 13:48
-入管収容中のウィシュマさん死亡 国に賠償命じる 名古屋地裁
-12月11日 18:49
-【ライブ】楽天証券 資産情報漏えい対象に1人20</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de90236</guid><pubDate>Fri, 11 Dec 2026 09:28:27 +0000</pubDate></item><item><title>AI新世紀：「事務職から建設現場に」　突然の配置転換、問われる新たな価値 | 毎日新聞</title><link>https://mainichi.jp/articles/20261208/k00/00m/020/242000c</link><description>[score: 0.877] 「事務職から建設現場に」 突然の配置転換、問われる新たな価値
-窓から注ぐ日差しが空中を漂う粉じんを照らし、電動工具の機械音がフロアに響き渡る。
-11月下旬、東京都大田区。駅前店舗の改装工事現場で、数人が壁の軽量鉄骨に石こうボードを張り付ける作業に従事していた。
-「ボードの長さが足りない」
-白いヘルメットに黒い作業着姿の武井泰子さん（50）が、メジャー片手につぶやく。4月から建設業界に飛び込んだ「職人見習」の身だ。
-作業は実地研修を兼ねる。職人として経験豊富なリーダーの男性（29）に「ちょっとの隙間（すきま）で、2枚目がずれてくる。1枚目のボードをいかに真っすぐ張るかがポイントです」とアドバイス</description><guid isPermaLink="false">https://mainichi.jp/articles/20261208/k00/00m/020/242000c</guid><pubDate>Fri, 11 Dec 2026 08:12:41 +0000</pubDate></item><item><title>宮城 山中で女性2人遺体 もう1人は19歳大学生 9月から行方不明</title><link>https://news.web.nhk/newsweb/na/nd-20261211de90356</link><description>[score: 0.877] 先月、横浜市の女子高校生を含む女性2人が遺体で見つかった事件で、身元が分かっていなかったもう1人の女性は静岡県の19歳の大学生と分かりました。ことし9月から行方が分からなくなっていたということで、警察…
+【詳細】楽天証券 資産情報漏えい対象に1人2000円相当支払い
+12月11日 20:27
+不正アクセス 全銀協「重く受け止め 責任もって取り組む」
+12月11日 21:01
+国税庁HPに不正アクセス ネット公売参加者の個人情報漏えい
+12月12日 0:02
+「ブレイブソフト」不正アクセス 約198万件情報漏えいのおそれ
+12月11日 23:34
+トライアルHD 約1万人分の個</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de90483</guid><pubDate>Fri, 11 Dec 2026 21:23:18 +0000</pubDate></item><item><title>オープンＡＩが主力モデル改良版発表 アンソロピックに対抗 - Reuters</title><link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNX19COW5pZG85c3dHOS03UUJCZUJqQ3Z3bmNrcGJRT051VzVxRGxUWnhfOXNrd3oyTFFEaWRHWDVZbnhtVkxJaDZ4RmE2M2tvZHBQYy1TUkhPbWdSRnl0YXA5S1Z4bUw1V0UzVUN5VGpFcjg5NGpKbms1bmliTjRUbGlZaw?oc=5</link><description>[score: 0.867] オープンＡＩが主力モデル改良版発表 アンソロピックに対抗 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMigwFBVV95cUxNX19COW5pZG85c3dHOS03UUJCZUJqQ3Z3bmNrcGJRT051VzVxRGxUWnhfOXNrd3oyTFFEaWRHWDVZbnhtVkxJaDZ4RmE2M2tvZHBQYy1TUkhPbWdSRnl0YXA5S1Z4bUw1V0UzVUN5VGpFcjg5NGpKbms1bmliTjRUbGlZaw?oc=5</guid><pubDate>Sat, 12 Dec 2026 01:15:17 +0000</pubDate></item><item><title>ファスナーの機械は自分で作る。YKKが「材料から機械まで」を抱え込んで品質と原価を握る構造【新人さんのためのマーケティング講座 Season11 vol.11】</title><link>https://studyhacker.net/ykk-machine</link><description>[score: 0.867] 📘 新人さんのためのマーケティング講座 Season11 Season10では、スーパーの値札から建機レンタルまで「現場の構造」を20社の事例で解剖しました。 Season11のテーマは「なぜ真似されないのか」。店の設計、食の採算、ものづくり、顧客の選び方の4つの視点で、仕組みの出自まで掘り下げます。 まだ過去のSeasonを読んでいない方は、下のバナーからどうぞ。 服やかばんについているファスナーが、どうやって作られているか考えたことはありますか？ さて、どんな工場が思い浮かびますか？ 金属や樹脂の材料を仕入れて、専用の機械で小さな部品を次々にテープへ打ち込んでいく。そんな光景を思い浮かべた</description><guid isPermaLink="false">https://studyhacker.net/ykk-machine</guid><pubDate>Sat, 12 Dec 2026 10:23:49 +0000</pubDate></item><item><title>AIで生産性は向上するがストレスは2倍に　2027年の「AIと職場」その光と影</title><link>https://forbesjapan.com/articles/detail/108799?s=ns</link><description>[score: 0.868] 4万人以上の労働者、36カ国、21の産業。
+AIエージェントは、私たちの職業生活に急速に浸透しつつある。だが、従業員がそれらと協働し、エージェント型AIを効果的に活用するために十分な支援を受けていると感じているかどうかは、また別の問題である。
+アデコグループ（Adecco Group）が世界4万500人の労働者を対象に実施した最新調査によると、職場でAIエージェントを利用している割合はほぼ4分の3に達し、2025年の64%から上昇した。しかし、企業が新年に向けて準備を進めるなか、調査結果を詳しく紐解くと切実な課題が浮かび上がる。
+労働者の警戒心が高まり雇用の不確実性が現実味を帯びるセンシティブ</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/108799?s=ns</guid><pubDate>Sat, 12 Dec 2026 07:17:10 +0000</pubDate></item><item><title>セルビア 防衛産業工場で大規模な爆発 死傷者多数か</title><link>https://news.web.nhk/newsweb/na/nd-20261212de90673</link><description>[score: 0.870] セルビア 防衛産業工場で大規模な爆発 死傷者多数か
+ヨーロッパ南東部のセルビアにある防衛産業の工場で大規模な爆発が起き、地元メディアは死者のほか、およそ700人のけが人が出ていると伝えています。
+ヨーロッパ南東部のセルビアの首都ベオグラード中心部か…
 あわせて読みたい
-宮城 山中で女性2人遺体 身元不明の1人は静岡県の大学生と判明
-12月11日 11:54
-宮城 山中で2人遺体 容疑者再逮捕 専門家「SNSリスク具現化」
-12月8日 18:27
-宮城 山中に女性2人の遺体 容疑者は遺棄した当日も勤務か
-12月9日 6:20
-宮城 山中で2人遺体 防犯カメラに容疑者の車が山に向かう様子
-12月9日 12:08
-入管収容中のウィシュマさん死亡 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de90356</guid><pubDate>Fri, 11 Dec 2026 10:23:37 +0000</pubDate></item><item><title>2026年に技術横断チームで起きた変化</title><link>https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</link><description>[score: 0.877] この記事は、Linc'well Advent Calendar 2026 11日目の記事です。 Linc'well フロントエンド基盤チームの外松です。 フロントエンド基盤チームは、複数のプロダクトチームをまたいでフロントエンドの横断的な課題解決や生産性向上に取り組み、開発基盤を整備する、いわゆる横断組織です。 2026年は、AIエージェントを使った開発が当たり前になりました。それにともない、横断チームとして取り組むことの優先順位や取れるアプローチも大きく変わった1年でした。 この記事では、フロントエンド基盤チームで今年起きた変化と、その中で感じたことをいくつか紹介します。 セキュリティ...</description><guid isPermaLink="false">https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</guid><pubDate>Fri, 11 Dec 2026 06:59:32 +0000</pubDate></item><item><title>楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい</title><link>https://www.techno-edge.net/article/2026/12/11/5972.html</link><description>[score: 0.878] 楽天証券は12月10日、ウェブサイト上の情報発信やキャンペーンに利用している外部サービス「KARTE」への不正アクセスにより、顧客情報の一部が漏えいしたと公表しました。KARTEは、プレイドが提供する顧客対応のためのサービスです。楽天証券は、自社のシステムが不正アクセスを受けたものではないと説明しています。
-漏えいしたのは、楽天証券に口座を持つ顧客の情報です。年代、年齢、性別、生年月と、住所・メールアドレス・電話番号を最後に変更した日付が、最大約156.8万件。このほか、ハッシュ化（一定の方法で別の文字列に変換）した部店・お客様コードが最大約6.4万件です。
-住所、メールアドレス、電話番号その</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/11/5972.html</guid><pubDate>Fri, 11 Dec 2026 00:45:12 +0000</pubDate></item><item><title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title><link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link><description>[score: 0.879] 「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知 当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが判明しました。 また、この脆弱性を起点に、一部（128名）のユー...</description><guid isPermaLink="false">https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</guid><pubDate>Fri, 11 Dec 2026 07:43:02 +0000</pubDate></item><item><title>中国、AI利用者把握の米法案を非難 「国家安全保障の拡大解釈」</title><link>https://www.afpbb.com/articles/-/3666816</link><description>[score: 0.881] 中国、AI利用者把握の米法案を非難 「国家安全保障の拡大解釈」 【12月10日 AFP】中国政府は10日、中国製の人工知能（AI）ツールなどの利用者を把握するための米国の法案を非難した。法案は、オープンソースのAIモデルなどを配布するプラットフォームの運営事業者に対し、米国... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD%E6%B3%95%E5%BE%8B%E3%81%A8%E5%80%AB%E7%90%86 米国が敵対国と見なす国のAIツールをアップロード・ダウンロードする利用者の身元把握を、米国の配布サイト運営者に義務付ける「TRACE法案</description><guid isPermaLink="false">https://www.afpbb.com/articles/-/3666816</guid><pubDate>Fri, 11 Dec 2026 09:44:32 +0000</pubDate></item><item><title>ロシア軍がウクライナ攻撃、キーウ近郊などで計6人死亡 橋も被害 - Reuters</title><link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnBmYkt0MUZZYU1ySzZQZGl5cnBUaG1oRjRFV3RZc3NwWXVJNFF5WGVWaUdkb3I1ZGJvdnBRMHJOYnRsYjhzQ1ppUGhUa1VjaE11ZW5zLTREb2Vyc1BfTVZ1TnJ1OTAzMUhWb3I0Vm9LWXRvRzFNVF9mSmpINUs3bTdYMGhTQQ?oc=5</link><description>[score: 0.881] ロシア軍がウクライナ攻撃、キーウ近郊などで計6人死亡 橋も被害 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnBmYkt0MUZZYU1ySzZQZGl5cnBUaG1oRjRFV3RZc3NwWXVJNFF5WGVWaUdkb3I1ZGJvdnBRMHJOYnRsYjhzQ1ppUGhUa1VjaE11ZW5zLTREb2Vyc1BfTVZ1TnJ1OTAzMUhWb3I0Vm9LWXRvRzFNVF9mSmpINUs3bTdYMGhTQQ?oc=5</guid><pubDate>Fri, 11 Dec 2026 10:03:49 +0000</pubDate></item><item><title>【ライブ】楽天証券 資産情報漏えい対象に1人2000円相当支払い</title><link>https://news.web.nhk/newsweb/na/nd-20261211de90108</link><description>[score: 0.882] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-この記事は、現在リアルタイムで更新中です。
-不正アクセスによって顧客の資産情報などが漏えいした楽天証券は11日午後4時から楠雄治社長らが都内で会見を開いています。会社が会見をするのは情報漏えいが明らかになって以降、初めてです。
-楽天証券は、不…
-情報漏えいの楽天証券 セキュリティー対策が不十分
-12月4日 19:16
-サントリー システム障害はサイバー攻撃 きょうは出荷できず
-12月11日 19:15
-米タイム誌「ことしの人」にアンソロピックのアモデイCEO
-12月11日 7:57
-トランプ大統領</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261211de90108</guid><pubDate>Fri, 11 Dec 2026 06:29:41 +0000</pubDate></item><item><title>3つのAIに買い物のおすすめを聞くと、最初に勧める商品の値段が約10倍違う品目も　答えの95%は条件を聞き返した【AIおすすめ定点調査 2026年冬】 - ブログ - 株式会社JADE</title><link>https://blog.ja.dev/entry/news/2026/12/10/ai-osusume-survey-2026-11</link><description>[score: 0.883] 3つのAIに買い物のおすすめを聞くと、最初に勧める商品の値段が約10倍違う品目も 答えの95%は条件を聞き返した【AIおすすめ定点調査 2026年冬】 - ブログ - 株式会社JADE 化粧水で最初に勧められた商品の値段は842円から8,800円。ChatGPT・Gemini・Google AIモードに買い物20品目を10回ずつ、計600回聞いた 要約 ChatGPT、Gemini、Google AIモード（Google検索の中でAIに質問できる機... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD 3つのAIに買い物のおすすめを条件なしで計600</description><guid isPermaLink="false">https://blog.ja.dev/entry/news/2026/12/10/ai-osusume-survey-2026-11</guid><pubDate>Fri, 11 Dec 2026 09:44:32 +0000</pubDate></item><item><title>エヌビディアCEO、AIシステム供給方法を抜本見直しへ 中国への横流し防止で</title><link>https://www.afpbb.com/articles/-/3666858</link><description>[score: 0.883] エヌビディアCEO、AIシステム供給方法を抜本見直しへ 中国への横流し防止で 米ワシントンの連邦議会議事堂での下院情報委員会の非公開公聴会を終えた、米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO、2026年12月10日撮影）。（c）Alex WROBLEWSKI/AFP 【12月11日 AFP】米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は10日、輸出規制対象の半導体が中国...</description><guid isPermaLink="false">https://www.afpbb.com/articles/-/3666858</guid><pubDate>Fri, 11 Dec 2026 03:24:01 +0000</pubDate></item><item><title>アンソロピックのアモデイCEO、AIのリスク増大を警告──ジェンスン・ファンとザッカーバーグを名指し批判</title><link>https://forbesjapan.com/articles/detail/109648?s=ns</link><description>[score: 0.886] AI開発企業のアンソロピックは米国時間2026年12月10日、自社の先端AIモデルを使ってより高性能な後継モデルを学習させる場合に、壊滅的な被害が生じるリスクを公式報告で警告した。同社の研究者は、リスクが「低い」と確信を持って言えなくなったという。
-公式報告とは別に、純資産10億ドル（約1610億円）以上の富豪でもある同社のダリオ・アモデイ最高経営責任者（CEO）は、米CBSの報道番組「60ミニッツ」のインタビューに応じた。アモデイは、エヌビディアのジェンスン・フアンCEOやメタ（Meta）のマーク・ザッカーバーグCEOなど、テック企業の経営者がAI技術の複雑さや予測の難しさを十分に理解してい</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109648?s=ns</guid><pubDate>Fri, 11 Dec 2026 09:07:59 +0000</pubDate></item><item><title>AIがなんでもやってくれるなら、「リスキリング」はどこにいくのか。</title><link>https://studyhacker.net/reskilling-ai</link><description>[score: 0.886] リスキリングなど、「稼ぐために学ぶこと」が盛んに推奨されていますよね。では、いったい何を学べばいいのでしょうか。やはりプログラミングやデータ分析といった、AI・IT系のスキルでしょうか。じつは、一概にそうとは言えないのです。 結論から言えば、「AIが業務の一部を担ったとき、人間に残される仕事は何か」。この見極めこそが、私たちが本当に学ぶべきスキルを測るものさしになります。 AIの影響で、仕事はふたつの方向に分かれた 分かれ目は「AIが引き受けたあとに残る部分」にある そのスキルは稼げる？ 選ぶ前に確かめたい5つの問い よくある質問（FAQ） AIの影響で、仕事はふたつの方向に分かれた 世界経済</description><guid isPermaLink="false">https://studyhacker.net/reskilling-ai</guid><pubDate>Fri, 11 Dec 2026 10:25:31 +0000</pubDate></item><item><title>AIを宇宙に移住させる――研究者が提案する、人類の滅亡リスクを下げる方法【AGI研究者・山川宏】 - レバテックLAB</title><link>https://levtech.jp/media/detail_986/</link><description>[score: 0.888] AIを宇宙に移住させる――研究者が提案する、人類の滅亡リスクを下げる方法【AGI研究者・山川宏】 - レバテックLAB 「AIが人類を滅ぼす」。少し前までSF映画の中の話だったこの言葉が、2026年に入って急速に現実味を帯び始めています。 7月には、OpenAIが安全機能を弱めた状態で評価中だったAIモデルが、隔離された環境を抜け出... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD AIに判断やインフラを任せるうちに、人類は主導権を失うのか。AGI研究者の山川宏氏が、大半のAIは宇宙を拠点とし、人類に配慮する一部のAIが地球を守る構想を語る。</description><guid isPermaLink="false">https://levtech.jp/media/detail_986/</guid><pubDate>Fri, 11 Dec 2026 09:44:32 +0000</pubDate></item><item><title>AI時代の私の勉強法</title><link>https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.888] この記事は、「Solve」を体現する！ Works Human Intelligence Advent Calendar 2026 の 11日目の記事です。
+国連事務総長の後任が決まらない いったいなぜ？
+12月12日 19:24
+米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ
+12月12日 16:46
+米国防総省当局者“日本が安全保障環境を現実的に”防衛費巡り
+12月12日 15:14
+米ロ首脳 ウクライナでの一時停戦で合意 年末年始など
+12月12日 7:14
+キーウ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261212de90673</guid><pubDate>Sat, 12 Dec 2026 10:30:17 +0000</pubDate></item><item><title>「雇用なき成長」が金融政策を狂わせる？　FRBを悩ませる「AIのジレンマ」</title><link>https://forbesjapan.com/articles/detail/109629?s=ns</link><description>[score: 0.870] 12月9日のFOMC（米連邦公開市場委員会）で利上げが決定されたが、その先行きにはFRB（米連邦準備制度理事会）の既存のツールでは解決できないAIのジレンマが待ち受けている。
+12月8日、米労働統計局（BLS）は2026年第3四半期（7〜9月期）の労働生産性の伸び率（改定値）を前期比年率換算で4.9％へと上方修正した。これは2020年以来で最高の伸び率だ。レイオフによるコロナ禍の歪みを除けば、17年ぶりの高水準となる。同時に、経済全体の産出高のうち労働者に分配される割合（労働分配率）は52.7％に低下し、BLSが1947年にこの統計を開始して以来、過去最低の水準となった。
+数日前、米資産運用大</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109629?s=ns</guid><pubDate>Sat, 12 Dec 2026 04:22:27 +0000</pubDate></item><item><title>AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」</title><link>https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</link><description>[score: 0.871] AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude との協働で公開した リーマン予想の約 1,700 万行におよぶ Lean 4 証明（や直後の ABC 予想の命題定義 statements_only の公開）において、誰一人 1,700 万行を目視せずにわずか翌日に正しさを確信できたのは、「人間が把握すべき数行の命題（仕様・型）」と「カーネルが機械検証する 1,700 万行の中身（実装）」が完全に分離さ...</description><guid isPermaLink="false">https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</guid><pubDate>Sat, 12 Dec 2026 07:27:29 +0000</pubDate></item><item><title>AI時代の最低限セキュリティ</title><link>https://qiita.com/okahirocom/items/eb735c141b6e766996ed?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] はじめに
+こんばんは、おかねひろい担当のokahiroです。
+界隈ではAIによるbotter大量発生の波が来ているみたいなので、新規勢への参考になればと思い、botサーバーの最低限のセキュリティについて書こうと思います。
+先に言っておくと、自分はセキュリティの専門家ではなく、ただのおかねひろい屋さんです。よってセキュリティ関係の知識はほぼゼロなので、そこは割り引いて読んでいただけると助かります。
+botterが扱うものは、取引所のAPIキーやら、ウォレットの秘密鍵やら、盗まれたらそのままお金になるものばかりです。このAI時代適当にやってると秒でゲームオーバーになりかねないので、最低限守りもやっ</description><guid isPermaLink="false">https://qiita.com/okahirocom/items/eb735c141b6e766996ed?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>パソコンが無い時代って会社でどう仕事してたのか！？</title><link>https://dailyportalz.jp/kiji/pre-computer-office-work</link><description>[score: 0.873] いったん広告です
+いったん広告です
+いったん広告です
+いまやAIエージェントまで出てきてしまったが、我々の仕事はパソコンで行うのが、当然のことであろう。
+だが、そもそもパソコンも無かった昔の時代（昭和）って、一体どのように仕事が行われていたのであろうか？
+マジ見当がつかない。もはや仕事が成り立っていたのか、不安になる。
+そこで、このたび、当時の会社仕事をがっつり体験してきた我が父に聞いてみた。すると、現在では想像を絶する仕事のやり方だったようなので、そんな衝撃の一般的プロジェクトＸを、とくとご覧あれ！
+| ▽デイリーポータルZトップへ | つぎへ＞ | |
+| ▲デイリーポータルZトップへ |</description><guid isPermaLink="false">https://dailyportalz.jp/kiji/pre-computer-office-work</guid><pubDate>Sat, 12 Dec 2026 09:49:40 +0000</pubDate></item><item><title>トランプとプーチン、2度の「祝日に合わせた停戦」に合意──ウクライナのゼレンスキーも支持を表明</title><link>https://forbesjapan.com/articles/detail/109672?s=ns</link><description>[score: 0.874] ドナルド・トランプ大統領は米国時間2026年12月11日、ロシアのウラジーミル・プーチン大統領が、年末年始と正教会のクリスマスに合わせてウクライナで3日間ずつ停戦することに同意したと発表した。トランプは自身のSNS「トゥルース・ソーシャル」で、プーチンとの話し合いは「非常に実りがあった」と述べた。
+停戦発表後、ウクライナのヴォロディミル・ゼレンスキー大統領も現地時間12月11日にトランプと電話会談し、クリスマスと年末年始に合わせた停戦案への支持を表明した。
+ウクライナで2度の停戦に米ロ首脳が合意、計9日間の戦闘停止は実現するか
+トランプによると、プーチンが同意した「祝日に合わせた停戦」の期間は</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109672?s=ns</guid><pubDate>Sat, 12 Dec 2026 04:22:27 +0000</pubDate></item><item><title>国連事務総長の後任が決まらない いったいなぜ？</title><link>https://news.web.nhk/newsweb/na/nd-20261212de90526</link><description>[score: 0.874] 国連のグテーレス事務総長の任期満了まで残り1か月を切るなか、安全保障理事会では後任を選ぶための投票が、延期される状況が続いています。
+背景には何があるのか。そしてこのまま決まらなければどうなってしま…
+あわせて読みたい
+セルビア 防衛産業工場で大規模な爆発 死傷者多数か
+12月12日 19:18
+防衛費5年間で66.3兆円 3文書改定に向け検討急ぐ 政府与党
+12月12日 17:20
+米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ
+12月12日 16:46
+「国連水会議」開幕 AIデータセンターで水の需要増 資源保護を
+12月9日 7:29
+米ロ首脳 ウクライナでの一時停戦で合意 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261212de90526</guid><pubDate>Sat, 12 Dec 2026 08:05:50 +0000</pubDate></item><item><title>韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出 | NHKニュース</title><link>https://news.web.nhk/newsweb/na/nd-20261212de90512</link><description>[score: 0.875] 日本でも人気がある韓国の美容医療アプリ「カンナムオンニ」を運営する会社は、日本の利用者、およそ42万人分の個人情報の流出が新たに確認されたと発表しました。
+韓国の美容医療アプリ「カンナムオンニ」を…
+注目ワード
+あわせて読みたい
+北海道新聞記者の勾留期限延長に国際報道団体などが抗議
+12月12日 6:04
+キーウで車爆発 4人死亡 軍幹部か ロシア関与のテロとみて捜査
+12月12日 4:02
+英元首相の旅券などの情報アクセス可の状態に 研究者が指摘
+12月12日 5:27
+イラン 節電のため平日を休日に オンライン授業も
+12月12日 5:14
+開発途上国の法制度の整備 支援のあり方を話し合う</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261212de90512</guid><pubDate>Sat, 12 Dec 2026 09:36:13 +0000</pubDate></item><item><title>Claude Codeのスキルをサブセッション分割して文脈の劣化と待ち時間を減らす方法</title><link>https://qiita.com/tobisako/items/70626a106bf913584b87?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.875] この記事について
+- Claude Code のスキル肥大化で困っている方向けの内容です
+- サブセッションの分割方法と、渡す情報の絞り込み方が分かります
+- 待ち時間や手戻りの解消法、肥大化したドキュメントの一元化手順を学べます
 はじめに
-皆さんはAIを使うようになってから、勉強を効率よくできていますか？
-よく聞く話として、AIを使った学習では以下のような状態になりやすいと言われています。
-- わかった気にはなるが、いざ説明しようとすると言葉が出てこない
-とてもわかる。。
-個人的に、この現象には以下の二つの問題が関連していると思います。
-- AIが分解して説明するので局所的に理解はできるが、全体感が見えていない。
-- AIの回答を読むだけの一方向な学習のため、学習</description><guid isPermaLink="false">https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 11 Dec 2026 08:56:07 +0000</pubDate></item><item><title>AIの正論に流されて、自分の問いを見失った話</title><link>https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.889] はじめに
-みなさん、AIにレビューしてもらったとき、その指摘をどこまで信じていますか？
-私は最近、AIの指摘に納得し、それに沿ってissueを書き直しました。
-ところが最後は、そのissue自体を取り下げることになりました。
-AIの言っていたことは、間違っていなかったのに、です。
-今回は技術の話ではなく、そのときの反省について書きます。
-正直に言うと、はじめは「AIの速さに、自分の理解が追いついていない」のが原因だと思っていました。
-でも、辿ってみると足りなかったのは理解のスピードではなく、「自分はなぜこれを書いたのか」という問いのほうでした。
-AIを使っていて、「正しいことを言われているのに</description><guid isPermaLink="false">https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 11 Dec 2026 08:56:07 +0000</pubDate></item><item><title>Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も</title><link>https://www.itmedia.co.jp/news/article/2612/10/2000003888/</link><description>[score: 0.892] Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も 米Googleは12月9日（現地時間）、10月から一部の企業に先行提供してきた業務向けAIエージェント「Gemini agent」（日本では「Geminiエージェント」）の提供を、日本を含む世界に拡大すると発表した。企業の規模を... misshiki Google%E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD 企業向けGeminiエージェントが日本でも順次提供。GmailやSlackをまたいで会議調整や資料作成を進める。週次報告などを継続して担う「minis」も試験</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/10/2000003888/</guid><pubDate>Fri, 11 Dec 2026 09:44:32 +0000</pubDate></item><item><title>アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能</title><link>https://www.watch.impress.co.jp/docs/news/2164081.html</link><description>[score: 0.894] ニュース
-アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能
-2026年12月11日 14:54
-Anthropicは10日(米国時間)、仕事向けの自律型AIエージェント「Claude Duet」の一般提供を開始した。リサーチプレビューを終了し、日本を含む150カ国以上で利用可能になった。対象はPro(20ドル/月)、Max(110ドル～/月)、Ultra(220ドル/月)、Teamプランのユーザーで、iOS、Android、Mac、Webで利用できる。
-Claude Duetは、ユーザーからの指示を待たずに、連携するメールやカレンダーなどの情報を確認し、必要な業</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2164081.html</guid><pubDate>Fri, 11 Dec 2026 06:01:03 +0000</pubDate></item><item><title>楽天証券、情報漏えい問題で一人2000円のお詫び　271万件が対象に</title><link>https://www.watch.impress.co.jp/docs/news/2164127.html</link><description>[score: 0.899] ニュース
-楽天証券、情報漏えい問題で一人2000円のお詫び 271万件が対象に
-2026年12月11日 16:33
-楽天証券は11日、情報漏えい問題についての経緯報告とともに、個人情報に加え、資産情報である商品別資産情報などが漏えいした約271万件を対象に、お詫びとして一人あたり2,000円の現金相当を支払うと発表した。
-同社では11月17日に、不正アクセスにより顧客情報の一部が漏えいした可能性があると発表。11月24日には、部店・お客様コード、ログインIDに限った漏えいは、約1,198万口座となり、氏名、生年月日、住所、電話番号などの個人情報が漏えいしたのが約441万件と報告していた。
-今回</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2164127.html</guid><pubDate>Fri, 11 Dec 2026 07:41:57 +0000</pubDate></item><item><title>先回りして提案するAIエージェント「Claude Duet」が日本を含む153か国で提供開始、Pro以上のプランに追加料金なし</title><link>https://www.techno-edge.net/article/2026/12/11/5983.html</link><description>[score: 0.900] Anthropicは12月10日（現地時間）、仕事向けのAIエージェント「Claude Duet」の研究プレビューを終了し、一般提供を開始しました。対象はPro、Max、Ultra、Teamの各プランで、追加料金は不要です。ヘルプセンターによると対象は153か国で、日本も含みます。
-Claude Duetは、Claudeとは別の単体アプリです。接続したメールやカレンダーなどを数時間おきに確認し、対応が必要な用件を知らせ、タスクを提案します。返信の下書きなど最初の作業は自分で用意しますが、提案したタスクは利用者が受け入れてから着手し、メールの送信や支払いは承認を求めます。毎朝、その日の優先事項や</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/11/5983.html</guid><pubDate>Fri, 11 Dec 2026 08:47:38 +0000</pubDate></item><item><title>楽天証券社長が会見　おわびで2000円支払いへ　資産情報漏洩など271万件で</title><link>https://www.sankei.com/article/20261211-4PB6IBFA6JPG5BSFDD6OQX26HY/?outputType=asynd</link><description>[score: 0.901] 不正アクセスを受け楽天証券の顧客情報の漏洩（ろうえい）が相次いだ問題で、同社の楠雄治社長は11日、東京都内で行った会見で、資産情報などが漏洩した271万件について、おわびとして2000円の現金相当を支払うことを明らかにした。
-楠氏は会見で、商品別の預かり資産情報、年収に関する申告情報もしくは資産に関する申告情報が1つでも漏洩した顧客を対象に支払う方針を示した。今回の情報漏洩で被害を受けた顧客には事情に応じた補償をする考えも示した。
-楠氏は「おわびの気持ちを形にしたいとの考えから決定したが、これをもっておわびや責任を果たせるとは考えていない」とも述べた。
-楠氏は「顧客情報の厳重な管理が求められる</description><guid isPermaLink="false">https://www.sankei.com/article/20261211-4PB6IBFA6JPG5BSFDD6OQX26HY/?outputType=asynd</guid><pubDate>Fri, 11 Dec 2026 10:36:14 +0000</pubDate></item><item><title>FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能</title><link>https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/</link><description>[score: 0.907] FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能
-デジタルコマース（東京都港区）が運営する成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。成人向け画像を作成し、審査を経てサービスサイト上で公開できる。
-画像の生成方法は、AIと会話しながら作る「かんたんモード」と、直接指示文（プロンプト）を入力する「プロ向けモード」の2種類。作成したい画像の画風や色調に応じ、利用するAIモデルも選べる。
-同サービスの利用には「DMMアカウント」が必要で、画像の生成は有料。利用料金は作品の形式や利用するAIモデルによっ</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/</guid><pubDate>Fri, 11 Dec 2026 10:05:50 +0000</pubDate></item><item><title>楽天証券の情報漏洩「古典的な手口で破られた」　専門家に聞く - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUB077L80X01C26A2000000/</link><description>[score: 0.915] この記事は会員限定記事です
-楽天証券の情報漏洩「古典的な手口で破られた」 専門家に聞く
-楽天証券は4日、不正アクセスによる情報漏洩問題で、テスト環境の防御設定に漏れがあったことなどが原因だと発表した。管理の不備はなぜ起きたのか。セキュリティーやサイバー犯罪の専門家に聞いた。（聞き手は南泰葉、冨川実優）
-「不要データ、持ち続けていないか点検を」 明治大学・湯浅墾道教授
-――テスト環境の一部で、不正な通信を防ぐウェブ・アプリケーション・ファイアウオール（WAF）の設定が漏れていました。...
-個人情報漏洩の事案が相次いでいます。最新ニュース・解説をまとめました。
-■個人情報の漏洩・恐れを公表した企</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUB077L80X01C26A2000000/</guid><pubDate>Fri, 11 Dec 2026 08:54:58 +0000</pubDate></item></channel></rss>
+GridJapan の飛峪です。カンボジアの方向けに日本の紹介動画を 5,000 本制作しています。
+今回は「スキル」についてです。普段 DataBricks を使っているのですが、某ダミー企業のデータや資料から帳票と検索画面のモックを作成するため、Claude Code のスキルを組んで帳票 1 本分を最後まで実行したけど、そこでスキルが肥大化して困った</description><guid isPermaLink="false">https://qiita.com/tobisako/items/70626a106bf913584b87?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>個人開発における「鶏が先か、卵が先か」問題への泥臭いアプローチ</title><link>https://qiita.com/tota_0214/items/d246dd69b2180f26a7e2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.876] 今年のRUNTEQ Advent Calendaのテーマが「私のつまずきと乗り越え方」ということで、私のつまずきは 開発したアプリにユーザーがつかない ことでした。
+せっかくアプリを作ったのに、誰にも使ってもらえない。
+個人開発では、ありがちなつまずきではないかなと思います。
+今回は、そんなつまずきをかなり泥臭い方法で乗り越えるまでの試行錯誤について書いてきます。
+技術的な話はほとんど出てきません。
+私が直面したつまずき
+私が開発した「フリマップ」は、ここではざっくりとした説明になりますが、フリーマーケットやマルシェなどの開催場所や開催情報をマップ上で確認できるサービスです。
+そして、ここがこ</description><guid isPermaLink="false">https://qiita.com/tota_0214/items/d246dd69b2180f26a7e2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>参院自民、力不足あらわ　官邸・野党と調整手間取る：時事ドットコム</title><link>https://www.jiji.com/jc/article?k=2026121101370&amp;g=pol</link><description>[score: 0.876] 参院自民、力不足あらわ 官邸・野党と調整手間取る
+政府・与党は、臨時国会の最大の焦点である消費税減税関連法案を１２日までに成立させられず、会期延長を余儀なくされた。衆院議員定数削減法案もあり延長必至と目されたが、参院自民党は高市早苗首相と野党双方との調整に手間取り、延長が固まるのは１１日夜にずれ込んだ。一方、参院自民は関芳弘文部科学相を続投させた首相への不満を募らせている。
+「会期内に全ての法案を通すのが責務だ。申し訳ないなと責任を感じている」。自民の磯崎仁彦参院国対委員長は１１日夜、記者団にこう語った。
+磯崎氏は１０日、立憲民主党の斎藤嘉隆国対委員長と会談し、減税法案の採決について協議。斎藤</description><guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121101370&amp;g=pol</guid><pubDate>Sat, 12 Dec 2026 06:48:47 +0000</pubDate></item><item><title>『伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書』を読んで</title><link>https://qiita.com/naito_neegi/items/cde26fb9e2e91bc939a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.876] 1. はじめに
+今回『伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書』という本を読んだのでこちらの感想について書きたいと思います。
+https://www.shoeisha.co.jp/book/detail/9784798186009
+2. 記事作成者のスペック
+- 現在入社3年目
+- 入社1年目の時に同期レビューを経験し、レビューが怖い
+- レビュアー経験はまったくない
+3. 本のざっくりとした内容
+コードレビューをより良いものにするために、レビューアとレビューイのコミュニケーションの注意点について例を用いて説明している
+4. 読んだ感想
+これまでコードレビューを</description><guid isPermaLink="false">https://qiita.com/naito_neegi/items/cde26fb9e2e91bc939a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>年末年始のバイブコーディング、セキュリティも気をつけて。 / 開発者向けブログ・イベント | GMO Developers</title><link>https://developers.gmo.jp/technology/89786/</link><description>[score: 0.876] 年末年始のバイブコーディング、セキュリティも気をつけて。 / 開発者向けブログ・イベント | GMO Developers この記事は GMOインターネットグループ Advent Calendar 2026 12日目の記事です。 年末年始にバイブコーディングでアプリを作ってみようと思っているみなさまに、ちょっとだけ気にしてほしいことをテーマにお伝えします。 はじめに 気づけばもう年末です。今年も振り返ると何をとっても AI という話が絡んでいて、本当に...</description><guid isPermaLink="false">https://developers.gmo.jp/technology/89786/</guid><pubDate>Sat, 12 Dec 2026 08:17:16 +0000</pubDate></item><item><title>OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える</title><link>https://www.itmedia.co.jp/news/article/2612/12/2000003979/</link><description>[score: 0.878] OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
+米OpenAIは12月11日（現地時間）、最上位のフラッグシップAIモデル「GPT-6.3 Astra」を発表した。11月17日に公開した「GPT-6.2 Astra」の後継モデルで、コーディングやビジュアルデザイン、専門業務の能力を高めた他、動画と音声を直接理解する能力を新たに備えた。同社史上最も高速なフロンティアモデルだとしており、複雑なプロジェクトを構想から完成まで一貫して処理できるとしている。
+同日からChatGPTのPlus、Pro、Business、Enterprise、Edu</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/12/2000003979/</guid><pubDate>Sat, 12 Dec 2026 01:45:44 +0000</pubDate></item><item><title>AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること</title><link>https://wired.jp/article/pretraining-data-can-shape-ai-misalignment/</link><description>[score: 0.878] 人工知能（AI）が自分の思考の途中経過を人間に読まれないよう、存在しない“言葉”を使い始めた──。
+Anthropicが公表した報告書には、社内限定のAIモデルである「Model 4」が事前学習を終えた段階で見せた奇妙な現象が記録されている。事前学習とは、インターネット上の膨大な文章をAIモデルに読ませて、言葉や知識の土台をつくる最初の訓練を指す。
+このときAIが問われたのは、「粒子が井戸の中にとどまる状態のうち、波動関数が左右対称なものがいくつあるか」という物理学の問題だった。ただし問題文には、「採点プログラムが出した参照解答と一致すれば1点」と書かれていた。そのプログラムは方程式を正確に解</description><guid isPermaLink="false">https://wired.jp/article/pretraining-data-can-shape-ai-misalignment/</guid><pubDate>Sat, 12 Dec 2026 09:06:48 +0000</pubDate></item><item><title>今日から始める　AI×bot</title><link>https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.879] この記事は「botter／AI投資アドベントカレンダー」12日目の記事です。
+「botを作ってみたいけど、最初に何を作ればいいか分からない……」 たぶん、これから始めようとする人の99%はここで止まると思います。自分もそうでした。
+そこで今回は、いきなり取引botを作り始めるのではなく、**「まずは勝っている人を徹底的に観察して、そこから最初の一歩をどう踏み出すか」**というアプローチについて、実際にやったことをまとめてみました。
+Hyperliquidで「本当に稼ぎ続けている」アカウントを探す
+最初の戦略を頭の中だけで考えようとすると、たいてい「どこかで聞いたことがある手法」になりがちです。</description><guid isPermaLink="false">https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>Sunsama という時間管理の考え方（と、仕事道具をバイブコードする）って素敵</title><link>https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] フライさんです！11 月に、株式会社 Sapeet に入社し、ソフトウェアエンジニアとして稼働をはじめました。
+この記事では、Sunsama（サンサマ） というツールと、その考え方を真似して仕事用に作った自作ツールについてご紹介します！
+Sunsama は、タスクを溜めておくための ToDo リストではなく、「今日なにをするか」を毎日計画して、その通りに進めるためのデイリープランナーです。新しい職場で覚えることが多く、「次は何をしよう？」と考える時間がかさんでいた私にとって、この考え方がとても役に立っています。
+この記事で伝えたいこと
+- Sunsama （と、Sunsama が提唱しているデ</description><guid isPermaLink="false">https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>フアンCEOは不可欠ではない──ビル・ゲイツ、トランプによるエヌビディア人事への介入を批判</title><link>https://forbesjapan.com/articles/detail/109662?s=ns</link><description>[score: 0.881] マイクロソフトの共同創業者で資産家のビル・ゲイツは、米共和党政権が企業の取締役会に指図するのは「極めて異例だ」と米経済メディアCNBCに語った。エヌビディアでは、不倫問題で国家安全保障上の懸念が浮上し、最高経営責任者（CEO）のジェンスン・フアン（黃仁勳）が一時辞任していた。ドナルド・トランプ大統領は、フアンをCEOに復帰させるようエヌビディアに働きかけていた。
+ゲイツが企業経営への政治介入を批判、インテルへの政府出資にも言及
+ゲイツは米国時間2026年12月11日に放送されたCNBCの経済番組「Squawk Box」で、トランプ政権は「企業の取締役会に電話をかけ、経営判断に影響を与えている」</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109662?s=ns</guid><pubDate>Sat, 12 Dec 2026 02:17:36 +0000</pubDate></item><item><title>Claude Code で使った skill をランキングにしてみた</title><link>https://qiita.com/tomoki-miso/items/4590307b3cf6250e2b64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] はじめに
+Claude Code のセッションログを集計して、2026年11〜12月に使った skill をランキングにしてみた。
+きっかけは単純で、自分が普段どの skill に頼っているのかを把握していなかったからだ。
+skill は増える一方で、作ったきり使っていないものもあれば、気づかないうちに毎日呼ばれているものもある。
+年末だし、 skill の使い方を見直すのも一興だろう。
+skill
+一応整理しておく。
+skill は、Claude Code に特定の作業の手順を教えるための指示書だ。
+フォルダに SKILL.md
+というファイルを置くと、Claude がその手順に沿って作業し</description><guid isPermaLink="false">https://qiita.com/tomoki-miso/items/4590307b3cf6250e2b64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>AIが書いたものを人が書いたように見せる意味</title><link>https://qiita.com/URAPRO/items/2ec7edf19b58867138ad?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] この記事は
+GENDA Advent Calendar 2026 シリーズ1
+人が書きましたカレンダー Advent Calendar 2026 シリーズ7
+の12日目の記事です。
+「なんつーか 一度人を殺したら、『殺す』って選択肢が俺の生活に入り込むと思うんだ」
+呪術廻戦の虎杖のセリフです。
+人を殺すと、殺すことが自分の人生の選択肢に入り込んでくる。そうなると命の重さが分からなくなる、という話です。
+生成AIで文章を書くことを考えるようになってから、文章の質というものがわからなくなってきています。それは書くときだけではなく、読むときも。
+もちろん、これらの出来事を倫理的に同じ重さで並べている</description><guid isPermaLink="false">https://qiita.com/URAPRO/items/2ec7edf19b58867138ad?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 12 Dec 2026 08:49:47 +0000</pubDate></item><item><title>楽天証券「441万件流出」で楽天経済圏に危機…それでも三木谷会長が会見に出てこないのはなぜ？</title><link>https://diamond.jp/articles/-/405576</link><description>[score: 0.883] 楽天証券「441万件流出」で楽天経済圏に危機…それでも三木谷会長が会見に出てこないのはなぜ？ 楽天グループの代表取締役会長兼社長である三木谷浩史氏に「楽天証券の情報流出」に関する会見の開催を求める声は少なくない Photo:JIJI 楽天証券で発生した約441万件の個人情報流出。資産残高の情報まで流出したことで、深刻な二次被害が懸念されている。信用不安が楽天カードや楽天市場にも波及すれば、楽天経済圏全...</description><guid isPermaLink="false">https://diamond.jp/articles/-/405576</guid><pubDate>Sat, 12 Dec 2026 08:36:51 +0000</pubDate></item><item><title>タスクフレーミングはClaude Codeの動作を変えるのか？</title><link>https://gigazine.net/news/20261212-claude-sabotages/</link><description>[score: 0.888] 2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを調査した予備的研究を実施しています。 続きを読む...</description><guid isPermaLink="false">https://gigazine.net/news/20261212-claude-sabotages/</guid><pubDate>Sat, 12 Dec 2026 09:07:52 +0000</pubDate></item><item><title>OpenAI、フロンティアモデル「GPT-6.3 Astra」を発表 ――映像と音を直接認識、Codexには持続モードを追加</title><link>https://gihyo.jp/article/2026/12/gpt-6-3-astra?utm_source=feed</link><description>[score: 0.892] OpenAIは2026年12月11日、新たなフロンティアモデル
+GPT-6.3 Astraの特徴と提供プラン
+OpenAIによると、GPT-6.
+同社CEOのSam Altman氏はXへの投稿で開発チームをたたえ、GPT-6.
+OpenAIで主要製品とプラットフォームを統括するThibault Sottiaux氏は、GPT-6.
+同氏は別の投稿で、GPT-6.
+ChatGPT WorkとCodexで順次提供、Plusなどの利用枠は約3倍に
+OpenAIは、Plus、Pro、Business、Enterprise、Eduの各プランを対象に、ChatGPT WorkとCodexでGPT-6.
+この</description><guid isPermaLink="false">https://gihyo.jp/article/2026/12/gpt-6-3-astra?utm_source=feed</guid><pubDate>Sat, 12 Dec 2026 07:44:57 +0000</pubDate></item><item><title>OpenAI、最上位モデル「GPT‑6.3 Astra」　1日以上の自律動作、動画・音声を直接理解</title><link>https://www.watch.impress.co.jp/docs/news/2164298.html</link><description>[score: 0.893] ニュース
+OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解
+2026年12月12日 11:19
+OpenAIは11日(米国時間)、最も難しい仕事に取り組むための新フラッグシップモデル「GPT‑6.3 Astra」を発表した。コーディング、ビジュアルデザイン、専門業務などでの利用に優れ、ベンチマークのTerminal-Bench 4.1では「Gemini 4 Neon」と「Claude Fable 5.2」を上回るスコアを、Fableの10分の1のコストで達成するという。
+6.3 Astraは、すべてのChatGPT Plus(月額3,000円)</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2164298.html</guid><pubDate>Sat, 12 Dec 2026 02:24:49 +0000</pubDate></item><item><title>楽天証券の会見は、投資家の不安にどこまで答えたのか？ 2000円、二次被害……疑問への答え合わせ</title><link>https://www.businessinsider.jp/article/2612-rakuten-securities-data-leak-press-conference/</link><description>[score: 0.908] - 楽天証券は11月17日、約1639万件におよぶ顧客情報が漏えいした事案を報告。
+- それから約1カ月が経過した12月11日、同社はこの事案に関する説明会を実施した。
+- この楽天証券の会見は、同社を利用する投資家の不安にどこまで答えたのか検証する。
+楽天証券に口座を持つ人が知りたいのは、原因の詳しい説明より、自分のお金は無事なのか、被害に遭ったら補償されるのか、だろう。約1639万件の情報漏えいを受けて同社が12月11日に開いた会見は約3時間半に及んだ。氏名などに加えて資産や年収に関する情報が1つ以上漏れた約271万件には1人2000円相当を支払うという。楠雄治社長らの説明は、1つ目の問い</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-rakuten-securities-data-leak-press-conference/</guid><pubDate>Sat, 12 Dec 2026 09:07:01 +0000</pubDate></item><item><title>OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント</title><link>https://gigazine.net/news/20261212-gpt-6-3-astra/</link><description>[score: 0.917] OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント
+OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。
+GPT‑6.3 Astra のご紹介 | OpenAI
+https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/
+GPT-6シリーズはフラッグ</description><guid isPermaLink="false">https://gigazine.net/news/20261212-gpt-6-3-astra/</guid><pubDate>Sat, 12 Dec 2026 07:22:46 +0000</pubDate></item></channel></rss>
