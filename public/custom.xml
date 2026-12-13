@@ -1,117 +1,134 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 13 Dec 2026 08:59:34 +0000</lastBuildDate><item><title>GPT‑6.3 Astra のご紹介</title><link>https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/</link><description>[score: 0.866] GPT-6.3Astra
-AI で創り出せるものの可能性を、さらに広く。
-最も難しい仕事に取り組むための新しいフラッグシップモデル、GPT‑6.3 Astra をご紹介します。より賢く、より速く、共に働くパートナーとしても進化しました。
-GPT‑6.3 Astra は、コーディング、ビジュアルデザイン、専門業務の最前線を切り拓きます。これらの進歩が組み合わさることで、従来のどのモデルにもできなかったものづくりを、最初から最後まで一貫して行えるようになります。Terminal-Bench 4.1 では、GPT‑6.3 Astra は Gemini 4 Neon と Claude Fable 5.</description><guid isPermaLink="false">https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/</guid><pubDate>Sun, 13 Dec 2026 00:18:32 +0000</pubDate></item><item><title>Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開</title><link>https://www.itmedia.co.jp/news/article/2612/13/2000003981/</link><description>[score: 0.867] Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開
-米Anthropicは12月10日（現地時間）、AIの能力向上の加速に関する2つの文書を公開した。1つは、8月に公開した「リスクレポート」（PDF）のリスク評価を見直す、企業としての公式発表だ。
-もう1つは、AIが自らの後継となるAIを開発する「再帰的自己改善」（RSI）によって、能力向上がどこまで加速しうるかを経済モデルで分析した研究で、こちらはAnthropicの研究者らの個人の見解という位置付けになっている。
-公式発表では、AIがAIの研究開発を自動化することによるリスクの評価を「低」から「不確</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/13/2000003981/</guid><pubDate>Sun, 13 Dec 2026 00:00:47 +0000</pubDate></item><item><title>トランプ氏、プーチン氏はウクライナ戦争をこれ以上激化させないと自信</title><link>https://www.afpbb.com/articles/-/3667077</link><description>[score: 0.867] トランプ氏、プーチン氏はウクライナ戦争をこれ以上激化させないと自信 ドナルド・トランプ米大統領（2026年12月12日撮影）。(c)Aaron Schwartz / AFP 【12月13日 AFP】ドナルド・トランプ米大統領は12日、ロシア軍によるバス2台への攻撃で少なくとも25人の民間人が死亡したことを受け、ロシアのウラジーミル・プーチン大統領がウクライナでの戦闘の激化をやめるとの自信を示した。 5年近くに...</description><guid isPermaLink="false">https://www.afpbb.com/articles/-/3667077</guid><pubDate>Sun, 13 Dec 2026 01:15:54 +0000</pubDate></item><item><title>「高市首相、外に出よ」　中国発の“日本危険説”を拡散させる総理の出不精 | 米アナリストが警告 「このままではいけない」</title><link>https://courrier.jp/news/archives/468350/</link><description>[score: 0.868] 「高市首相、外に出よ」 中国発の“日本危険説”を拡散させる総理の出不精 | 米アナリストが警告 「このままではいけない」 「日本は危険、近付くな」 かき消される実績 ──11月中旬のAPECにおいて、高市早苗首相に対する例外的な扱いが各国で報じられました。ご自身を含めた、関係者の反応はどうでしたか？ それ自体は、驚きに値しませんでした。習近平国家主席による高市首相への個人的な敵意や、中国の現在の対日政策を考えれば、想定内です...</description><guid isPermaLink="false">https://courrier.jp/news/archives/468350/</guid><pubDate>Sun, 13 Dec 2026 07:31:05 +0000</pubDate></item><item><title>行政事務標準文字のテストケース</title><link>https://qiita.com/local_devya/items/d1289d0f791277b9c364?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.868] はじめに
-公共システム Advent Calendar 2026、13日目の記事です。
-・テストケース、テスト内容を保証するものではありません。
-・あくまでもテスト観点の参考としてお読みください。
-・最低限のテストパターンです。
-・合字については省略しています。
-自己紹介
-はじめてQiitaに投稿します。標準化どうしましょうです。
-Qiitaのタグを覚えるのが大変そうです。
-自治体システム標準化を肴に飲み会をする「標どう塾」の塾長をやっております。
-普段はnoteに投稿しており、標どう塾や文字関連の話題を投稿しております。
-今回の内容
-自治体システム標準化において、パッケージ開発の責任者として</description><guid isPermaLink="false">https://qiita.com/local_devya/items/d1289d0f791277b9c364?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>「防衛費のGDP比5％、35年までに」　米国防総省が要求 | 毎日新聞</title><link>https://mainichi.jp/articles/20261212/k00/00m/030/123000c</link><description>[score: 0.869] 日本の安全保障関連3文書の年内改定に伴う防衛費増額を巡り、米国防総省の当局者は11日、米国は同盟国とパートナー国に関連経費を含めた防衛費を国内総生産（GDP）比5％に引き上げるよう要求していると述べた。毎日新聞の取材に回答した。
-高市早苗首相は11日、2027～31年度の防衛費を約66・3兆円とする方針を示し、31年度には公共インフラ整備なども含む安保関連経費がGDPの見込み比で3％に相当すると説明した。だが、米国の5％の要求と比べると低く、米側の対日圧力が今後強まる可能性もある。
-日本に「引き続き期待」
-国防総省当局者は、米政権が「同盟国が自らの義務を果たすために防衛費を増額しなければならな</description><guid isPermaLink="false">https://mainichi.jp/articles/20261212/k00/00m/030/123000c</guid><pubDate>Sat, 12 Dec 2026 23:02:32 +0000</pubDate></item><item><title>自動車大国、問われる共存　広がる分断、深まる依存―ＷＴＯ加盟２５年・中国：時事ドットコム</title><link>https://www.jiji.com/sp/article?k=2026121100911&amp;g=int</link><description>[score: 0.869] 自動車大国、問われる共存 広がる分断、深まる依存―ＷＴＯ加盟２５年・中国
-【北京時事】中国が世界貿易機関（ＷＴＯ）に加盟してから１１日で２５年。グローバル化を追い風に世界最大の自動車輸出国となり、世界の電気自動車（ＥＶ）の７割強を生産するまでに成長した。一方、かつて加盟を支持した米国は経済安全保障を理由に中国車の排除に動く。共存共栄を目指した貿易秩序が、根底から揺らいでいる。
-「狼来了！」（オオカミが来た）。加盟当時、中国メディアには国産車の存続を危ぶむ声があふれた。だが、危機感とは裏腹に外資の投資や技術を吸収し、「世界の工場」へと変貌。国家戦略で育てたＥＶが脱炭素の潮流を背景に躍進し、２０２</description><guid isPermaLink="false">https://www.jiji.com/sp/article?k=2026121100911&amp;g=int</guid><pubDate>Sun, 13 Dec 2026 08:41:15 +0000</pubDate></item><item><title>インタビュー：市場波乱なければ12月利上げへ、最終金利2％━2.25％＝前田・元日銀理事 | ロイター - Reuters</title><link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNenFYcldjUlRpdmNVYzZOeHo3LWZRRzUwaTM0U01jY1JvdXh0bGZHNzNYSUFOb0NwRkhTMFo1dGdxWDVEZHJkYmdMR09ZNFJfY0hQUUhOaGRRT1ZPZkw1bnRzU2ItV0U3YWlHYVdhRGs5WFQ3MENBVzZjWGI5cUk0STY5TQ?oc=5</link><description>[score: 0.870] インタビュー：市場波乱なければ12月利上げへ、最終金利2％━2.25％＝前田・元日銀理事 | ロイター Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMigwFBVV95cUxNenFYcldjUlRpdmNVYzZOeHo3LWZRRzUwaTM0U01jY1JvdXh0bGZHNzNYSUFOb0NwRkhTMFo1dGdxWDVEZHJkYmdMR09ZNFJfY0hQUUhOaGRRT1ZPZkw1bnRzU2ItV0U3YWlHYVdhRGs5WFQ3MENBVzZjWGI5cUk0STY5TQ?oc=5</guid><pubDate>Sun, 13 Dec 2026 07:25:10 +0000</pubDate></item><item><title>アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定</title><link>https://news.web.nhk/newsweb/na/nd-20261213de90845</link><description>[score: 0.871] 先月行われたアメリカの中間選挙で、連邦議会下院のすべての議席が確定し、野党・民主党が1990年以来となる260議席を獲得しました。今後、トランプ政権への圧力を強める構えです。</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261213de90845</guid><pubDate>Sun, 13 Dec 2026 07:45:26 +0000</pubDate></item><item><title>@y_taka_23 のポスト on X（2026-12-13 14:46） / X</title><link>https://x.com/y_taka_23/status/2131989063477641333</link><description>[score: 0.871] ブログ記事の内容自体はちょっと手法の面白さもあって有意義なのに、間違ってはいないが雑な AI ポン出し画像と「歯切れの良い投稿」で台無しになってる感がある。
-元記事が Lean で何を証明しているかというと「(1) 仕様として定義した性質と、(2) PBT の判定に使用する性質にギャップがないこと」です。
-(1) の（要求から導かれる）仕様は、往々にしてプログラム的な意味での boolean を返す関数として明示的に書ける・書きやすいとは限りません。例えば「何らかの x が存在して〜が成り立つ」とか「戻り値は配列だが順番は無視しても良い」のような形になることがあります。
-実際に PBT を行う</description><guid isPermaLink="false">https://x.com/y_taka_23/status/2131989063477641333</guid><pubDate>Sun, 13 Dec 2026 06:43:14 +0000</pubDate></item><item><title>子育てしながら資格取得する時のコツ</title><link>https://qiita.com/shota0616/items/1c34d3de19963ece249f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.872] 概要
-初めに、子育てをしながらも資格取得に励んでいる皆さん、お疲れ様です..！
-私は2026年4月に第一子が誕生し、一児の父になりましたが、その後も資格取得を継続しています。この何ヶ月間で、育児を並行しながら資格をとる難しさや立ち回りのコツが見えてきました。
-現在子育て中で資格取得を目指している方や、これからお子さんが生まれる方に向けて、少しでも参考になればと思い筆を取っています。
-私の資格取得履歴
-まずは、簡単に自己紹介をさせてください。
-私は現在、ソリューションアーキテクトとして勤務しています。その業務上の関連もあるAWSの資格を取得しようと思い、現状10冠を達成しました。(今年中には12</description><guid isPermaLink="false">https://qiita.com/shota0616/items/1c34d3de19963ece249f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>古いノートPCに、Proxmox VEを入れて学習用サーバにしてみた</title><link>https://qiita.com/k2-uchiyama/items/419b8a42a4c2c81816e0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] 本記事の想定読者
-- サーバ基盤エンジニアになりたてで、学習環境が欲しい人
-- クラウドにお金を使いたくない人
-- 家に使っていないPCが転がってる人
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 13 Dec 2026 21:09:18 +0000</lastBuildDate><item><title>米国とイスラエルによるイラン政権打倒計画、冗談レベルで実行不可能</title><link>https://grandfleet.info/us-related/the-us-israel-plan-to-topple-the-iranian-regime-is-so-unfeasible-its-practically-a-joke/</link><description>[score: 0.853] フィナンシャル･タイムズは米国とイスラエルによるイラン政権打倒計画がいかにして崩壊したのかを詳細に報じており、本来の計画は「イラン指導部の排除、国内の反政府運動、クルド人武装勢力による軍事的圧力が重なればイラン政権が崩壊する」というもので、モサド上層部は「冗談みたいな作戦で実行不可能だ」と進言していた。
+参考：How the plan to topple Iran’s regime fell apart
+体制転換とは革命であり単なる混乱ではない。連中はバケツをひと蹴りすればそこから何か新しいものが芽吹いてくるとでも思ったのだろう
+トランプ政権は2026年1月3日未明にベネズエラ侵攻作戦を開始し</description><guid isPermaLink="false">https://grandfleet.info/us-related/the-us-israel-plan-to-topple-the-iranian-regime-is-so-unfeasible-its-practically-a-joke/</guid><pubDate>Sun, 13 Dec 2026 14:31:04 +0000</pubDate></item><item><title>【一発合格】AWS Microcredentialsの全冠に向けた勉強法と受験のコツ</title><link>https://zenn.dev/hrtki/articles/aws-microcredentials-strategy</link><description>[score: 0.853] 2027年度からJapan All AWS Credentials Engineersのクライテリアとして、AWS Microcredentials(全10種)の取得が追加されたため、早速全冠してきました！ 全試験を何とか一発で合格できましたので、勉強法(対策方法)、受験のコツ、各試験の難易度について共有していきたいと思います。 共有の前に、簡単に筆者のスペックです。 いわゆるつよつよのエンジニアというわけではありません。 強いて言えばネットワークやコンテナは得意かもですが、データ分析、AI、機械学習関連はほぼ初心者です。 AWS実務経験5年(全工程を幅広く) EC2基盤の運用・保守 コ...</description><guid isPermaLink="false">https://zenn.dev/hrtki/articles/aws-microcredentials-strategy</guid><pubDate>Sun, 13 Dec 2026 15:56:40 +0000</pubDate></item><item><title>南京事件追悼式典で中国副首相「軍国主義再燃決して許さない」 | NHKニュース</title><link>https://news.web.nhk/newsweb/na/nd-20261213de90815</link><description>[score: 0.853] 日中関係の悪化した状態が続く中、中国の南京で旧日本軍が多くの市民を殺害したなどとされる「南京事件」の追悼式典が開かれ劉国中副首相は、「軍国主義の再燃は決して許さない」と主張しました。
+中国政府は1…
+注目ワード
+あわせて読みたい
+“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア
+12月13日 7:44
+セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが
+12月13日 5:42
+米中首脳会談 15日に夕食を交えて開催へ ことし4回目
+12月13日 19:29
+ウクライナ エネルギー施設攻撃で「最も命が脅かされる冬に」
+12月13日 5:47
+イランが米国の支援提案を拒否「侮</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261213de90815</guid><pubDate>Sun, 13 Dec 2026 12:23:42 +0000</pubDate></item><item><title>値上げで話題の銀だこ、4年ぶりに行ったら「たこ焼とウーロン茶」がほぼ1000円でツラい</title><link>https://rocketnews24.com/2026/12/12/2878339/</link><description>[score: 0.854] 値上げで話題の銀だこ、4年ぶりに行ったら「たこ焼とウーロン茶」がほぼ1000円でツラい 度重なる値上げで何かと話題の「築地銀だこ」。2026年12月2日から再び価格改定が行われ、『たこ焼（ソース）8個入り』は持ち帰りが税込702円から734円に、店内飲食だと税込715円から748円になったという。 2023年に書いた自分の記事を読み返してみたところ、当時の私（あひるねこ）は店内飲食が税込590円と知って「今は...</description><guid isPermaLink="false">https://rocketnews24.com/2026/12/12/2878339/</guid><pubDate>Sun, 13 Dec 2026 20:58:43 +0000</pubDate></item><item><title>Agente de IA no WhatsApp com .NET: o guia completo, do webhook à produção</title><link>https://dev.to/hgmauri/agente-de-ia-no-whatsapp-com-net-o-guia-completo-do-webhook-a-producao-1mll</link><description>[score: 0.854] Se tem um pedido que eu ouço em quase toda reunião de IA, é este: "dá para colocar isso no WhatsApp?". Faz sentido. No Brasil, o cliente não abre o portal, não instala o app e não lê o e-mail. Ele manda mensagem. A demonstração de um agente no WhatsApp sai em uma tarde. O que leva semanas é o resto:</description><guid isPermaLink="false">https://dev.to/hgmauri/agente-de-ia-no-whatsapp-com-net-o-guia-completo-do-webhook-a-producao-1mll</guid><pubDate>Sun, 13 Dec 2026 19:15:33 +0000</pubDate></item><item><title>「暮らしを後回し」高市政権に抗議の集会　新宿・歩行者天国　5年66兆円超える防衛費方針の見直し求める：東京新聞デジタル</title><link>https://www.tokyo-np.co.jp/article/534663</link><description>[score: 0.854] 「暮らしを後回し」高市政権に抗議の集会 新宿・歩行者天国 5年66兆円超える防衛費方針の見直し求める：東京新聞デジタル ﻿ 20〜40代の市民有志を中心につくる「WE WANT OUR FUTURE」は13日、東京・新宿での歩行者天国に合わせ、高市政権の政策に抗議する集会を催した。6000人（主催者発表）が参加し、高市早苗首相が明示した2027〜31年度の防衛費総額66兆3000億円や、衆院議員定数削減案などの見直しを求めて声を上げた。</description><guid isPermaLink="false">https://www.tokyo-np.co.jp/article/534663</guid><pubDate>Sun, 13 Dec 2026 16:45:08 +0000</pubDate></item><item><title>「ある日本のプレイヤーが寄せてくれた長文のレビューとフィードバックには、本当に感動した」宿屋経営ストラテジー『ダンジョン・イン』【開発者インタビュー】 | Game*Spark - 国内・海外ゲーム情報サイト</title><link>https://www.gamespark.jp/article/2026/12/13/176080.html</link><description>[score: 0.854] 気になる新作インディーゲームの開発者にインタビューする本企画。今回は、Cat Society開発、PC/Mac向けに10月23日にリリースされた宿屋経営ストラテジー『ダンジョン・イン』開発者へのミニインタビューをお届けします。
+本作は、宿屋の女将であるサラとしてダンジョンにいるドラゴンと契約し、犬猿の仲である2つのギルドを手玉に取りながらうまくあこぎに商売を行うターン制ストラテジー。目指すは1年以内に宿屋を成功させ、巨万の富を得ること。日本語にも対応済みです。
+『ダンジョン・イン』は、1,800円（12月18日までは20%オフの1,440円）で配信中。
+――まずは自己紹介をお願いします。一番好</description><guid isPermaLink="false">https://www.gamespark.jp/article/2026/12/13/176080.html</guid><pubDate>Sun, 13 Dec 2026 17:05:59 +0000</pubDate></item><item><title>AIエージェントにWebのファイルを取得させるリスクについて考える</title><link>https://zenn.dev/layerx/articles/65b4828efcaee2</link><description>[score: 0.856] AIエージェントにWebのファイルを取得させるリスクについて考える こんにちは、LayerX Ai Workforce事業部でFDE（Forward Deployed Engineer）をしている工藤です。 AIエージェントに仕事を任せると、「Webにある資料を読ませたい」という要望が出てきます。例えば、IR資料、開示資料、業界レポートといったものです。人間なら検索してPDFを開くだけの作業です。 ところが、エージェント...</description><guid isPermaLink="false">https://zenn.dev/layerx/articles/65b4828efcaee2</guid><pubDate>Sun, 13 Dec 2026 15:36:07 +0000</pubDate></item><item><title>認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog</title><link>https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry</link><description>[score: 0.857] 認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog この記事は、NTT docomo Business Advent Calendar 2026 13日目の記事です。 今年8月に開催されたセキュリティ・キャンプ2026全国大会にて専門C【脅威解析クラス】の講師を務めました。 この記事では講義の概要とそこに込めた想いについて紹介します。 はじめに 仮説検証に潜む罠 セキュリティ・キャンプとは あえて答え...</description><guid isPermaLink="false">https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry</guid><pubDate>Sun, 13 Dec 2026 13:36:46 +0000</pubDate></item><item><title>情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた</title><link>https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</link><description>[score: 0.858] アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります。このアプリは、ログインしたかは確かめていたのに、「だれが、どのデータを見てよいか」は確かめていませんでした。この確かめを、認可と言います。🔐 情報漏洩の多くは、この認可の甘さから起きているのかも...</description><guid isPermaLink="false">https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</guid><pubDate>Sun, 13 Dec 2026 15:56:40 +0000</pubDate></item><item><title>製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub</title><link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</link><description>[score: 0.858] 製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub こんにちは。品質企画でQAエンジニアをしているHALです。 freee QA Advent Calendar 2026 9日目です。 今日はAIに自分が製品マニュアルを書くときに注意していること全部教えたら、読みやすい文章を書くようにな... atyks</description><guid isPermaLink="false">https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</guid><pubDate>Sun, 13 Dec 2026 10:47:15 +0000</pubDate></item><item><title>Entra ID は1テナントが基本 ー テナント設計のベストプラクティス（One Entra ID）</title><link>https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.858] はじめに
+「グループ会社と同期したいんです」
+Microsoft Entra ID（以下、Entra ID）の設計の相談でよく言われます。
+相手の会社の人とも社内と同じように仕事がしたい、というUXの観点からよく相談されます。
+グループ会社がそれぞれ別のEntra IDを持っているので、そこからクロステナントを構成する話に…
+色々とUXが向上しそうだから取りあえずクロステナント化！
+それをすると全体の設計がどんどん複雑になり、運用や監査の負担も増えていきます。
+先に重要なポイントを1点書いておくと、
+テナントはグループ全体で見て1つ（One Entra ID）
+を基本にすべきだと思っています。</description><guid isPermaLink="false">https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>G20サミット、プーチン氏がオンライン参加へ　トランプ氏が示唆</title><link>https://www.cnn.co.jp/usa/35256280.html</link><description>[score: 0.861] 米フロリダ州の空港で報道陣の質問に答えるトランプ大統領/Pool （CNN） 米国のトランプ大統領は12日、フロリダで開催される主要20カ国・地域首脳会議（G20サミット）にロシアのプーチン大統領がオンラインで参加すると示唆した。一方でウクライナのゼレンスキー大統領については、ロシアとの紛争終結に合意するべきだとの見解を改めて強調した。 トランプ氏はフロリダ州の空港に到着後、報道陣の質問に答え、G20サミットには中国の習近平（シーチンピン）国家主席をはじめとする各国首脳が出席するほか、プーチン氏もオンラインで協議に加わると明らかにした。 協議にはロシア側からラブロフ外相も出席するという。 記者</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35256280.html</guid><pubDate>Sun, 13 Dec 2026 10:01:02 +0000</pubDate></item><item><title>LLMとVLAの推論を解剖する ― Token生成からAction生成へ</title><link>https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6</link><description>[score: 0.862] この記事は「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」の13日目の記事です。 現在は、大規模言語モデル（LLM）の推論機能をAPI経由で提供する基盤の開発・運用に携わっています。以前ロボットに関する研究をしていたこともあり、近年注目されているPhysical AIにも関心を持っています。 生成AIの活用領域はデジタル空間からロボットなどの物理世界へ広がっています。視覚情報や言語指示から動作指令を生成するVision-Language-Action（VLA）モデルは、その実現を支える技術の一つです。 言葉を生成するLLMと、ロボット...</description><guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6</guid><pubDate>Sun, 13 Dec 2026 15:56:40 +0000</pubDate></item><item><title>バンコク チャオプラヤ川 フェリーが桟橋に衝突 日本人5人けが</title><link>https://news.web.nhk/newsweb/na/nd-20261214de91000</link><description>[score: 0.864] タイの首都バンコクを流れるチャオプラヤ川で外国人観光客らを乗せたフェリーが桟橋に衝突する事故があり、警察などによりますと、日本人5人を含む24人がけがをしました。
+運輸当局は観光客の利用が増える年末…
+あわせて読みたい
+愛媛沖 小型機墜落 水中カメラ“機内に3人の人影らしきもの”
+12月13日 21:02
+宮川花子さんの通夜営まれる 夫の大助さん「いとおしい」
+12月13日 23:15
+南岸低気圧 九州南部と伊豆諸島で非常に激しい雨のおそれ
+12月13日 19:23
+米中首脳会談 15日に夕食を交えて開催へ ことし4回目
+12月13日 19:29
+ロシアで拘束された北海道新聞記者を励ます手紙書</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261214de91000</guid><pubDate>Sun, 13 Dec 2026 18:54:31 +0000</pubDate></item><item><title>Elixir / Phoenix でパスキー実装してみる</title><link>https://qiita.com/koyo-miyamura/items/460ba816236e84330c18?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.865] この記事は Elixir Advent Calendar 2026 シリーズ1の13日目です。昨日は（昨日も？ｗ） @torifukukaiou さんでした！
+最近 Rails でパスキー実装について調査しました。以下のデモを流用するのがいいなぁという所感。
+これを応用してAPIベースで復元キーなどの用途で使えるように拡張した Rails デモアプリを作ってみたりもしました。
+パスキーを Phoenix でやるとどうなるのだろう？ということで調べてみました。
+パスキー
+パスキー（Passkey）とは、公開鍵暗号方式を利用した、パスワードに依存しない認証の仕組みです。
+FIDO2（WebAuth</description><guid isPermaLink="false">https://qiita.com/koyo-miyamura/items/460ba816236e84330c18?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>リグレッションテストほぼ自動化したやで (^_^)v</title><link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link><description>[score: 0.866] リグレッションテストほぼ自動化したやで (^_^)v
+カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。
+結論：リグレッションは、ほぼ自動で回るようになった
+カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。
+私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてくれます。
+- 人の工数：1回あたり30分以下（体感では10分ほど）
+- リードタイム：AIが自動で実行して</description><guid isPermaLink="false">https://zenn.dev/kauche/articles/8bf74bb1e73085</guid><pubDate>Sun, 13 Dec 2026 13:46:07 +0000</pubDate></item><item><title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title><link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.867] はじめに
+ネットワークやサーバーの運用をしていると、「いま自分が見えているIPアドレスは？」「このドメインのDNS、伝播した？」「この機器、いつ保守切れだっけ？」みたいな、ちょっとした確認作業が毎日発生します。
+既存のツールサイトには長年お世話になってきましたが、スマホで使いづらい、ページが重い、知りたい情報（EOLや脆弱性）が載っていない、といった不満もあり、「自分が毎日使いたい形」で作り直してみることにしました。
+それが 確認さん です。テーマごとに7サイトに分けています。
+- for network: https://kakunin-san.com
+- for server: https</description><guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>消費税減税法案 きょう本会議で採決 野党は“異例”と反発</title><link>https://news.web.nhk/newsweb/na/nd-20261213de90974</link><description>[score: 0.872] 食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。
+与党側が野党や無所属議員の賛同を得て成立を目指しているのに対し、野党側は、委員会で否決された…
+あわせて読みたい
+愛媛沖 小型機墜落 水中カメラ“機内に3人の人影らしきもの”
+12月13日 21:02
+宮川花子さんの通夜営まれる 夫の大助さん「いとおしい」
+12月13日 23:15
+南岸低気圧 九州南部と伊豆諸島で非常に激しい雨のおそれ
+12月13日 19:23
+米中首脳会談 15日に夕食を交えて開催へ ことし4回目
+12月13日 19:29
+ロシアで拘束された北海道新聞記者を励ます手紙書</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261213de90974</guid><pubDate>Sun, 13 Dec 2026 20:48:57 +0000</pubDate></item><item><title>EMの仕事を「測る・読む・回す」で分ける。3種類のAIエージェントの使い分け</title><link>https://qiita.com/okakee/items/7b09c9ef1fa628597ffe?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.872] この記事はHubble Advent Calendar 2026 12日目の記事です。
 はじめに
-最近、家でサーバ関連の検証をやりたくなることが増えたので、学習用のサーバを作ることにしました。ただ、クラウドはお金がかかるので、大学生の頃に使っていたWindowsのノートPCを家の奥底から引っ張り出して使うことにしました。（4年ぶりくらいに開きました）
-最初は、UbuntuなどのLinuxサーバにしようと思いましたが、せっかくなら仮想化基盤から作ってみようと思いました。仮想化基盤には、ESXiやHyper-V、XCP-ngなどありま</description><guid isPermaLink="false">https://qiita.com/k2-uchiyama/items/419b8a42a4c2c81816e0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>AIバックエンドネットワークの世界(MRC*SRv6)をCMLで試してみる</title><link>https://qiita.com/smorisug/items/e8138404cad40eb71276?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.876] 免責事項
-本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、シスコの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、シスコや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本Webサイトへの掲載により、投稿、リンクその他の方法でアップロードした全ての情報の内容に対して全責任を負い、本Web サイトの利用に関するあらゆる責任からシスコを免責することに同意したものとします。
+こんにちは！Hubbleでエンジニアリングマネージャーをしている @okakee です。
+私が行っているEM業務では、チームの状態を数字で見ること、仕様や企画を読み解いて考えること、1on1や議事録、タスク管理などの日々の運用を回すことが同時に走っています。どれも大切ではありますが、全部を自分の手でやろうとすると、メンバーと向き合う時間が削られてしまいます。
+そこで私は、この3つを「測る」「読む」「回す」と分けて、それぞれ違うAIに任せています。
+- 測る：Grok Build（最近Cursorは</description><guid isPermaLink="false">https://qiita.com/okakee/items/7b09c9ef1fa628597ffe?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>テストケースの実施も、自動テストの作成もAIに ― ブラウザでの実測から自動テストのPR作成までをつなげる仕組み</title><link>https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] この記事はHubble Advent Calendar 2026 シリーズ1の13日目の記事です。
 はじめに
-近年、生成AIの発展に伴い、大規模なAI学習基盤を支えるネットワーク技術にも注目が集まっていますが
-2026年5月、OpenA</description><guid isPermaLink="false">https://qiita.com/smorisug/items/e8138404cad40eb71276?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>AIを「導入して終わり」にしない。株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供。2027年1月末まで受付</title><link>https://prtimes.jp/main/html/rd/p/000000002.000196602.html</link><description>[score: 0.876] AIを「導入して終わり」にしない。株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供。2027年1月末まで受付 AIを「導入して終わり」にしない。株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供。2027年1月末まで受付研修・AIエージェント導入・システム開発を分けず、FDEコンサルタントが現場に入... misshiki Meta%E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD Meta AXが「FDE型AI導入支援」を提供。コンサルタントが顧客の現場に入り、AIに任せる定型作業と人に残す判断・対話を見</description><guid isPermaLink="false">https://prtimes.jp/main/html/rd/p/000000002.000196602.html</guid><pubDate>Sun, 13 Dec 2026 08:41:15 +0000</pubDate></item><item><title>Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド</title><link>https://note.com/renovia/n/nee1cfee53f07</link><description>[score: 0.876] Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド リノビアパートナーズは、建設業に特化した投資会社です。社内でも、AIアシスタントの「Claude（クロード）」を日々の業務で活用しています。 この記事は、「AIは聞いたことがあるけれど、まだ使ったことがない」という方から、「Claudeをもっと使いこなして業務改善や生産性向上につなげたい」という方までを対象とした...</description><guid isPermaLink="false">https://note.com/renovia/n/nee1cfee53f07</guid><pubDate>Sun, 13 Dec 2026 00:55:34 +0000</pubDate></item><item><title>プロンプトを毎回書くのをやめて、AIの仕事を「設計」してみた</title><link>https://qiita.com/himorish/items/36dd54a38e006baea2fc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] この記事は Cisco Systems Japan Advent Calendar 2026 シリーズ2の13日目の記事です。
-記事の内容は個人の見解であり、所属する組織の公式な見解ではありません。記事中のイラストとキャラクターの画像は、AI で生成したものです。
-影分身がほしかった
-学生のころから、漫画『NARUTO』の影分身の術に憧れていました。自分と同じ力を持つ分身を何人も出して、同時に別々のことをさせる術です。術を解くと、分身が経験したことは本体に戻ってきます。やりたいことが多すぎて、どれも諦めたくなかった私には、理想の術でした。
-今は平日にシスコでカスタマーサクセスの仕事をしながら、</description><guid isPermaLink="false">https://qiita.com/himorish/items/36dd54a38e006baea2fc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>中国系ハッカーが米政府機関のシステムに侵入　数時間で80サイト以上</title><link>https://www.cnn.co.jp/tech/35256274.html</link><description>[score: 0.877] 中国語を使うハッカーらがAIを悪用し、米政府機関の80サイトあまりに侵入した/mrs/Moment RF/Getty Images （CNN） 中国語を使うハッカーらが人工知能（AI）を悪用し、何時間かのうちに米政府機関の80サイトあまりに侵入したことが、新たな分析で明らかになった。AIを使ったハッカー攻撃が猛烈な勢いで発生し、政府の防御が追いつかない現状が浮き彫りになった。 インターネット上の情報の流れを分析する英サイバー企業、インフラウォッチによると、連邦政府の7組織、複数の連邦裁判所、州レベルの10組織、市レベルの45組織が攻撃された。ハッカーらは米軍内の多数のサーバーにも侵入を試みたが</description><guid isPermaLink="false">https://www.cnn.co.jp/tech/35256274.html</guid><pubDate>Sun, 13 Dec 2026 04:05:28 +0000</pubDate></item><item><title>この1冊でしっかりわかる Museの教科書 | SBクリエイティブ</title><link>https://www.sbcr.jp/product/4815651558/</link><description>[score: 0.879] この1冊でしっかりわかる Museの教科書
-この1冊でMuseの使い方がしっかりわかる！
-暮らしも趣味も仕事も、Museでもっと楽しく便利に。
-あなたの好みを覚えて寄り添うパーソナルAI、Museが使いこなせるようになる！
-★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★
-大好評！シリーズ累計10万部突破！
-Metaの最新AIを活用しよう！
-Museの機能を余すことなくしっかり解説
-★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★
-本書はMetaの生成AIエージェント「Muse（ミューズ）」を、やさしく、実践的に解説した決定版ガイドです。はじめて</description><guid isPermaLink="false">https://www.sbcr.jp/product/4815651558/</guid><pubDate>Sun, 13 Dec 2026 07:43:49 +0000</pubDate></item><item><title>競馬の『なんとなくそう思ってた』をAIに確かめてもらった話</title><link>https://qiita.com/ikeda_takato/items/0412658c0080e606a3a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] 競馬の『なんとなくそう思ってた』をAIに確かめてもらった話
-この記事は SEIYU&amp;TRIAL Advent Calendar 2026 の13日目の記事です。
-昨日は @10long さんのそこらへんの市井エンジニアが今に思うところでした。
-私が生成AIを最初に触ったのは専門学校のころで、当時は授業の練習問題にもデタラメな答えを返す程度でした。それが4〜5年で開発に必須級の技術になっているので、ゼロショットで解決できる時代もそう遠くないうちに来ると思います。
+こんにちは！HubbleでQAをしている@yuya_skです。主にQAの自動化まわりの仕組みづくりを担当しています。
+今回は、AIにテストケースをブラウザで実施させるskill（run-test-cases
+と名づけました）を起点に、その実施結果から自動テストのコードまでを作る仕組みを作成したので、まだ試行錯誤している段階ではありますが、その仕組みと流れについてご紹介します。
+10日目の記事では、AIにブラウザで修正確認をさせる仕組みが紹介されました。この記事はその仕組みと関連した、テ</description><guid isPermaLink="false">https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話</title><link>https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] 1. はじめに
+はじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。
+私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験してきました。つまり、 「決まった要件をどう形にするか（How）」「スケジュール通りにどう進行するか（When）」 というプロジェクトマネジメントの領域に重きをおいたキャリアとなっていました。
+しかし、Sapeetへの入社を機に、人生で初めて「PdM」というロールに挑戦することになり、入社直後は正直なところ 「右も左もわからない状</description><guid isPermaLink="false">https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>GH-300（GitHub Copilot）合格体験記</title><link>https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] はじめに
+この記事は、次の2つの Advent Calendar 2026 に参加しています。
+- 13日目: VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026
+- 14日目: IT資格学習のリアルをシェアしよう！by Udemy Advent Calendar 2026
+2026年11月16日、GH-300（GitHub Copilot）に合格しました（得点：857/700）。
+9月に受けた GH-900（GitHub Foundations） の次の挑戦です。12月9日の MS T</description><guid isPermaLink="false">https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>設計書のないシステムを紐解きながら、未経験の新人3人を育成した話</title><link>https://qiita.com/t-east-v/items/fef110e07212d6540ce8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.878] 1. 突然、新人3人を育成することになった
+前職で、部署異動により既存システムを担当するチームのリーダーを任されることになりました。
+しかし、私自身、そのシステムについてほとんど何も知りません。
+しかも、頼れるのはソースコードと実際の動作のみ。設計書はありません。
+さらに、私と一緒に異動してきたのは、未経験の新人3人。
+自分がシステムを理解する時間も必要なのに、新人の教育もしなければならない。
+なかなか厳しい状況でした。
+そこで考えたのが、システム把握と新人育成を、別々の作業にしないという方法です。
+結果として、3か月後には私の調査業務をフォローしてもらえるようになり、半年後には調査そのものを</description><guid isPermaLink="false">https://qiita.com/t-east-v/items/fef110e07212d6540ce8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>A2Aによるエージェント連携をJavaで動かして理解しよう</title><link>https://qiita.com/mi-ta/items/50a88117881c8054c1f4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.878] はじめに
+AIエージェントが外部の機能を使うための仕組みとして、MCP（Model Context Protocol）は広く知られるようになりました。一方で、エージェント同士をつなぐA2A（Agent2Agent）は、名前は聞くものの利用例が少なく、MCPとどう違うのかもよく分からない、という方が多いのではないでしょうか。
+サーバーから仕様を共有する構成がMCPと似ているところも、使い分けに迷う理由の一つかもしれません。
+そこでこの記事では、A2Aが実際に動く様子を確認していきます。
+ローカルで実行できるA2AクライアントとA2Aサーバーを、業務システムで広く利用されているJavaで構築し、そ</description><guid isPermaLink="false">https://qiita.com/mi-ta/items/50a88117881c8054c1f4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>米マイアミでG20開幕へ AIやエネルギーなど議論</title><link>https://news.web.nhk/newsweb/na/nd-20261213de90971</link><description>[score: 0.878] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
+G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれ、AIやエネルギーのほか、ウクライナ情勢などをめぐっても外交上の駆け引きが繰り広げられる見通しです。
+G20首脳…
+諦めるんじゃない、やめるんじゃない、働き続けろ
+“オンラインゲームを入り口に…”子どもたちに被害のリスクも
+2027年 民主党の“青い波”がマーケットに【経済コラム】
+「みんな苦しみながら生きている」社会主義国 キューバは今
+“前人未到” 生命の謎への挑戦
+“来年にもAIがAIを開発”人類史に残る瞬間</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261213de90971</guid><pubDate>Sun, 13 Dec 2026 18:27:11 +0000</pubDate></item><item><title>ジュニチャン主催でサーバーレスの障害対応ハンズオンの問題を作って得た学びと気づき</title><link>https://qiita.com/sho-takahashi/items/02a47aa09291b33c9043?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.879] はじめに
+こんにちは！株式会社ウフルの高橋尚です！
+この記事は「Japan AWS Jr. Champions Advent Calendar 2026」の12日目の記事です。
+2023年から続く Jr. Champions のアドベントカレンダー、4年目となる今年は 2026 Japan AWS Jr. Champions のメンバーでお届けします！
+先輩 Jr. Champions のバトンを引き継ぎ、AWS にまつわる技術記事やこの1年の挑戦を発信していきます。
+2026年12月9日に、2026 Japan AWS Jr. Champions（以下：ジュニチャン）主催のオフラインイベント</description><guid isPermaLink="false">https://qiita.com/sho-takahashi/items/02a47aa09291b33c9043?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>半導体業界未経験の人間が、AIとグラボを作ろうと思ってしまった件について</title><link>https://qiita.com/TomCat_PanTapioka/items/54bb30e17833ecf37f43?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] 本記事は2026年12月11日時点での研究開発記録です。
+大変長い記事になってしまっております。
+掲載している描画結果や性能評価は、主に動作モデル、RTLシミュレーション、論理合成および配置配線ツールによるものです。
+現時点ではFPGA実機での動作確認および半導体の試作製造には至っておりません。
 はじめに
-競馬には斤量（負担重量）というものがあります。
-これはレースの際に馬が背負う重さで、騎手の体重や鞍などを含めた重量のことです</description><guid isPermaLink="false">https://qiita.com/ikeda_takato/items/0412658c0080e606a3a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>令和バブルと「好きなことで生きていく」時代の終焉｜Vege</title><link>https://note.com/clever_toucan166/n/nabf0bf954881</link><description>[score: 0.881] 令和バブルと「好きなことで生きていく」時代の終焉
-実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強く、体感としては好景気が続いてきたのが実態である
-目下のところ金融市場の混乱を背景として、SNSや市場では「今回は違う、成長は止まらない」という強気論と、「すべてが崩壊する」という極端な悲観論が交互に消費されている。だが本当に見るべきは株価</description><guid isPermaLink="false">https://note.com/clever_toucan166/n/nabf0bf954881</guid><pubDate>Sun, 13 Dec 2026 08:06:08 +0000</pubDate></item><item><title>「焦らなくていいよ」と1か月前の自分に言いたい、新卒1年目の振り返り</title><link>https://qiita.com/tsunami273/items/5d88f82c1baa55cd404c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.881] はじめに
-こんにちは！LITALICOで新卒1年目のエンジニアをしている @tsunami273 です。
-昨年は内定者インターンとしての振り返り（記事）を書いたので、今年は新卒1年目の振り返りを書こうと思います。
-……と言いつつ、実はアドベントカレンダーに誘っていただいた11月時点では書けることがないなと困っていました。
-この1年で何も成長できていない、と感じていたからです。
-それが11月の終わりごろから急に変わり始めて、年の瀬の今になって、ようやく前向きな気持ちになれてきました。
-この記事では、うまくいかなかった1年と、最後に変化が起きた理由を振り返ります。
-入社前で不安を抱えている方や、同</description><guid isPermaLink="false">https://qiita.com/tsunami273/items/5d88f82c1baa55cd404c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>スキルの無駄な呼び出しで増えるコストを抑える ── description に使う場面を絞って書く</title><link>https://qiita.com/chooser/items/50ad9f054d528f2fc51f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.882] 上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。
-スキルの無駄な呼び出しで増えるコストを抑える ── description に使う場面を絞って書く
-Claude Code のスキル（AI に仕事の手順を教えるファイル）は、呼ばれるたびに AI へのリクエストが 1 回増え、そのぶん AI コストがかかります。スキルの description（いつ使うかの説明）を変えて 108 回テストすると、呼</description><guid isPermaLink="false">https://qiita.com/chooser/items/50ad9f054d528f2fc51f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話</title><link>https://qiita.com/tamura__246/items/1ef3bb6257805a6de324?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] 概要
-脆弱性のあるWebアプリに対策コードを足していくと、生成AI（Claude Code）はそれをどう突破するのか——を記録した検証記事です。
-題材にしたのは、一見ただの電卓に見える画面です。ところがこの画面は、入力欄に書いたものをプログラムとして実行してしまう作りになっています。たとえば "Hello".toUpperCase()
-（文字列を大文字にする命令）を入力すると HELLO
-が返ってきます。
-電卓には文字を大文字にする機能はないので、これは「電卓のふりをした、プログラムを書き込める入力欄」だという証拠です。ここまで分かれば、あとは命令を工夫するだけで、サーバー上でファイル操作やO</description><guid isPermaLink="false">https://qiita.com/tamura__246/items/1ef3bb6257805a6de324?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>米国は2027年に2〜3回利上げの見通し、借り入れや資産運用にどう備える</title><link>https://forbesjapan.com/articles/detail/109535?s=ns</link><description>[score: 0.883] 米国では2027年も金利が上昇するとの見方が大勢を占め、米連邦準備制度理事会（FRB）による2〜3回の追加利上げが中心的な予測となっている。FRBは、個人消費支出（PCE）物価指数の前年比上昇率を長期的に2％に抑えることを目標としている。インフレ率が5年以上にわたって目標を上回っているため、FRBは物価上昇を抑える手段として利上げを重視している。
-エネルギー価格の上昇、関税、人工知能（AI）への急速な投資拡大がインフレ率を押し上げている。大方の予想通り、物価を押し上げる要因が2027年も続くなら、FRBが追加利上げに踏み切る可能性がある。
-ただ、FRBが政策金利を引き上げても、住宅ローンなどの</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109535?s=ns</guid><pubDate>Sun, 13 Dec 2026 08:14:21 +0000</pubDate></item><item><title>Werner Vogelsの「Tech Predictions for 2027 and beyond」を数学サイドから深掘りする</title><link>https://qiita.com/whitebird_sp/items/1e458a8069b3da865a95?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.885] はじめに
-2026年11月、AmazonのCTOであるWerner Vogels氏が、毎年恒例の技術予測「Tech predictions for 2027 and beyond」を公開しました。
-今年の予測は5つです。
-- コンピューティングが生物学に回帰する
-- あらゆるシステムが自己防衛する
-- ソブリンティが非機能要件になる
-- 科学者とエージェントが新しい治療法を生む
-- 心が「読める」ようになる
-一見ばらばらなこの5つですが、共通点があります。それは数学、とりわけ「ランダム性の数学」です。本記事では、AIが数学の未解決問題の証明に大きく貢献し始めた2026年の出来事を振り返り、We</description><guid isPermaLink="false">https://qiita.com/whitebird_sp/items/1e458a8069b3da865a95?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>フィジカル人間に残る仕事は、ドサ回りしかないのかもしれない</title><link>https://qiita.com/masspeaks/items/7c5916e36ed04b2a7e49?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.887] はじめに
-はじめまして、masspeaks（まっすー）と申します。データサイエンティストとして働きながら、Kaggle などのコンペに参加しています。
-今年は、コンペでも仕事でも、AIエージェントをだいぶ使い込んだ1年でした。気づけば自分でコードを書くことはほとんどなくなり、PCの中の作業がここまでAIに任せられるとは、正直思っていませんでした。そこでこの記事では、「じゃあ人間には何が残るんだろう」を自分なりに整理してみます。
-先に結論を書いておくと、今の考えは次の2つです。
-- フィジカル人間（後ほど説明します）に残るのは、結局のところドサ回りなのかもしれない。人に会って信頼してもらい、デー</description><guid isPermaLink="false">https://qiita.com/masspeaks/items/7c5916e36ed04b2a7e49?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>「少ない言葉で足りるなら、多い言葉はいらない」— Claudeのトークン節約テクニック集（caveman ほか）</title><link>https://qiita.com/yamadagenki/items/69575945df3003371c9d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.888] Claude Code を毎日使っていると、トークン消費やレート制限が気になってきます。
-この記事では、話題のスキル caveman（ケイブマン＝原始人） を中心に、Claude のトークンを節約する方法をまとめます。
-1. caveman：Claudeに「原始人っぽく」しゃべらせる
-概要
-caveman は、Claude の返答を原始人のような短い言い回しにさせる Claude Code 用のスキルです。
-前置き、決まり文句の丁寧表現、つなぎの言葉を省いて、要点だけを返させます。
-- 作者：JuliusBrussee（GitHub：
-JuliusBrussee/caveman
-） - 対応ツ</description><guid isPermaLink="false">https://qiita.com/yamadagenki/items/69575945df3003371c9d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 08:24:52 +0000</pubDate></item><item><title>「仕事量を半分」に減らすClaudeプロンプト5選、業務の8割を自動化</title><link>https://forbesjapan.com/articles/detail/109625?s=ns</link><description>[score: 0.891] ビジネスでClaudeを十分に使いこなせていないと感じることはないだろうか。メールの文面を整えるためにClaudeを開き、それが終わると、ほかの作業をすべて自分でこなす日常に戻っている。編集やレポート作成、タブ間のコピー作業に追われ、付加価値の低い作業で1週間が埋まっていく。自分にしかできない業務に集中し、それ以外をClaudeに任せられれば、業務効率は大きく変わる。
-毎週繰り返している仕事からClaudeに任せ、仕事量を半分に減らそう。以下のプロンプトを1つずつClaudeにコピー＆ペーストし、それまでの文脈を引き継ぐため、同じチャット画面を開いたまま進める。
-今週から試したい、業務効率を高</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109625?s=ns</guid><pubDate>Sun, 13 Dec 2026 06:17:12 +0000</pubDate></item><item><title>実践 マルチエージェントシステム | 技術評論社</title><link>https://gihyo.jp/book/2027/978-4-297-16099-9</link><description>[score: 0.891] 実践 マルチエージェントシステム ―Google ADKで実現するAIチームの設計地図
-- 井上秀一，ハッピー佐藤，楠瀬翔也，杉田陽亮 著
-- 定価
-- 3,520円（本体3,200円＋税10%）
-- 発売日
-- 2026.12.28
-- 判型
-- B5変形
-- 頁数
-- 368ページ
-- ISBN
-- 978-4-297-16099-9 978-4-297-16100-2
-サポート情報
-概要
-AIエージェントを実際の業務やプロダクトに組み込もうとすると、役割の肥大化やコンテキスト爆発などの限界を迎えてしまいます。本書は、その解決策である「マルチエージェントシステム」の設計から運用までを体系的</description><guid isPermaLink="false">https://gihyo.jp/book/2027/978-4-297-16099-9</guid><pubDate>Sun, 13 Dec 2026 07:43:49 +0000</pubDate></item><item><title>ソースネクスト、パスワードはなぜ平文で流出したのか　会員情報約2252万件の漏えいで最終報告</title><link>https://japan.cnet.com/article/35256269/</link><description>[score: 0.898] ソースネクスト、パスワードはなぜ平文で流出したのか 会員情報約2252万件の漏えいで最終報告 ソースネクストは12月11日、10月に発生した不正アクセスに関する最終報告を公表した。流出した会員情報は2251万9986件（ソースネクストIDの件数）に上り、パスワードも暗号化が解除され、第三者が読み取れる状態で流出していた。同社は、別のサービスで同じパスワードを使っている場合は、そちらでも変更するよう求めて...</description><guid isPermaLink="false">https://japan.cnet.com/article/35256269/</guid><pubDate>Sun, 13 Dec 2026 03:38:42 +0000</pubDate></item></channel></rss>
+皆様、はじめまして。TomCatと申します。
+大阪で個人事業主として活動している27歳です。
+工業高校の電気科を卒業後、約7年間製造業に従事しました。
+半導体業界での勤務経験はなく、大学で半導体やコンピュータアーキテクチャについて専門的に学んだ経験もありません。
+そんな私ですが、現在、生成A</description><guid isPermaLink="false">https://qiita.com/TomCat_PanTapioka/items/54bb30e17833ecf37f43?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>AI slopを直すのは、自分がムカつくからか、相手のためか</title><link>https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.884] 概要
+AIによる品質の低いアウトプットはAI slopと呼ばれ蛇蝎の如く嫌われています。
+日本語の文章においても、AIっぽさを取り除くための仕組みがたくさん公開されています。
+slopをなくそうとするのは自然な反応だと思うのですが、自分としては目くじらを立てるほどのものなのかな、とも思っています。
+slopをなくすべき理由はもっともらしく語られますが、紐解いていけば「自分がムカついているだけ」という場合もあるのではないでしょうか。
+この記事では、文章においてのslopを中身と文体に分けて、自分が読む文章と他人に渡す文章で扱いを変える、という考え方を書きます。
+対象読者
+- AIが生成した文章の</description><guid isPermaLink="false">https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item><item><title>FDE1年生が送るAI-OCRの夢と現実 〜AIで業務を自動化する前に、やるべきことがあった〜</title><link>https://qiita.com/Genta_works/items/97cdaf727c9824dd060f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.893] はじめに
+エンジニアとして働き始めて、今年で6年目になります。
+普段はフルスタックエンジニアとして開発に携わり、現在のプロジェクトではリーダーとして活動しています。
+そんな私ですが、今年は新たな挑戦として、FDE（Forward Deployed Engineer）という立場で、非IT企業の業務効率化に取り組む機会がありました。
+FDEとは、顧客の現場に近いところで業務課題を理解し、技術を用いた解決策の提案から設計・実装までを担うエンジニアです。
+エンジニアとしては6年生ですが、FDEとしてはまだ1年生です。
+今回取り組んだのは、AI-OCRを活用した業務効率化です。
+生成AIの進化によって、</description><guid isPermaLink="false">https://qiita.com/Genta_works/items/97cdaf727c9824dd060f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 13 Dec 2026 20:18:08 +0000</pubDate></item></channel></rss>
