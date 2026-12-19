@@ -1,94 +1,140 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 18 Dec 2026 11:50:10 +0000</lastBuildDate><item><title>バイナンスは暗号資産でNISAを目指す? 転換期の日本戦略</title><link>https://www.watch.impress.co.jp/docs/news/2166205.html</link><description>[score: 0.869] ニュース
-バイナンスは暗号資産でNISAを目指す? 転換期の日本戦略
-2026年12月18日 19:22
-Binance Japanは18日、今後転換期を迎えるという日本の暗号資産市場に対する戦略を明らかにした。
-グローバルのBinanceは、2位以下に大きな差をつけている最大規模の暗号資産取引所。Binance Japanが運営する日本市場の取引所も取扱銘柄数や取引量は多く、決済やクレジットカードなどサービスの多様化も進めている。また、2025年からのPayPayとの業務資本提携や連携施策の展開により、国内の認知や利用拡大にも弾みをつけている。
-市場の転換期 3つの理由
-27～28年にかけて</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2166205.html</guid><pubDate>Fri, 18 Dec 2026 10:35:26 +0000</pubDate></item><item><title>子どものSNS 年齢制限見送り事業者に年齢確認など対策義務づけ</title><link>https://news.web.nhk/newsweb/na/nd-20261218de93515</link><description>[score: 0.870] 子どものSNS利用について、こども家庭庁の有識者会議は、年齢による一律の利用制限は見送る一方、SNS事業者に年齢確認などの対策を義務づける最終報告書をまとめました。
-子どものSNS利用をめぐっては…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 19 Dec 2026 00:03:16 +0000</lastBuildDate><item><title>Sakana AIは3大AIの海で流れを変えるか ── Sakana CodeをClaude Codeと比べてみた</title><link>https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.867] はじめに
+コーディングエージェントといえば、Claude Code（Anthropic）、Codex（OpenAI）、Gemini CLI（Google）あたりが定番ですよね。
+私が所属するAI駆動開発を行う部署でも、ほぼこの3社で回っています。
+そこに2026年12月15日、日本のSakana AIがSakana Codeを出しました。
+中身はオープンソースで、モデルには自社のFugu Max v2を使います。
+出典：Sakana CodeとFugu Max v2の発表（Sakana AI）
+3頭のクジラが泳ぐ海に、日本から一匹の魚が飛び込みました。
+群れに埋もれるのか、それとも流れを変える</description><guid isPermaLink="false">https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 18 Dec 2026 20:38:26 +0000</pubDate></item><item><title>「オタクの青空文庫や」国立国会図書館がデジタルコレクションに図書・雑誌52万点を新たに追加、さまざまなオススメ資料がXにあふれる</title><link>https://togetter.com/li/2780573</link><description>[score: 0.867] 「オタクの青空文庫や」国立国会図書館がデジタルコレクションに図書・雑誌52万点を新たに追加、さまざまなオススメ資料がXにあふれる 国立国会図書館 NDL @NDLJP 「国立国会図書館デジタルコレクション」収録の図書、雑誌等約52万点を新たに図書館向け／個人向けの送信対象資料としました ndl.go.jp/news/fy2026/26… 2026-12-04 09:40:48 atyks</description><guid isPermaLink="false">https://togetter.com/li/2780573</guid><pubDate>Fri, 18 Dec 2026 23:56:44 +0000</pubDate></item><item><title>AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog</title><link>https://engineers.ntt.com/entry/202612-cognium-world-model/entry</link><description>[score: 0.868] AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog 運用を自律化するには、AIエージェントが操作の結果を事前に試せる「運用対象の動かせるコピー」が必要だと考えています。 この記事では、そのコピーである世界モデルをどう作り、何に答えさせているのかを紹介します。 全2回の連載の1回目です。 はじめに AIエージェントに運用を任せるときの3つの壁 世界モデルの層と...</description><guid isPermaLink="false">https://engineers.ntt.com/entry/202612-cognium-world-model/entry</guid><pubDate>Fri, 18 Dec 2026 22:34:20 +0000</pubDate></item><item><title>あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か</title><link>https://news.web.nhk/newsweb/na/nd-20261219de94146</link><description>[score: 0.869] 強い冬型の気圧配置の影響で北日本を中心に荒れた天気となっていて、猛吹雪や暴風などに警戒してください。一方、本州の南を進む低気圧の影響で、20日から21日にかけては、関東甲信の山沿いを中心に大雪となり、…
 あわせて読みたい
-EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”
-12月17日 22:47
-子どものAI利用めぐり米当局がグーグル提訴 10億ドルで和解
-12月17日 18:01
-古川デジタル相 年末年始のセキュリティー対策を呼びかけ
-12月18日 15:05
-総務省 SNSのひぼう中傷や偽情報対策で報告書案
-12月15日 20:03
-“オンラインゲームを入り口に…”子どもた</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93515</guid><pubDate>Fri, 18 Dec 2026 03:03:46 +0000</pubDate></item><item><title>ファイナルファンタジーXI 2026年『FFXI』冒険者意識調査</title><link>https://www.playonline.com/ff11/guide/development/census/2026/</link><description>[score: 0.870] ファイナルファンタジーXI 2026年『FFXI』冒険者意識調査 2026年『ファイナルファンタジーXI』冒険者意識調査の結果をまとめた特設ページです。 atyks</description><guid isPermaLink="false">https://www.playonline.com/ff11/guide/development/census/2026/</guid><pubDate>Fri, 18 Dec 2026 10:47:43 +0000</pubDate></item><item><title>六本木でジョリーに会える? MetaがAI「Muse」の国内初の体験イベント</title><link>https://www.watch.impress.co.jp/docs/news/2166186.html</link><description>[score: 0.871] ニュース
-六本木でジョリーに会える? MetaがAI「Muse」の国内初の体験イベント
-2026年12月18日 18:49
-Metaは、パーソナルAIエージェント「Muse」の国内初となるポップアップイベント「Meet your Muse」を、12月23日～27日に東京・六本木ヒルズアリーナで開催する。入場は無料。
-会場では、Museのキャラクター「Jolly(ジョリー)」が暮らす4棟の家を設置。年末のタスク整理や旅行、趣味、買い物、家計管理など、日常生活におけるMuseの活用方法を紹介する。来場者がタッチパネルを操作すると、実際のMuseの画面とともに、自律的にタスクを進める様子を映像で確認</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2166186.html</guid><pubDate>Fri, 18 Dec 2026 10:00:54 +0000</pubDate></item><item><title>Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方 / 開発者向けブログ・イベント | GMO Developers</title><link>https://developers.gmo.jp/technology/89315/</link><description>[score: 0.872] Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方 / 開発者向けブログ・イベント | GMO Developers この記事はGMOインターネットグループ Advent Calendar 2026 18日目の記事です。 GMOインターネットグループ株式会社の真次です。 普段はヒューマノイド（人型ロボット）のAIに関する研究開発に従事しており、その開発の様子はこちらのGMO AIRブログにてご覧いただけますので是非。 今日はその開発にて兼ねてより利用し...</description><guid isPermaLink="false">https://developers.gmo.jp/technology/89315/</guid><pubDate>Fri, 18 Dec 2026 08:09:17 +0000</pubDate></item><item><title>エヌビディア製半導体の対中密輸疑惑、ラトニック米商務長官が規制遅延の責任を否定</title><link>https://forbesjapan.com/articles/detail/109865?s=ns</link><description>[score: 0.872] 米商務長官のハワード・ラトニックは米国時間2026年12月17日、エヌビディア製半導体の対中密輸疑惑を巡り、上院銀行委員会で与野党の議員から厳しい追及を受けた。争点となったのは、エヌビディアのかつての顧客企業メガスピードに対する輸出規制の強化が遅れた理由だ。ラトニックは規制の遅れの責任を転嫁し、密輸問題全般についても自らの責任を否定した。メガスピードの元会長兼CEOであるアリス・フアン（黄楽）と夫については、近く起訴されるとの見通しを示した。
-半導体の対中密輸疑惑、なぜ米政府によるメガスピードへの対応は遅れたのか
-メガスピードはシンガポールを拠点とするクラウドサービス会社だ。元会長兼CEOのア</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109865?s=ns</guid><pubDate>Fri, 18 Dec 2026 02:07:30 +0000</pubDate></item><item><title>コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ　配送情報は延べ約600万件</title><link>https://www.techno-edge.net/article/2026/12/18/6067.html</link><description>[score: 0.874] コナミデジタルエンタテインメントは12月17日、同社のオンラインショッピングサービス「コナミスタイル」が12月16日に第三者の不正アクセスを受け、顧客情報の一部が外部に流出したおそれがあると発表しました。
-対象は、2003年7月24日から2026年12月16日までの登録情報と配送情報です。登録情報は最大約224万件で、氏名、生年月日、電話番号、住所、メールアドレス、購入履歴（商品ID、金額、日付）、ログインIDを含みます。パスワードは含みません。配送情報は氏名、電話番号、住所で、最大約600万件です。同社は、この件数を配送伝票などの取引の処理件数（延べ数）と説明しており、登録情報と対象者が重複</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/18/6067.html</guid><pubDate>Fri, 18 Dec 2026 07:57:39 +0000</pubDate></item><item><title>1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を</title><link>https://ascii.jp/elem/000/004/462/4462158/</link><description>[score: 0.875] 1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す...</description><guid isPermaLink="false">https://ascii.jp/elem/000/004/462/4462158/</guid><pubDate>Fri, 18 Dec 2026 10:18:59 +0000</pubDate></item><item><title>会社のお金でAWSを試したい ― Innovation Sandbox on AWS を構築して中身を覗いてみた</title><link>https://qiita.com/namatya/items/ba78b0377da0097df230?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.876] ※タイトルで遊んでいます。
-この記事は個人の見解で、実在の企業や私の所属組織とは関係ありません。また、会社の経費を私的に使うことをすすめる記事でもありません。「会社が正式に用意してくれる検証環境を作る仕組み」の話です。
-会社のお金で、自由に触れる AWS 環境が欲しい。そう思ったことはありませんか？
-今回は、AWS が公式に配っている Innovation Sandbox on AWS の構築に挑戦しながら、中身をざっと見ていきます。
-（先に白状すると、構築は途中で止まっています。どこまで実際に操作したかは、本文中に線を引いて示します）
-ごあいさつ
-どうも、nama茶と申します。
-会社に勤めて</description><guid isPermaLink="false">https://qiita.com/namatya/items/ba78b0377da0097df230?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 18 Dec 2026 09:14:58 +0000</pubDate></item><item><title>6万3800円のスマートウォッチ「Amazfit Balance 3」レビュー：上質な外装と毎日充電いらずの安心感</title><link>https://www.businessinsider.jp/article/2612-amazfit-balance-3-review/</link><description>[score: 0.876] スマートウォッチを日常的に使ううえで、毎日の充電の手間や、服装との相性は気になるところだ。
-Amazfit（アマズフィット）の「Amazfit Balance 3」は、ステンレススチールを使った上質な外装と、通常使用で最大21日間（公称値）というロングバッテリーを備える。直販価格は6万3800円（税込）。スポーツ向けの機能を詰め込みながら、見た目はフォーマル寄りで、ビジネスシーンでも違和感なく身につけられる。
-ワークアウトモードは180種類以上あり、フィットネスレース「HYROX」（ハイロックス）のトレーニングやオフラインマップにも対応する。画面の常時表示を含むヘビーな使い方で見えてきた実力と</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-amazfit-balance-3-review/</guid><pubDate>Fri, 18 Dec 2026 10:37:29 +0000</pubDate></item><item><title>日銀が1.5％に利上げ。金利上昇でもJ-REITに投資妙味はあるのか？</title><link>https://www.businessinsider.jp/article/2612-boj-rate-hike-j-reit-investment/</link><description>[score: 0.877] - 日銀が政策金利を1.5%に引き上げ、約31年ぶりの高水準となった。
-- 金利上昇でJ-REITは低迷するが、賃料上昇が逆風を相殺できるかが焦点だ。
-- 実質賃料の底打ちと長期金利の低下が、投資妙味回復の鍵を握る。
-前稿（『マイナス成長でも消えない、12月の日銀利上げ観測――。個人向け国債「税制優遇見送り」で、投資妙味はどうなる？』をご参照）で予想した通り、12月会合で日本銀行は利上げを決定し、政策金利は1.5％程度まで引き上げられた。この水準は1995年4月以来、約31年ぶりの高水準となり、年3回の利上げは1989年以来37年ぶりとなった。まさに、日銀の金融政策の歴史的な転換だ。
-事前報道</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-boj-rate-hike-j-reit-investment/</guid><pubDate>Fri, 18 Dec 2026 09:38:20 +0000</pubDate></item><item><title>OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告</title><link>https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/</link><description>[score: 0.877] OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告
-中国の清華大学で博士研究員として働く数学者の張凱毅氏が、OpenAIのコーディングエージェントであるCodexでGPT-6.3 Astraを使い、RSA暗号よりも短い鍵で高い強度と高速処理を実現する楕円曲線暗号の脆弱(ぜいじゃく)性を発見したと報告しています。
-Some Progress on the Discrete Logarithm Problem · Kaiyi Zhang
-https://www.kaiyizhang.com/a</description><guid isPermaLink="false">https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/</guid><pubDate>Fri, 18 Dec 2026 10:05:45 +0000</pubDate></item><item><title>1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を - 週刊アスキー</title><link>https://weekly.ascii.jp/elem/000/004/462/4462158/</link><description>[score: 0.878] 1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を - 週刊アスキー パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す...</description><guid isPermaLink="false">https://weekly.ascii.jp/elem/000/004/462/4462158/</guid><pubDate>Fri, 18 Dec 2026 11:09:37 +0000</pubDate></item><item><title>欧州委がＴｉｋＴｏｋに20億ドル制裁金、デジタル規制違反で最高額 - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9VdGxlTUJRZXNIOVVhdkdVRVozUWs5VzN0TWpIRUlkU3dTcTQ4SEEwVXd0ZUVuLVFFQ05GTHAzZC1uU3hlLU54UUU2YWNKNldHeWxCbWxfZmtPTENVcmFLdF9oZG92NnM4dmtEVlpvU09GWEQ4VUtoQnl0YkoxTVE?oc=5</link><description>[score: 0.878] 欧州委がＴｉｋＴｏｋに20億ドル制裁金、デジタル規制違反で最高額 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTE9VdGxlTUJRZXNIOVVhdkdVRVozUWs5VzN0TWpIRUlkU3dTcTQ4SEEwVXd0ZUVuLVFFQ05GTHAzZC1uU3hlLU54UUU2YWNKNldHeWxCbWxfZmtPTENVcmFLdF9oZG92NnM4dmtEVlpvU09GWEQ4VUtoQnl0YkoxTVE?oc=5</guid><pubDate>Fri, 18 Dec 2026 00:36:07 +0000</pubDate></item><item><title>デザインハーネスの設計パターン｜こぎそ</title><link>https://note.com/kgsi/n/n39ef074ef515</link><description>[score: 0.879] デザインハーネスの設計パターン
-「デザインハーネスの概念はわかったけど、具体的にどうすればいいか？」
-デザインハーネスという定義自体は広がってきたものの、実際の設計パターンの解説はまだ十分とは言えず、最近よくこの質問を受けます。デザインハーネスは、AIの出力品質を保つために「制約する・コンテキストを渡す・検証する・フィードバックする」の4層で組む仕組みを指します。
-ただ、DESIGN.mdに方針を書く話も、Lintで機械的に止める話も、自動レビューを回す話も、同じ言葉でひとくくりに語られがちです。「何を制約の基準に置くか」と「どう検証して育てるか」を分けて整理するようにしないと、自分の現場でど</description><guid isPermaLink="false">https://note.com/kgsi/n/n39ef074ef515</guid><pubDate>Fri, 18 Dec 2026 09:57:30 +0000</pubDate></item><item><title>年末年始のサイバー攻撃に警戒を　国家サイバー統括室らが注意喚起</title><link>https://www.watch.impress.co.jp/docs/news/2165960.html</link><description>[score: 0.879] ニュース
-年末年始のサイバー攻撃に警戒を 国家サイバー統括室らが注意喚起
-2026年12月18日 12:26
-内閣官房 国家サイバー統括室(NCO)と情報処理推進機構(IPA)は、年末年始の長期休暇に向けたセキュリティ対策について注意喚起を行なった。相次ぐ不正アクセスによる情報漏えいを踏まえ、企業・組織に対策の点検や見直しを呼びかけている。
-長期休暇中は、システム管理者などの不在により、セキュリティインシデントへの対応が遅れ、被害が拡大するおそれがある。
-2026年夏以降、業種や規模を問わず、不正アクセスによる情報漏えいが相次いでいる。攻撃者は国内の外部公開Webサイトなどを広範囲に調査し、脆</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2165960.html</guid><pubDate>Fri, 18 Dec 2026 03:35:13 +0000</pubDate></item><item><title>エヌビディア対中出荷停止の影響、売上への打撃はわずか1パーセントの可能性</title><link>https://forbesjapan.com/articles/detail/109833?s=ns</link><description>[score: 0.880] 主要20カ国・地域首脳会議（G20サミット）に際してのトランプ米大統領の発言は、エヌビディアをめぐる問題について、国家安全保障上の影響よりも米金融・株式市場への波及を懸念していることをうかがわせる。トランプはG20サミット後の記者会見で「不況を招いた大統領にはなりたくない」と述べ、ジェンスン・フアンCEOには本業の半導体製造に戻り、さらに「5兆ドル（約810兆円）の価値」を生み出してほしいと語った。
-だが、エヌビディアに対するトランプの姿勢には、さらに示唆的な点がある。中国当局者によると、トランプは習近平国家主席との会談で、中国により多くの半導体を輸出することにも前向きな姿勢を示したという。
-</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109833?s=ns</guid><pubDate>Fri, 18 Dec 2026 06:06:00 +0000</pubDate></item><item><title>「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話</title><link>https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef</link><description>[score: 0.880] 先日MCP連携できる食材・レシピ管理アプリ「フリッジー」をリリースしました 🎉 食材・レシピ管理アプリは世の中に溢れているものの、自分が気にしているような レシピ(+ 献立)と在庫での食材の共通パラメータ化 動作が軽い AI連携できる id・パスワード方式以外の認証をサポートしている 辺りを満たすアプリに巡り会えなかったため、自分で作ってみたと言った感じです！ さて、そんなこんなで各所にリリース報告などをしていたところ、営業職をやっている友達から電話がかかってきました。 友「お前こんなもの作れるんだなー、すげーじゃん！」 友「アクティブに行動している時点ですごいわ」 友「でも、お前のそれ...</description><guid isPermaLink="false">https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef</guid><pubDate>Fri, 18 Dec 2026 08:07:42 +0000</pubDate></item><item><title>TikTokに「子どもたちに有害なデザインを改善しなかった」として3300億円の罰金と修正命令、TikTokはEU裁判所に提訴の方針</title><link>https://gigazine.net/news/20261218-ec-fines-tiktok-1-91-billion-euro/</link><description>[score: 0.881] TikTokに「子どもたちに有害なデザインを改善しなかった」として3300億円の罰金と修正命令、TikTokはEU裁判所に提訴の方針
-無限スクロールや自動再生といった「中毒性のあるデザイン」でユーザー、特に未成年者に強迫的・依存的利用を促しているのはEUのデジタルサービス法(DSA)違反だとして、欧州委員会がTikTokに19億1000万ユーロ(約3300億円)の罰金とデザインの修正命令を科しました。TikTokは欧州委員会の決定を「結論ありき」と非難し、EU裁判所に提訴する方針を明らかにしています。
-Commission fines TikTok €1.91 billion for brea</description><guid isPermaLink="false">https://gigazine.net/news/20261218-ec-fines-tiktok-1-91-billion-euro/</guid><pubDate>Fri, 18 Dec 2026 03:44:42 +0000</pubDate></item><item><title>エヌビディア問題 米 商務長官「ベッセント財務長官らに責任」</title><link>https://news.web.nhk/newsweb/na/nd-20261218de93504</link><description>[score: 0.881] アメリカの半導体大手、エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は、連邦議会の公聴会で、輸出規制に関する決定についてベッセント財務長官らの責任を主張し、欧…
-あわせて読みたい
-米商務長官 公聴会出席 エヌビディア先端半導体う回輸出疑惑で
-12月18日 7:55
-イスラエル新首相 22日にトランプ大統領と会談へ
-12月18日 4:46
-日本 国連加盟70年 “「旧敵国条項」削除実現に努める”
-12月18日 10:41
-ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来
-12月18日 4:40
-パラオ大統領が来週来日へ 高市首相と首脳会談
-12</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93504</guid><pubDate>Fri, 18 Dec 2026 04:05:24 +0000</pubDate></item><item><title>AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供</title><link>https://gigazine.net/news/20261218-anthropic-claude-conjectures/</link><description>[score: 0.882] AIモデル「Claude」を開発するAnthropicが、Claudeを活用した分子生物学の研究で得られた数万件の発見候補のうち、有望な270件をまとめた公開カタログ「Claude Conjectures」を日本時間の2026年12月18日に公開しました。Anthropicは世界中の科学者に発見候補の検証を呼びかけており、最大1億ドル(約161億円)の研究資金を提供することも発表しています。 続きを読む...</description><guid isPermaLink="false">https://gigazine.net/news/20261218-anthropic-claude-conjectures/</guid><pubDate>Fri, 18 Dec 2026 03:23:39 +0000</pubDate></item><item><title>piyolog運営者が憂う　「サイバー攻撃のお知らせ」の大問題</title><link>https://kn.itmedia.co.jp/kn/article/2612/18/2000004151/</link><description>[score: 0.882] piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題
-2026年に公表された不正アクセスによるインシデントは543例に上り、その64.8％で侵入原因などの詳細が共有されていない。セキュリティ専門家のpiyokango氏が、被害の波及に備えるために企業が取り組むべき対策を示した。
-セキュリティインシデントや深刻な脆弱（ぜいじゃく）性が判明すると、まず経緯を知るため「piyolog」を確認するセキュリティエンジニアもいるだろう。
-長年にわたりセキュリティ関連の事件を追いかけ、情報をまとめてはブログやPodcastで伝えてきたpiyokango（ぴよかんご）氏が、「つながる組織。そして揺ら</description><guid isPermaLink="false">https://kn.itmedia.co.jp/kn/article/2612/18/2000004151/</guid><pubDate>Fri, 18 Dec 2026 07:39:43 +0000</pubDate></item><item><title>2026年のローカルLLMまとめ - きしだのHatena</title><link>https://nowokay.hatenablog.com/entry/2026/12/18/030822</link><description>[score: 0.883] 2026年のローカルLLMまとめ - きしだのHatena 今年のローカルLLMをふりかえります 生成AI Advent Calendar 2026の7日目の記事です(10日遅れ)。 https://adventar.org/calendars/12942 今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けにな...</description><guid isPermaLink="false">https://nowokay.hatenablog.com/entry/2026/12/18/030822</guid><pubDate>Fri, 18 Dec 2026 06:29:15 +0000</pubDate></item><item><title>クリニックに車突っ込み7人搬送 意識あり 秋田</title><link>https://news.web.nhk/newsweb/na/nd-20261218de93954</link><description>[score: 0.883] 18日午後4時ごろ、秋田市の脳神経外科クリニックに車が突っ込む事故がありました。 消防によりますと、7人が病院に搬送され、いずれも搬送時意識はあったということです。
-クリニックのスタッフはNHKの取…
-あわせて読みたい
-千葉 東関東道でワゴン車が大型バスに追突 1人死亡 1人重体
-12月18日 18:06
+後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”
+12月19日 7:23
+対象182自治体は 北海道・東北・関東7道県 後発地震注意情報
+12月19日 2:23
+【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし
+12月19日 1:42
 関東甲信で日曜～月曜に雪 23区含む関東南部でも積雪か
 12月18日 19:47
-高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”
-12月18日 19:52
-陸自隊員死亡 逮捕の現役隊員と過去に同じ駐屯地所属で接点か
-12月18日 19:14
-【詳しく】日銀が利上げ 政策金利1.</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93954</guid><pubDate>Fri, 18 Dec 2026 10:55:06 +0000</pubDate></item><item><title>12月に修正されたPHPの脆弱性についてまとめてみた - piyolog</title><link>https://piyolog.hatenadiary.jp/entry/2026/12/18/073854</link><description>[score: 0.884] 12月に修正されたPHPの脆弱性についてまとめてみた - piyolog 2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱... wasai PHP%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3</description><guid isPermaLink="false">https://piyolog.hatenadiary.jp/entry/2026/12/18/073854</guid><pubDate>Fri, 18 Dec 2026 00:48:03 +0000</pubDate></item><item><title>陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手</title><link>https://news.web.nhk/newsweb/na/nd-20261218de93929</link><description>[score: 0.885] 陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、逮捕された元自衛隊員が「自分が主催した訓練だ」として知人に共有した動画をNHKが入手しました。動画には横倒しにされた…
+陸自隊員死亡 「私的な訓練」容疑者主催と</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261219de94146</guid><pubDate>Fri, 18 Dec 2026 21:00:36 +0000</pubDate></item><item><title>EXCLUSIVE 米司法省、商務省高官に接触 エヌビディア半導体の対中流出捜査巡り - Reuters</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3JvbTVWc3ExYWdON1dWT2w2UHR4RkZEV2RsRTVoTHpfNlJPcTA5Qng1X1N2N0hWTHJqU3dyOF9TcDIxTWpBblRLWlJ2c1ppQ1l6OW5GRHBxLXpmbUd3WUFoNXJSZ3BJLTlOaldpNjh0Skp2NVhCaXBiUzRUREU2U24wQ2Zxc2Zya3VONFNR?oc=5</link><description>[score: 0.869] EXCLUSIVE 米司法省、商務省高官に接触 エヌビディア半導体の対中流出捜査巡り Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3JvbTVWc3ExYWdON1dWT2w2UHR4RkZEV2RsRTVoTHpfNlJPcTA5Qng1X1N2N0hWTHJqU3dyOF9TcDIxTWpBblRLWlJ2c1ppQ1l6OW5GRHBxLXpmbUd3WUFoNXJSZ3BJLTlOaldpNjh0Skp2NVhCaXBiUzRUREU2U24wQ2Zxc2Zya3VONFNR?oc=5</guid><pubDate>Fri, 18 Dec 2026 20:29:20 +0000</pubDate></item><item><title>政府 安保3文書決定 理解得ながら防衛力整備の考え</title><link>https://news.web.nhk/newsweb/na/nd-20261219de94110</link><description>[score: 0.869] 政府は来年度からの5年間の防衛費を66兆3000億円程度とすることを盛り込んだ新たな安全保障関連の3文書を決定しました。政府は追加で必要になる財源の着実な確保も含め、国民の理解を得ながら防衛力の整備を…
 あわせて読みたい
-陸自隊員死亡 逮捕の現役隊員と過去に同じ駐屯地所属で接点か
-12月18日 19:14
+対象182自治体は 北海道・東北・関東7道県 後発地震注意情報
+12月19日 2:23
 関東甲信で日曜～月曜に雪 23区含む関東南部でも積雪か
 12月18日 19:47
+陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手
+12月18日 20:02
+参院自民“定数削減法案審議入りを”立民“集中審議開催を”
+12月18日 20:40
+高市首相 安保3文書の決定受け“強い覚</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261219de94110</guid><pubDate>Fri, 18 Dec 2026 22:01:41 +0000</pubDate></item><item><title>さよならSwift</title><link>https://qiita.com/sasa-voicy/items/b0541114a227d4d567d8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.870] この記事は Voicy Advent Calendar 2026 の18日目の記事です。昨日17日は、てらでいさんでした。ぜひご覧ください！
+https://note.com/kajibadesign/n/n8362559054df
+Voicyでプロダクトエンジニアとして働いている、ささです。
+Voicyに入社して1年と少しが経ちました。
+今回は、入社1年目と2年目で仕事内容がガラッと変わったことについて書きます。
+入社面接でのこと
+昨年の夏ごろ、エージェント経由でVoicyのiOSエンジニアのポジションに応募しました。
+ポートフォリオには個人開発のiOSアプリを載せ、ワークサンプルテストでは</description><guid isPermaLink="false">https://qiita.com/sasa-voicy/items/b0541114a227d4d567d8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 18 Dec 2026 20:38:26 +0000</pubDate></item><item><title>トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eTdldnBVOFRhRDJzZnNIeTZSZi1XaWVXTHVLZlI1UVlDZXVWLXRwck1heU45aXZMVzlrUGdJTUVqdHMybFZJbXhUb3VGcXRfUndHODcxbVg0TUZGb1FUdExzZS1DdG5tWjdsSWVoUXljdElINjBBZGJOaXN1eHM?oc=5</link><description>[score: 0.872] トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eTdldnBVOFRhRDJzZnNIeTZSZi1XaWVXTHVLZlI1UVlDZXVWLXRwck1heU45aXZMVzlrUGdJTUVqdHMybFZJbXhUb3VGcXRfUndHODcxbVg0TUZGb1FUdExzZS1DdG5tWjdsSWVoUXljdElINjBBZGJOaXN1eHM?oc=5</guid><pubDate>Fri, 18 Dec 2026 22:24:52 +0000</pubDate></item><item><title>日銀 ことし3回目の利上げ 今後の利上げは難しい判断</title><link>https://news.web.nhk/newsweb/na/nd-20261218de94093</link><description>[score: 0.872] 日銀は18日、物価の上振れリスクに対応する必要があるとしてことし3回目となる利上げを決め、今後も利上げを進めていく方針を示しました。外国為替市場で円安傾向が続けばさらなる物価上昇が懸念される一方、利上…
+あわせて読みたい
+関東甲信で日曜～月曜に雪 23区含む関東南部でも積雪か
+12月18日 19:47
+陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手
+12月18日 20:02
+参院自民“定数削減法案審議入りを”立民“集中審議開催を”
+12月18日 20:40
 高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”
 12月18日 19:52
+【詳しく】日銀が利上げ 政策金利1.5</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de94093</guid><pubDate>Fri, 18 Dec 2026 20:31:57 +0000</pubDate></item><item><title>iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog</title><link>https://techblog.goinc.jp/entry/2026/12/20/090000</link><description>[score: 0.872] iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、...</description><guid isPermaLink="false">https://techblog.goinc.jp/entry/2026/12/20/090000</guid><pubDate>Fri, 18 Dec 2026 23:35:46 +0000</pubDate></item><item><title>ハッカソンで見る技術の無駄遣い</title><link>https://qiita.com/kurazu/items/f482e7076530e4206d44?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] うおーーー！！！！
+ハッカソン！！！ハッカソンだ！！！！
+うおーーーーーーーーーーーーーーーーーー！！！！！！！！！
+はじめに
+くらず / Kurazuと申します。
+普段ハッカソンに出たりツイッターで遊んでたりハッカソンに行ったりしてる人です。
+技術領域的にはバックエンドやインフラを触ってますが、最近はフロント周りのデザインを触ることにハマっています。楽しい。
+AIも沢山。
+今回は「ハッカソンで見る技術の無駄遣い」についてお話していきます。
+「技術の無駄遣い」
+そう、どうでもいいものを作ってしまうんです。
+うーん、どうでもいいもの。なんでしょうか...
+僕的には「あってもなくても変わらない物」</description><guid isPermaLink="false">https://qiita.com/kurazu/items/f482e7076530e4206d44?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 18 Dec 2026 20:38:26 +0000</pubDate></item><item><title>めちゃくそ速い自作 LLM 推論エンジン sinference を公開した - sasasin’s blog</title><link>https://sasasin.hatenablog.com/entry/2026/12/18/234506</link><description>[score: 0.874] tl;dr
+自作 LLM 推論エンジン sinference
+ができました。命名の由来は sasasin's inference engine
+です。特定のモデルだけ、特定の量子化形式だけ、手元パソコンだけに特化することで、めちゃくそ速いです。
+推論エンジンとは
+LLM と漠然と総称されてるものの構成要素のひとつである「モデルファイル」は主に https://huggingface.co/ というウェブサイトで配布されており、uvx hf download ....
+などとすると手元にダウンロードできます。これは静的なファイルであって、このファイルにいきなりチャットなウェブUIをかぶせても何も</description><guid isPermaLink="false">https://sasasin.hatenablog.com/entry/2026/12/18/234506</guid><pubDate>Fri, 18 Dec 2026 23:56:44 +0000</pubDate></item><item><title>ADHDの自分のために個人開発したアプリが、3か月で売上600万円・App Store 4位になった話｜なつみかん</title><link>https://note.com/natsumican63/n/n3852d4d24da6</link><description>[score: 0.874] ADHDの自分のために個人開発したアプリが、3か月で売上600万円・App Store 4位になった話
+2026年5月8日、私はこんなポストをしていました。
+あれから7か月が経ちました。
+近日中とは。
+時間管理が苦手すぎて時間管理アプリをつくった人間が書いている記事ですので、どうか大目に見ていただけますと幸いです…！
+改めまして、こんにちは。なつみかんです🍊
+2026年2月に、私が個人開発したタスク管理アプリ「AnyPlanner」をリリースしました。
+ありがたいことに、
+リリースから2週間で2万ユーザーを突破
+App Storeの仕事効率化カテゴリで無料ランキング4位
+リリースから1か月で売</description><guid isPermaLink="false">https://note.com/natsumican63/n/n3852d4d24da6</guid><pubDate>Fri, 18 Dec 2026 22:54:10 +0000</pubDate></item><item><title>銀行へのサイバー攻撃に関する警戒高まる…「数カ月先、場合によっては数週間先に起こり得る」と英首相も警鐘</title><link>https://www.businessinsider.jp/article/2612-banks-ai-cyber-attacks-security-threat/</link><description>[score: 0.875] - サイバー攻撃によって、銀行口座にアクセスできなくなるのではないかという懸念が高まっている。
+- 米FRB、銀行幹部、G20首脳はいずれも、AIがもたらし得る脅威に警告を発した。
+- こうした警告はいまのところ推測の域を出ていないが、危機が起こり得るタイミングは近づきつつある。
+銀行はいま、AIがもたらすサイバーセキュリティ上の脅威に本気でおびえている。
+“耐量子暗号に移行済みか？”と、銀行に尋ねるべき時かもしれない――。「備えるべきは、個人よりまずは銀行や重要インフラの方」と暗号研究のパイオニアは言う | Business Insider Japan
+12月に入ってから、中央銀行のトップや</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-banks-ai-cyber-attacks-security-threat/</guid><pubDate>Fri, 18 Dec 2026 23:20:46 +0000</pubDate></item><item><title>政府 陸自「私的訓練」事件受け課題検証し対応策検討</title><link>https://news.web.nhk/newsweb/na/nd-20261219de94105</link><description>[score: 0.875] 陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、高市総理大臣は、今月報告を受けた際に再発防止の対策を指示したことを明らかにしました。政府は、防衛省の特別防衛監察などを…
+あわせて読みたい
+陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手
+12月18日 20:02
+関東甲信で日曜～月曜に雪 23区含む関東南部でも積雪か
+12月18日 19:47
+参院自民“定数削減法案審議入りを”立民“集中審議開催を”
+12月18日 20:40
+高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”
+12月18日 19:52
+【詳しく】日銀が利上げ 政策金利1.5</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261219de94105</guid><pubDate>Fri, 18 Dec 2026 22:01:41 +0000</pubDate></item><item><title>「私的訓練」報告３回で実態把握できず、小泉防衛相「重く受け止める」…高市首相「まずは全容明らかに」</title><link>https://www.yomiuri.co.jp/politics/20261218-GYT1T00330/</link><description>[score: 0.876] 「私的訓練」報告３回で実態把握できず、小泉防衛相「重く受け止める」…高市首相「まずは全容明らかに」
+完了しました
+小泉防衛相は１８日の衆院安全保障委員会で、私的な「訓練」に参加した陸上自衛隊の３等陸尉が死亡した事件に関し、報道される今月８日までの３回の報告で実態を把握できなかったことを「重く受け止める」と述べた。報告はいずれも担当部局から秘書官を通じてメールで受け取ったと明かした。
+小泉氏はメールは読んだものの、内容について「とてもではないが（事件を）類推できるような情報ではなかった」と語った。再発防止のため、軍事訓練を模した部外活動への参加見合わせを１７日付で指示したと説明した。特別防衛監察</description><guid isPermaLink="false">https://www.yomiuri.co.jp/politics/20261218-GYT1T00330/</guid><pubDate>Fri, 18 Dec 2026 23:32:17 +0000</pubDate></item><item><title>フィジカルAI 「ノエトラ」 初めての言語モデルを公開 | NHKニュース</title><link>https://news.web.nhk/newsweb/na/nd-20261218de93748</link><description>[score: 0.877] 自律的に判断してロボットを動かすフィジカルAIの開発に向けて、国内企業40社あまりが設立したノエトラは18日、初めての成果として日本語の性能などに優れた2種類の言語モデルを公開しました。
+ノエトラ…
+あわせて読みたい
+関東甲信で日曜～月曜に雪 23区含む関東南部でも積雪か
+12月18日 19:47
+政府 安全保障関連3文書 きょう夕方にも閣議決定へ
+12月18日 11:52
+陸自隊員死亡 逮捕の現役隊員と過去に同じ駐屯地所属で接点か
+12月18日 19:14
 【詳しく】日銀が利上げ 政策金利1.5％に 年3回はバブル期以来
 12月18日 20:00
-自民 維新 税制改正大綱決定 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93929</guid><pubDate>Fri, 18 Dec 2026 10:26:21 +0000</pubDate></item><item><title>メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性</title><link>https://internet.watch.impress.co.jp/docs/news/2166126.html</link><description>[score: 0.893] ニュース
-メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性
-2026年12月18日 16:36
-株式会社メルカリは12月18日、同社の一部APIが外部からアクセスできる状態になっていたことが判明し、ユーザーの情報の一部が外部に流出した可能性があると発表した。
-対象のAPIは、グループであるメルカリ、メルペイ、メルコインのサービスの利用状態を確認・管理する社内システムから、記録を参照するためのAPIの一部。同社では12月2日に社内点検の過程で、当該のシステムの記録が外部から取得されている可能性を確認した。
-同社では同日中に外部からのアクセスを遮断するなど対</description><guid isPermaLink="false">https://internet.watch.impress.co.jp/docs/news/2166126.html</guid><pubDate>Fri, 18 Dec 2026 09:27:57 +0000</pubDate></item><item><title>米議会が異例の反旗、トランプ氏の拒否権覆す　エプスタイン文書の追加公開法案巡り</title><link>https://www.cnn.co.jp/usa/35256585.html</link><description>[score: 0.893] 12月11日の米連邦議会議事堂/Aaron Schwartz/Getty Images （CNN） 性犯罪で起訴され、勾留中に死亡した実業家ジェフリー・エプスタイン元被告に関する政府文書を巡り、米上下両院は17日、追加公開を義務付ける法案に対してトランプ大統領が行使した拒否権を覆した。この法案は圧倒的な支持を集めており、共和、民主両党がそろってトランプ氏に厳しい姿勢を示した形だ。 上下両院はこの日、相次いでトランプ氏の拒否権を覆した。共和党が多数派を握る現議会の最後の措置の一つとなる。トランプ氏の拒否権が覆されるのは2期目では初めてで、1期目を含めてもわずか2度目。多くの共和党議員が大統領の対</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35256585.html</guid><pubDate>Fri, 18 Dec 2026 02:39:11 +0000</pubDate></item><item><title>「ボトムズ 灰色の魔女」シリーズ初の4DX上映が来年1月から、操縦席の揺れを体感</title><link>https://natalie.mu/comic/news/703575</link><description>[score: 0.898] 押井守が監督を務める劇場アニメ「装甲騎兵ボトムズ 灰色の魔女（ヘクセ）」の4DX上映が、2027年1月8日より全国61館の劇場で実施。4DX上映は、「装甲騎兵ボトムズ」シリーズ初となる。</description><guid isPermaLink="false">https://natalie.mu/comic/news/703575</guid><pubDate>Fri, 18 Dec 2026 09:03:55 +0000</pubDate></item><item><title>PHP脆弱性で即日終了したゲーム「ワールドクエスト」　運営者に聞いた当時の葛藤──決断までの20分</title><link>https://www.itmedia.co.jp/news/article/2612/18/2000004113/</link><description>[score: 0.928] PHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分 10月21日、Webサイトで広く使われるプログラミング言語「PHP」に深刻な脆弱性が見つかり、国内の多くのWebサービスやゲームが相次いで緊急メンテナンスに入った。各社が修正版の適用を急ぐ中、2011年に始まった旅行ゲーム「ワールドクエスト」は、その日のうちにサービスの終了を決めた。 なぜ修正ではなく終了を選んだ...</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/18/2000004113/</guid><pubDate>Fri, 18 Dec 2026 09:08:12 +0000</pubDate></item></channel></rss>
+横浜高校 織田翔希投手が巨人入団を表明 『松</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93748</guid><pubDate>Fri, 18 Dec 2026 23:56:44 +0000</pubDate></item><item><title>AI時代の開発に「自分」はいるのか</title><link>https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] あと1週間でクリスマス―――
+その1週間後はもう2027年―――
+2026年もお疲れ様でした。
+2026年は皆さんにとってどんな年でしたでしょうか？
+私は文系出身で、未経験からエンジニアになってもうすぐ2年が経ちます。今年はAIが開発現場で大いに役立つ場面があった一方、思うように使えず苦戦することもあり、試行錯誤しながら開発を進めた年でした。
+今年の振り返りも兼ねて、最近考えていることを書いてみようと思います。
+AIで開発が楽しくなった一方で
+この2年で、IT業界は変化がめまぐるしいと実感しました。特にAIの進化は著しく、1年前と今とでは状況がまったく違います。ただ、これは良い変化だと感じてい</description><guid isPermaLink="false">https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 18 Dec 2026 20:38:26 +0000</pubDate></item><item><title>Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供</title><link>https://www.itmedia.co.jp/news/article/2612/19/2000004199/</link><description>[score: 0.877] Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供
+米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用できる。
+Googleは9月以降、元素名を冠したAIモデルを相次いで発表している。高度な推論を担う「Gemini 4 Argon」や「Gemini 4 Carbon</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/19/2000004199/</guid><pubDate>Fri, 18 Dec 2026 23:23:41 +0000</pubDate></item><item><title>【佐藤優】20代でSNSを捨てるべき理由とは？ 時間を奪うものはすべて“敵”と見よ</title><link>https://www.businessinsider.jp/article/228096-a/</link><description>[score: 0.878] #佐藤優 が悩めるミレニアル世代のシマオに教える #はたらく哲学。SNSに時間を費やし、なかなか自己投資に集中できないシマオに、佐藤優さんがする提言とは？</description><guid isPermaLink="false">https://www.businessinsider.jp/article/228096-a/</guid><pubDate>Fri, 18 Dec 2026 23:20:46 +0000</pubDate></item><item><title>エムスリー 個人情報が漏えい 最大1億円規模の被害も確認 | NHKニュース</title><link>https://news.web.nhk/newsweb/na/nd-20261218de93980</link><description>[score: 0.881] 医療関連のサービスを提供する「エムスリー」は海外の子会社が運用するシステムに不正アクセスを受け、個人情報を含むデータの一部が漏えいしたと発表しました。
+漏えいした情報には口座の情報や健康に関する機微…
+あわせて読みたい
+個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策
+【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧
+陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手
+12月18日 20:02
+関東甲信で日曜～月曜に雪 23区含む関東南部でも積雪か
+12月18日 19:47
+高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”
+12月18日 19:52
+【詳</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93980</guid><pubDate>Fri, 18 Dec 2026 22:19:47 +0000</pubDate></item><item><title>「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ</title><link>https://www.family.co.jp/info/info_20261218.html</link><description>[score: 0.882] 「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ 「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ 2026年12月18日 お客さま各位 株式会社ファミリーマート シャープマーケティングジャパン株式会社 このたび、株式会社ファミリーマートが、シャープマーケティングジャパン株式会社のネッ...</description><guid isPermaLink="false">https://www.family.co.jp/info/info_20261218.html</guid><pubDate>Fri, 18 Dec 2026 23:52:49 +0000</pubDate></item><item><title>2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構</title><link>https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html</link><description>[score: 0.885] 2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構 1.はじめに 国内の企業等の組織の皆様が年末年始の長期休暇を迎えるに当たり、長期休暇期間中に必要となるセキュリティ対策についてご案内します。長期休暇期間中は、システム管理者をはじめとする関係者が長期間不在となるなど、通常とは異なる体制となることが想定されます。その間にセキュリティインシデントが発生し...</description><guid isPermaLink="false">https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html</guid><pubDate>Fri, 18 Dec 2026 22:10:34 +0000</pubDate></item><item><title>勤務先のスナックでお客に「春から大学院行くんです」と話したら「来年30やろ？いつまで夢追い人やねん」と説教をくらいムカついているが…→揺れる心に反応さまざま</title><link>https://togetter.com/li/2785862</link><description>[score: 0.886] 勤務先のスナックでお客に「春から大学院行くんです」と話したら「来年30やろ？いつまで夢追い人やねん」と説教をくらいムカついているが…→揺れる心に反応さまざま @tyi_kt_ @tyi_kt_ 勤務先のスナックでお客さんに「春から大学院にいくんです」と話したら、「来年30やろ？ いつまで夢追い人やねん それが許されるのは20代前半までや」と謎のお説教を食らい、一晩たってもムカついているが、「人生はいつ学びなおしてもよい」というツイッター的な甘言にばかり耳を傾けてきたとも思...</description><guid isPermaLink="false">https://togetter.com/li/2785862</guid><pubDate>Fri, 18 Dec 2026 23:21:42 +0000</pubDate></item><item><title>カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/</link><description>[score: 0.887] カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止
+(更新)
+カバヤ食品（岡山市）は18日、同社が運用するサーバーに外部から不正アクセスがあったと発表した。被害拡大防止のためネットワークを遮断し、主力の「タフグミ」を含む全商品の出荷を停止した。
+17日午前8時ごろに外部からの不正アクセスを確認し、基幹システムと関連するネットワークを遮断した。オンライン受注や製品の出荷、原材料の発注、請求書の発行に影響が出ている。
+外部のセキュリティー会社と連携して、侵入経路の特定や復旧を進めているという。小売店の在庫状況にもよるが1週間程度は店頭在庫が品切れになる可能性は低いという。
+タフグミブランド</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/</guid><pubDate>Fri, 18 Dec 2026 23:35:46 +0000</pubDate></item><item><title>AIで変わった検索・変わらなかったSEO、そしてグーグルの動き【鈴木謙一の2026年SEO総まとめ】【海外＆国内SEO情報ウォッチ】</title><link>https://www.suzukikenichi.com/blog/seowatch20261218/</link><description>[score: 0.889] Web担当者Forum の連載コラム、「海外&amp;国内SEO情報ウォッチ」を更新しました。
+2026 年最後のコラム更新です。
+今年 1 年を振り返り、SEO／AI／検索界隈の動向を総括しました。
+鈴木謙一が選ぶ、2026 年の SEO 業界総ざらい 10 大トピック
+- グーグル、「AI検索向けの最適化」の公式ガイダンスを公開
+- Search ConsoleのAIパフォーマンスレポート
+- AIが拍車をかけたゼロクリック検索への対抗手段×18
+- グーグルが推奨する「非コモディティ」コンテンツとは？
+- 「AIで作れるか」よりも「本当に必要か」。AI依存がコンテンツと組織を蝕むリスク
+- GE</description><guid isPermaLink="false">https://www.suzukikenichi.com/blog/seowatch20261218/</guid><pubDate>Fri, 18 Dec 2026 22:29:38 +0000</pubDate></item><item><title>ＮＹ外為市場＝円下落、ドルは8週続伸へ 日銀利上げも金利差響く - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5</link><description>[score: 0.890] ＮＹ外為市場＝円下落、ドルは8週続伸へ 日銀利上げも金利差響く Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5</guid><pubDate>Fri, 18 Dec 2026 21:25:15 +0000</pubDate></item><item><title>価値のないエンジニアにならないために【26新卒AI研修 登壇資料】 | iret.media</title><link>https://iret.media/214814</link><description>[score: 0.897] 価値のないエンジニアにならないために【26新卒AI研修 登壇資料】 | iret.media この記事は、2026/04/06 に実施した 26 卒向け 生成 AI 研修にて登壇した内容と当日もらったQ＆Aを紹介します。 社内の DocBase 共有したところとても反響をいただき、自分の記事の中で今年一番 “いいね” をいただきました。 ぜひ社外の方にも読んでいただきたいと思い執筆しています。 私からは、「価値のないエンジニ...</description><guid isPermaLink="false">https://iret.media/214814</guid><pubDate>Fri, 18 Dec 2026 23:58:45 +0000</pubDate></item><item><title>アングル：ＡＩが難問を次々突破、数学界に激震と不安 問われる「考える意味」と人間の役割 - Reuters</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0h3Zmh4M01uNHZ6MUx1Nm81aEFXYXE3TlRiUEtZalJfZ3pXZFFvZVFNampNT2tGWWE4Q2dCeTkweVNMZE5yV1FDNWhsSTh2aXBZNFlSYWkwNGFteUxXVnFvZk9IdlUxRWI0blVjdWhKUXN2aU1aT1JORTBtTURGUlNJV0FHT2tHRWJlOGF3?oc=5</link><description>[score: 0.897] アングル：ＡＩが難問を次々突破、数学界に激震と不安 問われる「考える意味」と人間の役割 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0h3Zmh4M01uNHZ6MUx1Nm81aEFXYXE3TlRiUEtZalJfZ3pXZFFvZVFNampNT2tGWWE4Q2dCeTkweVNMZE5yV1FDNWhsSTh2aXBZNFlSYWkwNGFteUxXVnFvZk9IdlUxRWI0blVjdWhKUXN2aU1aT1JORTBtTURGUlNJV0FHT2tHRWJlOGF3?oc=5</guid><pubDate>Fri, 18 Dec 2026 23:27:40 +0000</pubDate></item><item><title>カバヤ食品に不正アクセス　全商品の出荷停止（共同通信） - Yahoo!ニュース</title><link>https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca</link><description>[score: 0.899] カバヤ食品に不正アクセス 全商品の出荷停止
+菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門機関と連携し、個人情報の流出の有無などについて調査している。
+17日午前8時ごろ、同社が運用するサーバーに不正アクセスを確認した。被害拡大を防止する措置により、オンライン受注や発注などにも影響が出た。
+受注と発注はシステムの代替としてファクスで対応している。同社は「現時点で復旧時期は未定だ」としている。</description><guid isPermaLink="false">https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca</guid><pubDate>Fri, 18 Dec 2026 23:15:30 +0000</pubDate></item></channel></rss>
