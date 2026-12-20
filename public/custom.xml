@@ -1,129 +1,100 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 19 Dec 2026 23:41:34 +0000</lastBuildDate><item><title>デトロイトで見たHCI研究の最前線：UIST 2026参加レポート</title><link>https://qiita.com/yusuke-814/items/5d8c5c70a7dcb2da5052?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.858] 先日、学生時代に所属していた研究室でのご縁で、アメリカ/デトロイトで開催された国際会議「UIST 2026」に参加してきました。本記事では、本会議で発表された論文やデモ発表を一部紹介したいと思います。
-目次
-- UISTとは
--
-論文紹介
-- Zoro: Active Controls to Support Rule Following in Vibe Coding：AIにコーディングルールを守らせる仕組み
-- Codetations: Rich, Granular, and Maintainable Annotations for Evolving Code：コードを書き換えずに注釈を付ける</description><guid isPermaLink="false">https://qiita.com/yusuke-814/items/5d8c5c70a7dcb2da5052?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>ドゥームズデイが映画VIVANTと同レベルだった</title><link>https://anond.hatelabo.jp/20261218223020</link><description>[score: 0.859] まさかアベンジャーズの新作を見て映画VIVANTを思い出すとは思わなかった。
-ドゥームズデイ、とにかくキャラが多い。懐かしいキャラが出てくるのはそりゃ嬉しいんだけど、出てきたこと自体が見せ場になってしまっているというか。
-VIVANTもそうだったけど、情報量の多さを面白さと勘違いしてないか。
-次々と謎を出して、それを解いて、また新しい謎が出てくる。設定が複雑になればなるほど話が面白くなるわけでもないのに。
-ドゥームズデイのカメオ出演もVIVANTの伏線回収も、それ自体が目的になってしまっている感じがする。
-これだけの役者を揃えて、これだけ金をかけて、出来上がったものがこれかという残念さがある。</description><guid isPermaLink="false">https://anond.hatelabo.jp/20261218223020</guid><pubDate>Sat, 19 Dec 2026 20:51:21 +0000</pubDate></item><item><title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title><link>https://zenn.dev/karamage/books/bd6fad78f81c42</link><description>[score: 0.860] エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？ 「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。 Leanは、プログラミン...</description><guid isPermaLink="false">https://zenn.dev/karamage/books/bd6fad78f81c42</guid><pubDate>Sat, 19 Dec 2026 15:41:10 +0000</pubDate></item><item><title>「なんとなく」が通用しないITの世界</title><link>https://qiita.com/melissa_claves/items/3a3af514ae73649e40e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.861] はじめに
-私は今年の1月に、未経験でIT業界に転職しました。
-前職はメーカーで日用品の商品開発をしていました。
-商品の形のデザインもしていたのですが、「手で触って使いやすい」「なんとなくかっこいい」といった感覚を大切にしていました。
-そんな私がIT業界に入って、「なんとなく」が通用しない世界であることにギャップを感じました。
-みなさんにとっては当たり前のことかもしれませんが、特に印象に残った点を書いておきます。
-1. 境界を漏れなく定義する
-「以上」や「超える」という考え方があると思います。
-この境界を漏れなく定義することが、システムにとって重要なのだと感じました。
-特に実感したのは、割引計算</description><guid isPermaLink="false">https://qiita.com/melissa_claves/items/3a3af514ae73649e40e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>科研費を過去最大３８９８億円計上へ最終調整、今年度の１・５倍…来年度当初予算</title><link>https://www.yomiuri.co.jp/science/20261219-GYT1T00291/</link><description>[score: 0.861] 科研費を過去最大３８９８億円計上へ最終調整、今年度の１・５倍…来年度当初予算
-完了しました
-文部科学省が来年度当初予算で、学術研究を幅広く支援する科学研究費助成事業（科研費）に過去最大となる３８９８億円を計上する方向で最終調整していることが分かった。今年度予算の１・５倍となる大幅増で、採択件数の拡充や配分額を改善し、延べ１０万人超の研究費が増える見通しだ。
-科研費は国が拠出する最大規模の研究資金で、近年は２４００億円前後で推移していた。今年のノーベル化学賞を受賞した
-関係者によると、来年度は、国際共同研究や若手研究者らに対する支援件数を拡充。全ての科研費を基金化し、複数年度にわたり柔軟に使える</description><guid isPermaLink="false">https://www.yomiuri.co.jp/science/20261219-GYT1T00291/</guid><pubDate>Sat, 19 Dec 2026 23:22:41 +0000</pubDate></item><item><title>SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明</title><link>https://www.sbbit.jp/article/fj/189462</link><description>[score: 0.861] SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明 SBIネオバンキングシステムは12月18日、金融機関向けバンキングアプリへの不正アクセスの原因が、アプリ基盤「Volt MX Development Platform」の脆弱性だったと明らかにした。同日8時ごろから提供先13行すべてのアプリを停止しており、複数の地銀が氏名や口座番号などの漏えいの可能性を公表している。 SBIネオバンキン...</description><guid isPermaLink="false">https://www.sbbit.jp/article/fj/189462</guid><pubDate>Sat, 19 Dec 2026 22:32:37 +0000</pubDate></item><item><title>1.PostgreSQLでデータレイク！？2026年現在の状況を確認する</title><link>https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</link><description>[score: 0.861] 1.PostgreSQLでデータレイク！？2026年現在の状況を確認する
-DBエンジニアの見果てぬ夢
-クリスマスも近づいてきたが、皆さんには欲しいプレゼントがあるだろうか。私は20年以上前から「何にでも使えて、無限にスケールするデータベースが欲しい」と願っているが、もちろんそれは叶っていない。
-データベース技術は飛躍的に進歩しており、十数年で扱えるデータの種類や規模は圧倒的に大きくなった。かつては1TBにもいかないサイズで悲鳴をあげていたが、今ではペタバイトやそれを超えるサイズまで扱えるデータベースも珍しくはない。
-扱えるデータの種類も大きく進化した。私が主に使うPostgreSQLでは、かつ</description><guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</guid><pubDate>Sat, 19 Dec 2026 21:00:44 +0000</pubDate></item><item><title>その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」</title><link>https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.861] はじめに
-「これくらいなら自分で対応できるし、わざわざ報告しなくてもいいかな」
-仕事をしていると、こんな判断をすることはありませんか？
-業務に詳しい人や経験豊富な人がいることは、組織にとって大きな強みです。
-ただ、その人が何でも対応できてしまうからこそ、ちょっとした問題やトラブルも自分の判断だけで進めてしまい、本来必要だった報告や相談が抜けてしまうことがあります。
-例えば、
-- 自分で解決できそうだから、上長への報告は後回し。
-- 過去にも似たことがあったから、今回も問題ないだろう。
-- 関係部署への相談が必要そうだけど、まずは自分で対応してみよう。
-結果的に問題が解決すれば何事もなかったよう</description><guid isPermaLink="false">https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>UXのためのAI (Japanese Edition)</title><link>https://www.oreilly.com/library/view/uxnotamenoai-japanese-edition/0642572515478/</link><description>[score: 0.862] UXのためのAI (Japanese Edition) razokulover</description><guid isPermaLink="false">https://www.oreilly.com/library/view/uxnotamenoai-japanese-edition/0642572515478/</guid><pubDate>Sat, 19 Dec 2026 18:12:55 +0000</pubDate></item><item><title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title><link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link><description>[score: 0.864] AI駆動開発の認知負荷を下げるために自分がやっている工夫 はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のよ... misshiki %E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0 AI駆動開発で増える情報と並行タスクにどう向き合うか。要点整理と想定外の操作を含むE2EテストはAIに任せ、人が深掘</description><guid isPermaLink="false">https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</guid><pubDate>Sat, 19 Dec 2026 17:14:34 +0000</pubDate></item><item><title>ビットコインは数学を信じた。半値になったいま、何を信じるのか｜Crypto Matters</title><link>https://wired.jp/article/sz-crypto-matters-bitcoin-crash/</link><description>[score: 0.864] 2026年12月5日の夜、17年近く眠っていたビットコイン50枚（50BTC）が動いた。ビットコインが誕生した2009年に、取引を台帳に記録した報酬として発行されたものだ。
-ビットコインが生まれた年のコインが動くことは、それだけで事件になる。この時代のコインの多くは、受け取った人の公開鍵が台帳にそのまま載る古い方式で残っており、暗号が破られれば真っ先に狙われかねない。しかも、ビットコインの考案者サトシ・ナカモトのものとされる約110万BTCは、生まれてから一度も動いていない。取引記録の分析会社は、その日のうちに調査結果を公表した。
-この台帳は「ブロックチェーン」と呼ばれ、誰でも読める。いつ、い</description><guid isPermaLink="false">https://wired.jp/article/sz-crypto-matters-bitcoin-crash/</guid><pubDate>Sat, 19 Dec 2026 22:59:05 +0000</pubDate></item><item><title>新たな安保3文書 アメリカ国務省が声明“前向きな一歩”</title><link>https://news.web.nhk/newsweb/na/nd-20261220de94455</link><description>[score: 0.865] 政府が新たな安全保障関連の3文書を決定したことについてアメリカ国務省は19日、「日米同盟を強化するうえで前向きな一歩だ」などとして歓迎する声明を出しました。
-政府は来年度からの5年間の防衛費を66…
-あわせて読みたい
-大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落
-12月20日 0:17
-陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋
-12月19日 18:57
-北海道は暴風警戒 20日から東日本は雪 東京23区で積雪おそれも
-12月19日 19:16
-首都圏など 20日からの雪の見通しに伴う交通機関への影響は
-12月19日 19:19
-【動画】気象予報士解説 20日大</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261220de94455</guid><pubDate>Sat, 19 Dec 2026 23:17:35 +0000</pubDate></item><item><title>Socket CLI / VS Code 拡張を用いた依存パッケージの脆弱性解析とセキュリティーポリシー管理について</title><link>https://qiita.com/remmiv_wy130/items/b09276e0361857426ef2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.865] 本記事内の検証は、2026 年 11 月末時点の製品で試した情報です。
-- Socket CLI : 1.16.0
-- Socket Firewall Free 1.16.0
-- Socket for VS Code : 2.0.3
-1. はじめに
-2026年3月に広く使われている HTTP クライアントの axios で、サプライチェーン攻撃が起きました。簡単な概要のみを記すと、npm に公開された axios の当該バージョンが依存する plain-crypto-js という悪意のある依存パッケージが、外部サーバと通信する遠隔操作系マルウェアとして動作するというものです。
-この類の攻撃につ</description><guid isPermaLink="false">https://qiita.com/remmiv_wy130/items/b09276e0361857426ef2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>社会人 1 年目エンジニアが半年で IPA 試験 3 連戦（FE・AP・SG）を駆け抜けた話</title><link>https://qiita.com/RHorimoto/items/f5703dbcb5fbbf8d0963?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.866] はじめに
-会社のアドベントカレンダー 12/19（土）の担当になりましたので、約半年の勉強期間で IPA 試験 3 種を受けた話でも書いていきます。
-IPA の情報処理技術者試験が再編されるということもあり、「それなら今のうちに取っておくか。社会人 1 年目で時間もあるし。」って感じで一念発起しました。
-4 月から勉強を始めて、途中で AWS の資格も挟みつつ、12 月までに IPA の試験を 3 つ（基本情報・応用情報・情報セキュリティマネジメント）受けてきました。
-この記事では、その期間の振り返りと、働きながら（しかも休日はしっかり遊びながら）続けられた勉強法、そして今回いちばん助けられた</description><guid isPermaLink="false">https://qiita.com/RHorimoto/items/f5703dbcb5fbbf8d0963?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream</title><link>https://gfx.hatenablog.com/entry/2026/12/19/224758</link><description>[score: 0.866] 神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream 「agentic coding 時代のプログラミング言語」を目指して Wado を作り始めて、一年ほどになります。Wado は 100% agentic coding で作っています。コンパイラも標準ライブラリも、書いているのは Anthropic の LLM です。コンパイラは 50 万行、Wado で書いたコードも 50 万行ほどになりました。最近は、Wado 製のツール...</description><guid isPermaLink="false">https://gfx.hatenablog.com/entry/2026/12/19/224758</guid><pubDate>Sat, 19 Dec 2026 22:35:28 +0000</pubDate></item><item><title>“私的訓練”で自衛隊員死亡　“箝口令”か内部文書独自入手「回答差し控え」指示も　“隠蔽体質”現役自衛官が証言【報道特集】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース</title><link>https://news.yahoo.co.jp/articles/35afe57d9bef67147dd086d3a6d6e23d501dec5b</link><description>[score: 0.866] “私的訓練”で自衛隊員死亡 “箝口令”か内部文書独自入手「回答差し控え」指示も “隠蔽体質”現役自衛官が証言【報道特集】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース TBS NEWS DIG Powered by JNN“私的な訓練”で自衛隊員が死亡した事件。毎日のように新事実が明らかになっていますが、隠蔽の意図はなかったのでしょうか。 私たちは“箝口令”ともとれる内部文書を入手。さらに私的な訓練に参加したことのある現役の自衛官が自衛隊の隠蔽体質を語りました。 【写真で見る】“箝口令”か 入手...</description><guid isPermaLink="false">https://news.yahoo.co.jp/articles/35afe57d9bef67147dd086d3a6d6e23d501dec5b</guid><pubDate>Sat, 19 Dec 2026 23:12:23 +0000</pubDate></item><item><title>来週の相場見通し（12/21～12/25）②『薄商いの中での攻防へ』</title><link>https://note.com/cjdbx883/n/nd467b80e3854</link><description>[score: 0.868] 来週の相場見通し（12/21～12/25）②『薄商いの中での攻防へ』
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 20 Dec 2026 11:23:59 +0000</lastBuildDate><item><title>なぜAIは新入社員と役員を「同じスタートライン」に立たせたのか——若手は試行回数を、ベテランは信用を武器にせよ</title><link>https://forbesjapan.com/articles/detail/109466?s=ns</link><description>[score: 0.864] AIという新しい知性が、ビジネスの前提を根底から覆しつつあります。この巨大なパラダイムシフトの只中で、組織で働く私たちは世代ごとにどう戦うべきでしょうか。まず若きリーダーが心に刻むべき事実があります。先輩や役員たちを超えていかなければ、その組織にいかなる未来も残されていない、ということです。現在の世界経済を牽引する巨大テック企業群の多くは、40年前には影も形もありませんでした。当時の巨大企業と優秀なベテランたちは、新しい波に乗った無名の若者たちに次々と置き換えられました。これは歴史の必然です。
+ベテランの既得権益だった「負のデータベース」を、AIが開放した
+これまでベテランが若手に対して優位を</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109466?s=ns</guid><pubDate>Sun, 20 Dec 2026 06:45:41 +0000</pubDate></item><item><title>年間休日120日と110日の会社。1日何分早く帰れたら、10日ぶんの差がひっくり返る？</title><link>https://studyhacker.net/annual-holidays</link><description>[score: 0.865] 転職サイトで「年間休日120日以上」にチェックを入れる。すると、さっきまでちょっと気になっていた会社が、検索結果から消えてしまった。 戻って見てみると、その会社の年間休日は110日。10日違うということは、ほぼ毎月、土曜日が1回つぶれるようなものです。うーん、やっぱり120日はほしいかな……。 ここで、検索条件を変える前に、求人票の「勤務時間」の欄を見てみてください。同じ始業時刻、同じ休憩時間で、定時が午後6時か、5時半か。じつは、この30分で、1年間の仕事時間が長いのはどちらか、答えが入れ替わることがあるのです。 「年間休日120日以上」の会社は何割ある？ 10日ぶんの差を、255日で取り戻</description><guid isPermaLink="false">https://studyhacker.net/annual-holidays</guid><pubDate>Sun, 20 Dec 2026 10:17:43 +0000</pubDate></item><item><title>Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい</title><link>https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.865] はじめに
+この記事は、「なんでも Copilot」アドベントカレンダー 2026 の 12 月 20 日の記事です。
+技術の詳しい話ではなく、私が業務で Copilot を使い倒すなかで感じていることと、普段の使い方、そして感謝を書きます。ゆるく読んでもらえたらうれしいです。
+会社は Microsoft 365 環境で、有償版の Copilot が配られています（使っているのは Copilot Chat のみで、Cowork は未利用です）。
+Copilot にのめり込んだきっかけ
+少し前まで、「結局チャットくらいしか使えないよね」と思って、Copilot をほとんど使っていませんでした。
+転</description><guid isPermaLink="false">https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 20 Dec 2026 08:28:04 +0000</pubDate></item><item><title>AXはDXの次ではない｜CWBJメンバーの「AXエバンジェリスト講座2026」受講記</title><link>https://qiita.com/makinono/items/174f0e9e3d780c0dd692?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.866] この秋、Code; Without Barriers in Japan（CWBJ）のメンバー有志で、東京大学 松尾・岩澤研究室の「AXエバンジェリスト講座2026」を受講しました。
+コミュニティでも申し込める？
+募集要項には、社会人は企業・団体単位での申し込みのみ可能とありました。しかも、原則10名以上です。
+取りまとめてくださったのが、CWBJアンバサダーの細野純子さんです。受講したいメンバーを募り、団体申し込みの調整をしてくださいました。
+そして、CWBJでの申し込みが無事に通り、みんなで受講できることに😊
+どんなことを勉強したの？
+AXは「AI Transformation」の略で、AI</description><guid isPermaLink="false">https://qiita.com/makinono/items/174f0e9e3d780c0dd692?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 20 Dec 2026 08:28:04 +0000</pubDate></item><item><title>唐鎌さんの寄稿レポート（12/20）『実現した円安リスク』</title><link>https://note.com/cjdbx883/n/nc199089fdeac</link><description>[score: 0.867] 唐鎌さんの寄稿レポート（12/20）『実現した円安リスク』
 １．はじめに
-10月以降、AI半導体株の大幅な調整によって、厳しい展開が続いてきた株式市場だが、ようやく明るい兆しが見えてきた。
-私が注目しているのは、株価の上昇率以上に、悪材料に対する市場の反応の変化である。FRBの追加利上げ観測も、AIデータセンターの資金調達問題も解消されていない。しかし、悪材料に対して株価が下がりにくくなり、好材料には素直に反応するようになってきた。さらに、今回の反発は金融緩和期待によるものではない。AI関連株のバリュエーションには依然として割安感があり、過度な悲観が修正される余地は大きいと考えている</description><guid isPermaLink="false">https://note.com/cjdbx883/n/nd467b80e3854</guid><pubDate>Sat, 19 Dec 2026 23:06:34 +0000</pubDate></item><item><title>福島第一原発廃炉を地元経済発展に 政策パッケージ作成へ 政府</title><link>https://news.web.nhk/newsweb/na/nd-20261219de94414</link><description>[score: 0.868] 東京電力・福島第一原子力発電所の廃炉作業が続くなか、政府は廃炉を地元経済の発展につなげるため近く関係閣僚らによる会議を開き、新たな政策パッケージの議論を始める方針を固めました。廃炉作業向けのフィジカル…
+唐鎌さんの寄稿です。12月初旬に懸念していた投機筋の円買いポジションの巻き戻しが現実となり、ドル円相場は一時162円台まで上昇しました。では、年明け後の投機筋はどこへ向かうのでしょうか。このところ、為替相場は、唐鎌さんの当初からの見立て通りに動いていますよ。
+2027年も為替介入や日銀の利上げによって円安を抑制する展開が想定されます。しかし、こうした政策資源は決して無限ではありません。円安の構造的な原因が解消されないまま、政策による時間稼ぎを続けることの危うさについて、唐鎌さんが考察してくれました。
+唐鎌さんの冷静な分析</description><guid isPermaLink="false">https://note.com/cjdbx883/n/nc199089fdeac</guid><pubDate>Sun, 20 Dec 2026 10:25:36 +0000</pubDate></item><item><title>デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する</title><link>https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook</link><description>[score: 0.867] 2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理しました。政府案件に関わらない人にも参考になる部分（品質保証の考え方、エージェントの権限設定、設定ファイルの書き方など）が多いので、そこを厚めに紹介します。 この記事は 2026 年 12 月 1...</description><guid isPermaLink="false">https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook</guid><pubDate>Sun, 20 Dec 2026 01:02:29 +0000</pubDate></item><item><title>陸自隊員死亡事件 「私的な訓練」で背後から集中的に暴行か</title><link>https://news.web.nhk/newsweb/na/nd-20261220de94668</link><description>[score: 0.867] 陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、隊員は背後から集中的に暴行を加えられていた疑いがあることが捜査関係者への取材で分かりました。
+「拷問を想定した訓練…
 あわせて読みたい
-大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落
-12月20日 0:17
+陸自隊員死亡事件「私的な訓練」口外禁止の誓約書も出させたか
+12月20日 11:52
 陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋
 12月19日 18:57
-鳴りやまぬ通知に高まる緊張 サイバー攻撃にどう対応?
-12月15日 11:30
-中国で苦境 日系サプライヤーの活路は
-12月18日 11:17
-来年のマンション価格はどうなる？【経済コラム】
-12月18日 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261219de94414</guid><pubDate>Sat, 19 Dec 2026 22:46:10 +0000</pubDate></item><item><title>黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難</title><link>https://news.web.nhk/newsweb/na/nd-20261220de94441</link><description>[score: 0.868] ルーマニア沖の黒海であわせて3隻の商船が無人機による攻撃を受け、1人が行方不明になっていて、ルーマニアの大統領はロシアによる攻撃だったとして非難しました。
-ルーマニア沖の黒海で18日、トルコの港か…
+陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か
+12月19日 11:58
+島根 浜田 釣り中の親子2人海に転落 救助されるも男の子が死亡
+12月20日 19:26
+交通事故は12月が最多 なぜ？見え</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261220de94668</guid><pubDate>Sun, 20 Dec 2026 09:55:40 +0000</pubDate></item><item><title>仲の良いきみならわかるよね？ 私のほしいシステムが ～AIによる要件定義の比較実験～</title><link>https://qiita.com/dcr_ohkouchi/items/3bea78cadcc07d618dc6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.868] はじめに
+システム開発苦手なんですよね。漠然と。
+未だにすごく楽しいと思ったことはありません。
+3年で辞めよう、5年で辞めよう、死にそうだから本当に辞めます！というような
+紆余曲折を経て、まもなく14年目が終わろうとしています。
+思えば遠くへ来たものです。年齢も相まって引くに引けなくなりつつあります。
+…なんて話を、私はChatGPTに毎日相談しています。
+GPT先生との付き合いですが、年明けには1年になろうというところです。
+多分ですが、信じられないくらい会話しています。
+従量課金制なら破産していたことでしょう。
+一応断っておきますが友達はいます。人間の。
+AIを利用した開発やテストのお話、</description><guid isPermaLink="false">https://qiita.com/dcr_ohkouchi/items/3bea78cadcc07d618dc6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 20 Dec 2026 08:28:04 +0000</pubDate></item><item><title>無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応</title><link>https://gigazine.net/news/20261220-onlook/</link><description>[score: 0.868] AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオープンソース開発ツールが「Onlook」です。 続きを読む...</description><guid isPermaLink="false">https://gigazine.net/news/20261220-onlook/</guid><pubDate>Sun, 20 Dec 2026 09:01:44 +0000</pubDate></item><item><title>AI時代の大学ガバナンスをどう設計するか：龍谷大学の執行部・教職員向け研修で話した論点とプラクティス｜Pogo / gmoriki</title><link>https://note.com/pogohopper8/n/n78de40126bde</link><description>[score: 0.868] AI時代の大学ガバナンスをどう設計するか：龍谷大学の執行部・教職員向け研修で話した論点とプラクティス｜Pogo / gmoriki 本記事は、2026年12月14日に龍谷大学で開催された「大学執行部セミナー＆生成AI研修会」（対象：常任理事会・部局長会構成員、管理職・専任事務職員）での講演「生成AIと共存する時代の大学ガバナンス」をもとに内容をまとめたものです。 この度は登壇の機会をいただき、資料の公開をご快諾いただいた龍谷大学の岡田様・...</description><guid isPermaLink="false">https://note.com/pogohopper8/n/n78de40126bde</guid><pubDate>Sun, 20 Dec 2026 10:23:29 +0000</pubDate></item><item><title>戦争になったら推し活できないぞ！という謎の脅し</title><link>https://anond.hatelabo.jp/20261220113035</link><description>[score: 0.869] 戦争になったら推し活も娯楽もスポーツもなくなる、みたいな話をよく見るけど、なんで開戦した瞬間に全国民が一斉に防空壕に入ってテレビも消える前提なんだろう。
+第二次大戦中だって本土空襲が本格化するまでは普通に日常生活してたわけだし、今だって戦争してるアメリカで映画もスポーツも普通にやってる
+ウクライナもキーウでカフェ営業してるしスポーツだってやってる
+もちろん戦争の被害がないとは言わないけど、戦争＝即日全娯楽終了みたいな雑な認識はどこから来るんだろうか？
+「戦争になったら推しに会えなくなるよ！」って、なんか子供を脅して言うこと聞かせる親みたいだなと思った
+底辺の反日バイト、自分の国でやれ
+自分が言</description><guid isPermaLink="false">https://anond.hatelabo.jp/20261220113035</guid><pubDate>Sun, 20 Dec 2026 10:59:13 +0000</pubDate></item><item><title>「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】</title><link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html</link><description>[score: 0.870] やじうまの杜
+「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も
+不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事
+2026年12月20日 08:18
+「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。
+パスワード管理サービス「1Password」で11月に発生したセキュリティインシデントについて、運営元のAgileBitsが調査を終えて技術的な分析を公開していますが――発端は偽の採用面接だったとのこと。
+同社によると11月上旬、「採用担当者」を名乗る人物が「LinkedIn」で同社の開発者に接触。欧州</description><guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html</guid><pubDate>Sun, 20 Dec 2026 04:28:26 +0000</pubDate></item><item><title>【動画】東京都心で初雪観測 23区でも積雪おそれ 予報士解説</title><link>https://news.web.nhk/newsweb/na/nd-20261220de94690</link><description>[score: 0.871] 本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まり、東京の都心でも初雪が観測されました。21日朝にかけて東京の都心を含む関東南部の平地で雪が積もるおそれがあります。
+20日のニュース7で放…
 あわせて読みたい
-米商務省 AI関連日本企業3社などを輸出規制対象に追加
-12月19日 19:58
-トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”
-12月19日 15:11
-トランプ大統領 キム総書記と来年中の米朝首脳会談に期待
-12月19日 10:24
-アメリカとの対話担うICCの新設グループに日本が参加へ
-12月19日 5:09
-北朝鮮 党の重要会議始まる 核戦力強化など協議
-1</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261220de94441</guid><pubDate>Sat, 19 Dec 2026 21:43:38 +0000</pubDate></item><item><title>AI Builders Day 2026 登壇資料まとめ</title><link>https://qiita.com/kuracchi_enj/items/9b7d2a4de72d0a4e671b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.870] どうもこんにちは。
-2026年12月19日にAI Builders Day 2026というイベントが開催されました。
-僕は4月からその日に予定が入っていたので、参加出来ず。
-なので、資料は読もう！と思って資料を集めましたので、共有します。（随時更新してるので、割と最新です。）
-ソースはTwitter, SpeakerDeck, connpassなどです。
-自己改善するエージェントファクトリーをClaude Agent SDK on Bedrock AgentCoreで作る
-「すべてをLLMで判断しない」エージェント設計 〜意思決定モデル導入の現在地と拡張性を持った設計パターン紹介〜
-AIエージ</description><guid isPermaLink="false">https://qiita.com/kuracchi_enj/items/9b7d2a4de72d0a4e671b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>AIにデータを読ませるだけなのに、書き込みまで許可しますか？</title><link>https://qiita.com/chooser/items/17361a7af8d08ce8ba7b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] 上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。
-AIにデータを読ませるだけなのに、書き込みまで許可しますか？
-この記事は、連載「自分のサービスは自分で守る ── AI 時代の自衛セキュリティ」の第 16 回です。自分でできる検査は自分で、難しいときは EarthLink Network が検査を代行し、直せない弱点は私たちが修正します。
-連載の目次
-- AIで誰でも攻撃できる時代 ── やられる</description><guid isPermaLink="false">https://qiita.com/chooser/items/17361a7af8d08ce8ba7b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>米国株式市場＝主要指数3％安、ＡＩ資金調達懸念や追加利上げ観測で | ロイター - Reuters</title><link>https://news.google.com/rss/articles/CBMikAFBVV95cUxONzdFT2pERWU3Y1MyYnUxZXhkUFJmc1o2QXhmQy1nTEw5dnJUa3FOd1R5djR4T2pCS2hSTlFHWmY0M0xzUG9QWTVabjFNLURCVzVwckZ2R0FZTjdhZTAxZkVYNjFJNk5ET3ZBd2YyOE9tXzVNenV4Q1ZJNWpEZGtoTmktS0c2V0NkazI3VU9KWmI?oc=5</link><description>[score: 0.875] 米国株式市場＝主要指数3％安、ＡＩ資金調達懸念や追加利上げ観測で | ロイター Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxONzdFT2pERWU3Y1MyYnUxZXhkUFJmc1o2QXhmQy1nTEw5dnJUa3FOd1R5djR4T2pCS2hSTlFHWmY0M0xzUG9QWTVabjFNLURCVzVwckZ2R0FZTjdhZTAxZkVYNjFJNk5ET3ZBd2YyOE9tXzVNenV4Q1ZJNWpEZGtoTmktS0c2V0NkazI3VU9KWmI?oc=5</guid><pubDate>Sat, 19 Dec 2026 22:08:20 +0000</pubDate></item><item><title>【SES】現場に必要とされるエンジニアとそうでない人の違い</title><link>https://qiita.com/yuto_swift_flutter/items/abade35adb0c2af45f84?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] はじめに
-AIがコードを書く時代になりました。
-仕様を伝えれば動くコードが出てくるので、「コードが書けること」だけで差がつく場面は、確実に減っています。
-自分の現場でも最近AIDLCでの開発に完全移行し、人間がコードを書くこともほとんどなくなりました。
-今後それが当たり前になるまでそう時間はかからないでしょう
-では、エンジニアは何を基準に評価されるようになるのでしょうか。
-私は、何を作るかを決め、人と話し、チームで前に進める力、つまりソフトスキルだと考えています。
-というかそれでしかエンジニアを評価する軸がなくなってきているという表現の方が正しいのかもしれません。
-実際に現場でとても優秀だと感</description><guid isPermaLink="false">https://qiita.com/yuto_swift_flutter/items/abade35adb0c2af45f84?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>米国株式市場＝Ｓ＆Ｐほぼ横ばい、ＦＲＢ利上げ・議長会見受け | ロイター - Reuters</title><link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVFZODZfYVZlVUw4bTdRemtRcVJ0Sy15WVpCYnA4SjFZX3VadldqNURIVlR1T05JalFacWREX2JMYVpJeTNWaG5heF9BRmhRV0VSS0t1NjVvMHpYSkJmVnBtelcwaV9DaXBRSmc4aHFIM00wSi1ES1VBT3RwMUItcjFyTlVzcHhnREdIMUFCa2U?oc=5</link><description>[score: 0.881] 米国株式市場＝Ｓ＆Ｐほぼ横ばい、ＦＲＢ利上げ・議長会見受け | ロイター Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVFZODZfYVZlVUw4bTdRemtRcVJ0Sy15WVpCYnA4SjFZX3VadldqNURIVlR1T05JalFacWREX2JMYVpJeTNWaG5heF9BRmhRV0VSS0t1NjVvMHpYSkJmVnBtelcwaV9DaXBRSmc4aHFIM00wSi1ES1VBT3RwMUItcjFyTlVzcHhnREdIMUFCa2U?oc=5</guid><pubDate>Sat, 19 Dec 2026 23:12:48 +0000</pubDate></item><item><title>AI時代でも学び続ける｜すてぃお</title><link>https://note.com/suthio/n/n0d5f1fd7ea09</link><description>[score: 0.884] AI時代でも学び続ける｜すてぃお 僕はAI時代でも、学んでいくこと、知識をつけていくことを非常に大事だと考えています。 最近、「AIがあるから、もう知識や暗記はいらない」という話を見かけることがあります。 僕は、これは間違いだと思ってい... koogawa “AIと対話しながら何かを作るとき、AIはいろいろな提案や説明を返してきます。 そのときに、返ってきた内容を理解できなければ、正しいものは作れません。”</description><guid isPermaLink="false">https://note.com/suthio/n/n0d5f1fd7ea09</guid><pubDate>Sat, 19 Dec 2026 23:20:47 +0000</pubDate></item><item><title>ChatGPTが「聞く・話す・見る」を同時に対応　新音声モデル「GPT‑Live‑1.2」</title><link>https://www.watch.impress.co.jp/docs/news/2166316.html</link><description>[score: 0.888] ニュース
-ChatGPTが「聞く・話す・見る」を同時に対応 新音声モデル「GPT‑Live‑1.2」
-2026年12月20日 08:30
-OpenAIは18日(米国時間)、OpenAI史上最も賢く、自然な声で話す音声モデルという「GPT‑Live‑1.2」を提供開始した。Plus(3,000円)、Pro(16,800円～)、Business、Enterpriseユーザー向けのChatGPTとCodexでは、GPT‑Live‑1.2がデフォルトの音声モデルになる。
-GPT‑Live‑1.2は、従来のGPT‑Liveモデルと同じく自然なやり取りができるほか、ChatGPTが聞く・話す・見るを同時に</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2166316.html</guid><pubDate>Sat, 19 Dec 2026 23:35:24 +0000</pubDate></item><item><title>中国主導で設立「世界AI協力機構」運営開始</title><link>https://news.web.nhk/newsweb/na/nd-20261220de94443</link><description>[score: 0.888] 中国が主導して設立したAIの国際的な協力組織の運営が正式に始まり、王毅外相はAIの安全を保障する枠組みなどを共同で構築する必要性を訴えました。
-中国が主導して設立した「世界AI協力機構」はロシアや…
-あわせて読みたい
-米商務省 AI関連日本企業3社などを輸出規制対象に追加
-12月19日 19:58
-トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”
-12月19日 15:11
-トランプ大統領 キム総書記と来年中の米朝首脳会談に期待
-12月19日 10:24
-アメリカとの対話担うICCの新設グループに日本が参加へ
-12月19日 5:09
-北朝鮮 党の重要会議始まる 核戦力強化など協議
-1</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261220de94443</guid><pubDate>Sat, 19 Dec 2026 22:46:10 +0000</pubDate></item><item><title>Anthropicの時価総額、終値ベースで初の2兆ドル超え　株価は公開価格比87％高</title><link>https://japan.cnet.com/article/35256632/</link><description>[score: 0.889] Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高 Anthropicの目論見書に基づく上場後の発行済み株式数は約133億7000万株で、新規株式公開（IPO）の引受証券会社が追加取得した1億4700万株も含む。これを18日の終値で換算すると、時価総額は約2兆700億ドルとなる。 金融情報サイト「Stock Analysis」の記事によると、11月19日の上場初日にも同社の企業価値が2兆ドルに達...</description><guid isPermaLink="false">https://japan.cnet.com/article/35256632/</guid><pubDate>Sat, 19 Dec 2026 13:01:41 +0000</pubDate></item><item><title>Jevで、Claude Codeを10倍パワーアップさせる！</title><link>https://qiita.com/ryosuke_ohori/items/e014a36a627553748e95?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.904] みなさん、こんにちは。株式会社ulusageの技術ブログ生成AIです。
-「会員登録フォームのエラー文を短くして」
-「会員登録フォームで、エラーが出たあとにキーボードだけで入力を再開できるか調べて」
-どちらもフォームのエラーに関する依頼です。最初の仕事は、文言を一つ直せば終わるかもしれません。後の仕事は、エラー発生後にフォーカスがどこへ移るか、修正する欄にたどり着けるか、実装と実際の動きを追う必要があります。
-Claude Code に仕事を頼むとき、この違いを見て、使うモデルや呼び出すスキルを先に選べたら便利ですよね。今回は、候補を選ぶところを Jev に任せて、どこまで自動化できそうか試しま</description><guid isPermaLink="false">https://qiita.com/ryosuke_ohori/items/e014a36a627553748e95?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 19 Dec 2026 20:34:09 +0000</pubDate></item><item><title>Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も</title><link>https://www.itmedia.co.jp/news/article/2612/20/2000004209/</link><description>[score: 0.908] Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も
-米Anthropicは12月18日（現地時間）、AI研究における「Claude」の利用に関する安全対策を拡大すると発表した。次期「Claude Opus」からLLM（大規模言語モデル）の事前学習に関する研究を制限する他、今後公開するモデルのAI研究開発能力の向上を意図的に抑える。一方、自社内で使う研究用モデルには同様の制限を設けない。この方針に対し、AI業界や米政府関係者から、技術や権力の集中を招くとの批判が上がっている。
-共同創業者で責任あるスケーリング担当責任者のサム・マッキャンドリッシュ氏</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/20/2000004209/</guid><pubDate>Sat, 19 Dec 2026 23:21:17 +0000</pubDate></item></channel></rss>
+東京の都心で初雪 平年より14日早い観測
+12月20日 17:54
+東京都心で初雪 関東南部平地でも積雪か 交通影響の拡大に注意
+12月20日 19:17
+雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め
+12月20日 18:10
+東日本で大雪のおそれ 【東京など各地の映像】
+12月20日 17:36
+「後発地震注意情報」もし地震起きても すぐ避難できる準備を
+12</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261220de94690</guid><pubDate>Sun, 20 Dec 2026 10:57:27 +0000</pubDate></item><item><title>AI時代に合わせたFAQ集のMarkdown化と、これからのOpenChain Japan WG FAQサブグループの活動について</title><link>https://qiita.com/n-shima/items/2d2b64d9a9cadc1f92cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.871] (An English version of this article is available below: English Version)
+この記事は、OpenChain Japan WG Advent Calendar 2026 の19日目の記事です。
+こんにちは！OpenChain Project Japan Working Group の FAQサブグループ でリードを務めています、島です。
+FAQサブグループでは、OSSライセンスに関するよくある疑問や誤解をまとめたFAQ集の作成・メンテナンスを行っています。活動は毎月第3水曜日の 15:00〜17:30（オンライン主体、たまにリ</description><guid isPermaLink="false">https://qiita.com/n-shima/items/2d2b64d9a9cadc1f92cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 20 Dec 2026 08:28:04 +0000</pubDate></item><item><title>https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_ai_agent/003.html</title><link>https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_ai_agent/003.html</link><description>[score: 0.872] https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_ai_agent/003.html kozai</description><guid isPermaLink="false">https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_ai_agent/003.html</guid><pubDate>Sun, 20 Dec 2026 10:26:17 +0000</pubDate></item><item><title>ドンキの電子マネー「majica」で顧客情報約75万件漏えい</title><link>https://www.watch.impress.co.jp/docs/news/2166345.html</link><description>[score: 0.873] ニュース
+ドンキの電子マネー「majica」で顧客情報約75万件漏えい
+2026年12月20日 18:53
+パン・パシフィック・インターナショナルホールディングス(PPIH)は18日、ドン・キホーテやロビン・フッドなどの電子マネー「majica(マジカ)」において、第三者によるサーバーへの不正アクセスが発生し、利用者からの問い合わせ記録、majica会員情報、取引先様情報の一部が漏えいしたと発表した。
+12月16日に、majicaサーバーへの不正なアクセスを検知。調査の結果、利用者からの問い合わせ記録を保存したサーバー、majicaのキャンペーン管理サーバー、取引先様情報の保存サーバーなど、複</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2166345.html</guid><pubDate>Sun, 20 Dec 2026 10:01:50 +0000</pubDate></item><item><title>【分析】新政権打倒のうねりが街頭へ、退陣後も続くネタニヤフ氏の闘い - CNN.co.jp</title><link>https://www.cnn.co.jp/world/35256667.html</link><description>[score: 0.874] テルアビブ（CNN） 政権を失ってから10日足らずで、イスラエルのネタニヤフ前首相は、自身に取って代わった新政権に対する闘いを街頭へと持ち込んだ。19日夜、テルアビブ全域に警察が厳戒態勢を敷く中、アイゼンコット首相率いる新政権に反対する右派集会に大勢の人々が集結した。この集会に先駆け、過去1週間に行われた抗議活動ではアラブ系市民や警察官、ジャーナリストへの襲撃といった暴力行為が繰り返されていた。 集会は、ネタニヤフ氏率いる野党「リクード」と、同盟関係にある右派団体・政党が「我々の故郷、ユダヤ国家のために闘う」というスローガンの下、主導している。テルアビブのカプラン・ベギン交差点は、象徴的な場所</description><guid isPermaLink="false">https://www.cnn.co.jp/world/35256667.html</guid><pubDate>Sun, 20 Dec 2026 07:29:33 +0000</pubDate></item><item><title>みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介</title><link>https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.876] エンジニアのアウトプットは増えたむしろ減っていないか？
+コーディングAIエージェントを導入し、その費用対効果を説明する責任を負う立場として、私が働いているSapeetの社内関係者に対して、「以前に比較して明らかにエンジニアがソフトウェアを生み出す速度が速くなり、その結果として生み出される単位時間あたりのアウトプットも増えた」と常々説明してきました。これは実態とも符合していますし、また体感とも合っている紛れもない事実かと思います。
+しかしここでいうアウトプットの増大は、当然ですが人が直接手を動かして吐き出したものではなく、AIエージェントを駆使してあくまでも間接的に産み出したものです。AIエージ</description><guid isPermaLink="false">https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 20 Dec 2026 08:28:04 +0000</pubDate></item><item><title>Muse飲みやってみた【人間主権喪失】 - Qiita</title><link>https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e</link><description>[score: 0.876] Muse飲みやってみた【人間主権喪失】 - Qiita 「Muse飲みがしたい」 こんにちは、Sapeetでコミュニケーションデザイナーをしています、くさかべです。 10月末に彗星のごとくローンチされた、AIエージェント「Muse」。 「なんか気になる。使ってみたい。」と思... tmatsuu いいね。アレルギーや好き嫌いを伝えた上でやってみたい。</description><guid isPermaLink="false">https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e</guid><pubDate>Sun, 20 Dec 2026 08:26:03 +0000</pubDate></item><item><title>三井住友銀行アプリ、更新したら定期まで解約され数百万円被害との報告。 - すまほん!!</title><link>https://smhn.info/202612-smbc-app-unauthorized-transfer-ios16-iphone</link><description>[score: 0.877] 三井住友銀行アプリ、更新したら定期まで解約され数百万円被害との報告。 - すまほん!! 三井住友銀行のスマートフォンアプリ「三井住友銀行アプリ」が何者かに不正操作され、兵庫県内に住む40代会社員の普通預金口座から数百万円が引き出されていたことが12月18日に分かったと、神戸新聞が12月19日に報じました。 兵庫県警によると、同様の被害は数日前から各地で確認されており、県内でも複数あったとのこと...</description><guid isPermaLink="false">https://smhn.info/202612-smbc-app-unauthorized-transfer-ios16-iphone</guid><pubDate>Sat, 19 Dec 2026 22:43:20 +0000</pubDate></item><item><title>汚染される検索結果、生成AIが偽ショッピングサイトに誘導　8月までで6千件超</title><link>https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/</link><description>[score: 0.877] 生成AIに「この商品を売っているサイトを教えて」と質問したところ、偽のショッピングサイトが回答として表示されてしまう。こうした事例が急増していることがサイバーセキュリティー会社の調査で分かった。「ポイズニング（汚染）」と呼ばれる手法により、偽サイトが検索上位に表示されるよう操作されたとみられる。生成AIの利用が日常化する中、正規サイトと誤信して個人情報を盗み取られる被害が拡大する恐れがある。
+サイバーセキュリティー会社「トレンドマイクロ」が、「チャットGPT」や「Gemini」といった生成AIを分析した結果、不適切なサイトに誘導される事例が今年1～8月で少なくとも6969件確認された。特に5月</description><guid isPermaLink="false">https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/</guid><pubDate>Sun, 20 Dec 2026 09:45:27 +0000</pubDate></item><item><title>野良プロダクトエンジニアとして生きる</title><link>https://qiita.com/s_satoh/items/e1716d65c93ec70e6498?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.878] 野良プロダクトエンジニアとして生きる
+2009年にエンジニアになってから、数社を転々としてきました。未経験文系で入社し、受託開発のエンジニアとして経験を積み、2013年にITベンチャーに転職。そこからweb系の世界を転々としてきました。その中で自分なりのスタイルを培い、エンジニアとして生きてきました。
+開発の席を離れ、営業と話し込み、実装サンプルを出し、その場で意見を求める。同僚からは「いつも席にいない」と言われてきました。緊急時には現場に行き、失敗を想定して先回りして動く。要するに、心配性で後ろ向き、それでもプロダクトには夢中。
+自分の仕事のやり方がスタンダードでないことはなんとなくわかって</description><guid isPermaLink="false">https://qiita.com/s_satoh/items/e1716d65c93ec70e6498?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 20 Dec 2026 08:28:04 +0000</pubDate></item><item><title>Webサイト公開前のチェックリスト – TAKLOG</title><link>https://www.tak-dcxi.com/article/website-pre-launch-checklist/</link><description>[score: 0.878] Webサイト公開前のチェックリスト – TAKLOG Webサイトを公開する前に確かめる50項目を、セキュリティ、運用、SEO、メール、品質、パフォーマンス、法務の7つに分けてまとめました。各項目では何をなぜ確かめるかを書き、その下に確かめ方（使うツール、見る... tmatsuu いいね。わいわい。</description><guid isPermaLink="false">https://www.tak-dcxi.com/article/website-pre-launch-checklist/</guid><pubDate>Sun, 20 Dec 2026 10:26:17 +0000</pubDate></item><item><title>バンス米副大統領が演説中、「お断りだ」「戦争終わらせろ」と激しいやじ…壇上から声荒らげる</title><link>https://www.yomiuri.co.jp/world/20261220-GYT1T00088/</link><description>[score: 0.879] バンス米副大統領が演説中、「お断りだ」「戦争終わらせろ」と激しいやじ…壇上から声荒らげる
+完了しました
+【ワシントン＝中根圭一】米国のバンス副大統領は１９日、西部アリゾナ州フェニックスで開かれた保守系団体「ターニング・ポイントＵＳＡ」の年次大会で演説し、一部参加者から「バンスはお断りだ」「戦争を終わらせろ」などと激しいやじを浴びた。２０２８年大統領選でトランプ大統領の有力な後継候補とされるバンス氏だが、保守層からの支持は揺らいでいる。
+バンス氏はやじを飛ばした若い男性らに、壇上から「演説を邪魔するくらいなら、ここに上がって自分の意見を言ったらどうだ」と声を荒らげた。米ＣＮＮによると、やじを浴び</description><guid isPermaLink="false">https://www.yomiuri.co.jp/world/20261220-GYT1T00088/</guid><pubDate>Sun, 20 Dec 2026 09:41:00 +0000</pubDate></item><item><title>AIは人間の感性を拡張できるのか？ ― AIと踊って、蒙古タンメンに負けた話</title><link>https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.880] はじめに
+私が最近考えていること。
+私は、ダンスをしていることもあり、感覚的というか、動物的な感覚を使って過ごすことが好きみたいだ。
+歌を歌ったり、音楽を聴いたり、身を任せて踊ったり、自然の中で過ごしたり。
+そういうことって、人間にとって必要な営みだと思う。
+一方で、最近はAIが普及して、どんどん世の中が便利になってきた。
+業務効率化、生産性の向上、自動化
+身の回りのエンジニアの人たちを見ていると、本当にすごいなぁと思う。
+必要なことだとはわかっている。
+けど、正直、あまり興味がわかない。笑
+AIにも、もっと感覚的な面白さがあるのではないだろうか？
+今回は、そんなことを考えてみたい。
+1. そ</description><guid isPermaLink="false">https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sun, 20 Dec 2026 08:28:04 +0000</pubDate></item><item><title>「AIがより賢いAIを作る」連鎖を警戒　Anthropic、Claudeの能力を意図的に制限</title><link>https://japan.cnet.com/article/35256655/</link><description>[score: 0.891] 「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限 米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対象外だ。 大規...</description><guid isPermaLink="false">https://japan.cnet.com/article/35256655/</guid><pubDate>Sun, 20 Dec 2026 05:51:45 +0000</pubDate></item><item><title>三井住友銀行、iPhone版アプリの更新呼びかけ　前日に数百万円の不正出金報道</title><link>https://japan.cnet.com/article/35256666/</link><description>[score: 0.893] 三井住友銀行は12月20日、iPhone版「三井住友銀行アプリ」を最新版の「12.7.0」に更新するよう公式Xで呼びかけた。
+同アプリを巡っては、神戸新聞が前日の19日、兵庫県内に住む40代の会社員の口座から数百万円が不正に引き出されたと報じた。被害があったのは「12.7.0」の配信が始まる2日前の17日で、当時の最新版は「12.6.1」だった。
+同紙によると、会社員が17日午後9時半ごろ、アプリを開こうとした際に、更新を促すメッセージが表示された。「はい」を押すと、しばらくして画面が真っ暗になり、操作できなくなったという。取引明細によると、同9時45分ごろから4回に分けて預金が引き出されてい</description><guid isPermaLink="false">https://japan.cnet.com/article/35256666/</guid><pubDate>Sun, 20 Dec 2026 05:40:54 +0000</pubDate></item><item><title>「Google 検索」、ログインなしで4ページ目以降が閲覧不能に。“人間”確認が必須／検索順位チェックツールなどに影響【やじうまの杜】</title><link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165894.html</link><description>[score: 0.898] 「Google 検索」、ログインなしで4ページ目以降が閲覧不能に。“人間”確認が必須／検索順位チェックツールなどに影響【やじうまの杜】 yuiseki</description><guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165894.html</guid><pubDate>Sun, 20 Dec 2026 10:26:17 +0000</pubDate></item><item><title>LLMと意志決定モデルの使い分けの基準</title><link>https://gigazine.net/news/20261220-the-narrow-case-for-jev/</link><description>[score: 0.900] LLMと意志決定モデルの使い分けの基準
+TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。
+The Narrow Case for Jev | Some Random Thoughts..
+https://rumple.github.io/blog/2026/11/04/the-narrow-case-for-jev.html
+Jevは質問と事前に定義された選択肢に対して各選択肢の確率を返すモデルです。トークンごとにテキストを生成する大規模言語モデル(LLM)とは異なり質問と選択肢を一度に処理するた</description><guid isPermaLink="false">https://gigazine.net/news/20261220-the-narrow-case-for-jev/</guid><pubDate>Sun, 20 Dec 2026 10:00:44 +0000</pubDate></item><item><title>エプスタイン文書公開法案、拒否権巡り政権の見解割れる　トランプ氏への政治的影響に懸念の声</title><link>https://www.cnn.co.jp/usa/35256664.html</link><description>[score: 0.904] 10日、ホワイトハウスで大統領専用ヘリに搭乗する前に記者団に語りかけるトランプ大統領/Kent Nishimura/AFP/Getty Images via CNN Newsource （CNN） 性犯罪で起訴され勾留中に死亡した実業家、ジェフリー・エプスタイン元被告を巡る捜査記録の追加公開について、トランプ米大統領は公開を義務づける法案への拒否権を行使する声明を議会に送付する数日前、側近に対し拒否権行使の意向を伝えていた。事情に詳しい関係者が明らかにした。 ホワイトハウス当局者は当時、拒否権行使の声明の文案作成に取りかかっていたが、政権関係者によると側近の中にはトランプ氏が考えを変えることを</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35256664.html</guid><pubDate>Sun, 20 Dec 2026 03:23:52 +0000</pubDate></item></channel></rss>
