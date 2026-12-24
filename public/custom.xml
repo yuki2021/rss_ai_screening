@@ -1,135 +1,61 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Wed, 23 Dec 2026 21:09:07 +0000</lastBuildDate><item><title>あなたはハトのエージェントだ。無料の対戦型シューティングゲーム「Pigeon Agents」公開中。群れに紛れてライバルを撃て</title><link>https://www.4gamer.net/games/069/G106948/20261223017/</link><description>[score: 0.863] 本作は，ハトの群れに紛れ込んだエージェントになり，ほかのエージェントを，気づかれる前に撃ち抜く，オンライン対戦型のシューティングゲームだ。
-屋上，公園，駅などを舞台に，豆をついばみながら，自分以外のエージェントを探していく。
-公開されている映像では，双眼鏡を覗いて偵察したり，ドッジロールで回避したり，リーンして壁越しに射撃したりしている様子が見られる。
-本作は，246件のユーザーレビューのうち96％が好評で，「非常に好評」のステータスを獲得している（記事執筆時点：2026年12月23日14：30ごろ）。
-また，12月21日に本作のサポーターパックが発売された。これは開発を支援するためのもので，</description><guid isPermaLink="false">https://www.4gamer.net/games/069/G106948/20261223017/</guid><pubDate>Wed, 23 Dec 2026 20:56:32 +0000</pubDate></item><item><title>じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html</link><description>[score: 0.863] ニュース
-じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで
-2026年12月23日 21:15
-じゃんぱらは12月23日（水）、業務委託先を経由した不正アクセスにより、顧客や従業員の個人情報計780,673件が外部に漏えいしたと発表した。
-12月11日（金）に同社のWebサイト制作を委託している業者の開発環境を経由して、同社のサーバーへの不正アクセスが発生。12月14日（月）に発覚し、その後の調査で過去の取引情報の一部や会員情報、従業員情報が外部に漏えいしたことを確認したという。
-漏えいした個人情報の内訳は以下の通り。
-・無料査定を利用した顧客の情報：72,969件</description><guid isPermaLink="false">https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html</guid><pubDate>Wed, 23 Dec 2026 14:51:09 +0000</pubDate></item><item><title>セキュリティの一次調査を AWS Ops Agent で自動化させた話</title><link>https://zenn.dev/mixi/articles/90f6da7f10c25c</link><description>[score: 0.864] この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっています。 担当している公式アプリの AWS アカウントでは、IAM ユーザーでのサインインや、Terraform を介さない IAM・セキュリティグループ（SG）の変更などを検知して、Slac...</description><guid isPermaLink="false">https://zenn.dev/mixi/articles/90f6da7f10c25c</guid><pubDate>Wed, 23 Dec 2026 18:41:36 +0000</pubDate></item><item><title>「MapFan」の地図サイト30周年の節目を控え、新たな事業展開。新サイト「Commu-city」オープン　まずは“探してます”的な新サービスなどを提供</title><link>https://internet.watch.impress.co.jp/docs/news/2167299.html</link><description>[score: 0.866] ニュース
-「MapFan」の地図サイト30周年の節目を控え、新たな事業展開。新サイト「Commu-city」オープン
-まずは“探してます”的な新サービスなどを提供
-2026年12月23日 14:11
-ジオテクノロジーズ株式会社は12月23日、世の中のトレンドや街の新たな魅力に出会えるサービスやコンテンツを提供するサイト「Commu-city」をオープンした。同社が提供する「MapFan」の地図サイトが来年7月に30周年を迎えることを受け、「長年培ってきた独自のデジタル地図データの強みを活かした、発見・体験・つながりが得られるサイト」として展開するものだという。
-Commu-city内で提供する</description><guid isPermaLink="false">https://internet.watch.impress.co.jp/docs/news/2167299.html</guid><pubDate>Wed, 23 Dec 2026 20:23:07 +0000</pubDate></item><item><title>Anthropic、すでに社内AIの制御が難しくなっている恐れ　METRが指摘</title><link>https://japan.cnet.com/article/35256899/</link><description>[score: 0.866] 米Anthropicの社内監視システムを使った模擬テストで、監視役のAIが不審と判断した事例の94％が社員に伝わらなかった。報告書の作成もAIが担っており、社員に知らせる事例を絞り込む過程で大半が抜け落ちた。
-AIの安全性を調べる研究機関METRが12月22日、検証結果を公表した。
-METRは2月の予備調査でも、Anthropicの監視体制に弱点を見つけていた。当時はAIにその弱点を突くほどの能力はないとみていたが、今回は、すでに人に気付かれずに監視をかわせる可能性があると指摘した。
-Anthropicでは、社員がAIに仕事を頼むと、そのAIがさらに別のAIを立ち上げ、調査やプログラムの作成な</description><guid isPermaLink="false">https://japan.cnet.com/article/35256899/</guid><pubDate>Wed, 23 Dec 2026 14:30:29 +0000</pubDate></item><item><title>業務委託先への不正アクセスに伴う個人情報の漏えいについて（第二報）｜ジャックス</title><link>https://www.jaccs.co.jp/information/emerge/page_01242.html</link><description>[score: 0.867] 業務委託先への不正アクセスに伴う個人情報の漏えいについて（第二報）｜ジャックス ⽇頃より当社サービスをご利⽤いただき誠にありがとうございます。 2026年12月7日に第一報としてお知らせいたしました、当社の業務委託先である株式会社スカラコミュニケーションズ（以下、「委託先」）が提供する申込みフォームシステム「i-entry」において、第三者による不正アクセスが発⽣し、当社が取得したお客様等...</description><guid isPermaLink="false">https://www.jaccs.co.jp/information/emerge/page_01242.html</guid><pubDate>Wed, 23 Dec 2026 15:11:30 +0000</pubDate></item><item><title>国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</title><link>https://www.publickey1.jp/blog/26/ai3040.html</link><description>[score: 0.869] 調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用しているとの回答が42.4％で、合わせて70％以上の企業が生成AIを利用していることが分かりました。 3年前の2023年には全社で利用しているとの回答が1.3％、一部の部署で利用しているとの回答が8.6％。合計で約10％の企業が生成AIを利用し……</description><guid isPermaLink="false">https://www.publickey1.jp/blog/26/ai3040.html</guid><pubDate>Wed, 23 Dec 2026 14:07:54 +0000</pubDate></item><item><title>65歳以上の介護保険料 合計所得140万円以上の一部で引き上げへ</title><link>https://news.web.nhk/newsweb/na/nd-20261223de96524</link><description>[score: 0.870] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-厚生労働省は、65歳以上の高齢者が支払う介護保険料について、来年度から年間の所得の合計が140万円以上の高齢者の一部を対象に引き上げる方針を決めたことが分かりました。
-65歳以上の高齢者が支払う介…
-介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省
-12月23日 14:42
-介護報酬改定 過去最高の“全体3.71％引き上げ”を決定 政府
-12月23日 15:29
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-2027年度予算案 総額151.7兆円で</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261223de96524</guid><pubDate>Wed, 23 Dec 2026 16:48:02 +0000</pubDate></item><item><title>ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96588</link><description>[score: 0.870] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-ロシアにある日本大使館は、治安機関に拘束されている北海道新聞の記者との3回目の「領事面会」を行い、健康状態に問題がないことを確認したと明らかにし、引き続きロシア側に即時解放などを働きかけていくとしてい…
-ウクライナとロシア 停戦前に攻撃の応酬で死者も
-12月23日 22:56
-ロシアと軍事協力の北朝鮮 対欧州で強硬姿勢
-12月23日 14:22
-村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”
-12月23日 15:31
-駐留経費日本側負担 5年1兆6000億円台で最終調整 日米両政府
-</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96588</guid><pubDate>Wed, 23 Dec 2026 20:55:42 +0000</pubDate></item><item><title>ロシアとウクライナ「クリスマス停戦」まもなく 合意順守焦点</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96584</link><description>[score: 0.872] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-クリスマスにあわせたロシアとウクライナの一時的な停戦が、まもなく始まります。これを前にウクライナでは、ロシアによる大規模な攻撃で少なくとも19人が死亡したと伝えられていて、停戦合意が守られるかが焦点で…
-ウクライナとロシア 停戦前に攻撃の応酬で死者も
-12月23日 22:56
-ロシアと軍事協力の北朝鮮 対欧州で強硬姿勢
-12月23日 14:22
-トランプ大統領 息子の財団が政府のビル購入 安価契約に批判
-12月23日 10:09
-韓国政府 行政機関の地方移転で「中央銀行の移転」も発表
-12月23日</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96584</guid><pubDate>Wed, 23 Dec 2026 19:53:02 +0000</pubDate></item><item><title>宇宙飛行士 諏訪理さん 初飛行を前に意気込み語る</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96580</link><description>[score: 0.872] 2027年3月以降にアメリカの民間宇宙船で初めての宇宙飛行を行う、宇宙飛行士の諏訪理さんが、都内で開かれたイベントで初フライトへの意気込みを語りました。
-宇宙飛行士の諏訪理さんは、2027年3月以…
-あわせて読みたい
-スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功
-12月23日 10:21
-独自言語で話し始めたAIたち 進化するAIを制御できるのか
-12月23日 13:02
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む
-12月23日 17:11
-京成電鉄 押上線で脱線 手前</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96580</guid><pubDate>Wed, 23 Dec 2026 19:53:02 +0000</pubDate></item><item><title>栃木強盗殺人“主導役”警察に電話 音声を公開 800万円懸賞金</title><link>https://news.web.nhk/newsweb/na/nd-20261223de96554</link><description>[score: 0.872] ことし5月、栃木県で親子3人が死傷した強盗殺人事件で、事件を主導したとして国際手配された48歳の容疑者が、公開手配の翌日、みずから警察に対し電話をかけていたことが分かりました。警察はその際の音声を公開…
-あわせて読みたい
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む
-12月23日 17:11
-京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性
-12月23日 19:37
-独自言語で話し始めたAIたち 進化するAIを制御できるのか
-12月23日 13:02
-俳優で監督のクリント・イ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261223de96554</guid><pubDate>Wed, 23 Dec 2026 16:48:02 +0000</pubDate></item><item><title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog</title><link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link><description>[score: 0.873] セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、23日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 また、本記事の情報は執筆時点（2026年12月）のものです。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 AW...</description><guid isPermaLink="false">https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</guid><pubDate>Wed, 23 Dec 2026 20:28:49 +0000</pubDate></item><item><title>北海道・三陸沖後発地震注意情報 すぐに避難できる備えを</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96586</link><description>[score: 0.874] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-今月18日に北海道東方沖で発生した大地震を受けて、千島海溝・日本海溝沿いでは、巨大地震が発生する可能性がふだんより高まっているとして、「北海道・三陸沖後発地震注意情報」が発表されています。もし地震が起…
-「後発地震注意情報」厳しい寒さ予想 冬の避難想定した備えを
-12月23日 18:43
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む
-12月23日 17:11
-京成電鉄 押上線で脱線 手前の</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96586</guid><pubDate>Wed, 23 Dec 2026 20:55:42 +0000</pubDate></item><item><title>陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96568</link><description>[score: 0.875] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-陸上自衛隊の25歳の隊員が長野県松本市で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、元自衛隊員と現役の隊員ら5人が逮捕されてから、24日で1週間です。「私的な訓練」は駐屯地の別の…
-高市首相 陸自死亡事件「もう少し早く報告あればよかった」
-12月23日 22:05
-小泉防衛相“無数のアザは格闘イベントによるものと受け止め”
-12月22日 19:25
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-2027年度予算案 総額151.7兆円で過</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96568</guid><pubDate>Wed, 23 Dec 2026 19:53:02 +0000</pubDate></item><item><title>AIが攻める時代にAIで守る脆弱性対応基盤をつくる</title><link>https://speakerdeck.com/lycorptech_jp/20261217a</link><description>[score: 0.876] AIが攻める時代にAIで守る脆弱性対応基盤をつくる
-2026年12月15日に開催されたAI Engineering Summit Tokyo 2026 Winterで使用した資料です。
-#AIE2026_findy
-AIによるサイバー攻撃が加速するなか、防御側にも脆弱性対応の迅速化が求められています。本講演では、AIを活用した脆弱性対応基盤の構築を題材に、ソフトウェア開発・運用の自動化に向けた取り組みを紹介します。実践を通じて見えてきた可能性や課題、試行錯誤から得た気づきを交えながら、AIとともに脆弱性対応を進めるための考え方と、今後の展望をお話しします。
-LINEヤフーTech (LY Co</description><guid isPermaLink="false">https://speakerdeck.com/lycorptech_jp/20261217a</guid><pubDate>Wed, 23 Dec 2026 17:02:26 +0000</pubDate></item><item><title>マネーフォワード、ドコモSMTBネット銀行との連携を1月末まで停止　口座を削除しないよう呼びかけ</title><link>https://japan.cnet.com/article/35256882/</link><description>[score: 0.877] マネーフォワード、ドコモSMTBネット銀行との連携を1月末まで停止 口座を削除しないよう呼びかけ 家計簿アプリ「マネーフォワード ME」で12月15日から、ドコモSMTBネット銀行の口座残高や入出金明細を更新できなくなっている。銀行側の臨時メンテナンスに伴うもので、2027年1月末まで続く見通しだ。 運営元のマネーフォワードホームは12月15日、アプリに登録済みの同行の口座を削除しないよう呼びかけた。削除すると、...</description><guid isPermaLink="false">https://japan.cnet.com/article/35256882/</guid><pubDate>Wed, 23 Dec 2026 13:49:34 +0000</pubDate></item><item><title>国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96576</link><description>[score: 0.877] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-臨時国会が閉会し、政府は25日、一般会計の総額が過去最大となる151兆円余りの来年度予算案を閣議決定する方針です。一方、野党側から辞任を求める声が出ている関文部科学大臣について、与党内では通常国会でも…
-2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む
-12月23日 17:11
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性
-12月23日 19:37
-「後発地震注意情報」厳しい寒さ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96576</guid><pubDate>Wed, 23 Dec 2026 20:55:42 +0000</pubDate></item><item><title>ユーロが対円で1年2カ月ぶり安値　政治不安、経済回復力にも疑念 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUB2351C0T21C26A2000000/</link><description>[score: 0.879] この記事は会員限定記事です
-ユーロが対円で1年2カ月ぶり安値 政治不安、経済回復力にも疑念
-[会員限定記事]
-外国為替市場でユーロが対円で下落している。21日に一時1ユーロ=172円台前半と約1年2カ月ぶりの安値をつけた。仏独に政治不安がくすぶり、欧州経済の回復力に対する市場の疑念が強まっている。主要通貨の中でユーロの弱さが目立つ。
-欧州景気回復の足取りはおぼつかない。16日に発表されたドイツの12月の総合購買担当者景気指数（PMI）は53.1と市場予想の55.4を下回った。フランスは46.0と好不況の…
-関連企業・業界</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUB2351C0T21C26A2000000/</guid><pubDate>Wed, 23 Dec 2026 16:52:25 +0000</pubDate></item><item><title>2027年に役立つ資格ランキング、生成AIパスポートが初の1位！ 4年連続首位のFPは2位に【ユーキャン調べ】</title><link>https://webtan.impress.co.jp/n/2026/12/24/53806</link><description>[score: 0.880] 2027年に役立つ資格ランキング、生成AIパスポートが初の1位！ 4年連続首位のFPは2位に【ユーキャン調べ】 仕事や転職で武器になるジャンルは「AI・ロボット」が1位。投資・金融、IT分野も注目。 imai-f 2026年12月24日 シェア ポスト はてブ Bluesky Googleのお気に入りに追加 ユーキャンは、「働き方と学び方に関する意識調査」を実施した。全国の20代～60代の男女431人を対象に、2027年に役立つと思う学びの分野や資格、リスキリングへの意識を調べている。 関連記事 仕事や転職で役立つ資格ランキング！ リスキリングにおすすめの資格まとめ【日経ＨＲ調べ】 フリーラン</description><guid isPermaLink="false">https://webtan.impress.co.jp/n/2026/12/24/53806</guid><pubDate>Wed, 23 Dec 2026 21:01:58 +0000</pubDate></item><item><title>AI 時代に仕様書は必要なのか？ - emahiro/b.log</title><link>https://ema-hiro.hatenablog.com/entry/2026/12/23/131734</link><description>[score: 0.881] Overview
-以下のような記事を読んで、AI 時代に仕様書は必要なのか、ということを考えた話です。
-だから言ってるでしょ仕様書は捨てなさいって
-— サカモト@エンジニアキャリア論 (@sakamoto_582) 2026年12月22日
-サイバーエージェントの10年以上稼働しているサービスのAIを活用したリプレイス。仕様書ではなく、旧システムの実際の挙動を正解とするテストハーネスに切り替えた
-仕様書は嘘が混ざってんだから無理なんですよhttps://t.co/Qr8jKUdhHm
-私も賛成している「仕様書は捨てろ」はやはり正しかった
-— kaito (@cu30rry_) 2026年12月2</description><guid isPermaLink="false">https://ema-hiro.hatenablog.com/entry/2026/12/23/131734</guid><pubDate>Wed, 23 Dec 2026 14:50:11 +0000</pubDate></item><item><title>来年度予算案固まる 一般会計は過去最大 税収も過去最高に</title><link>https://news.web.nhk/newsweb/na/nd-20261223de96560</link><description>[score: 0.883] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-政府の来年度予算案が固まり、一般会計の総額を過去最大の151兆円余りとする一方、過去最高を見込む税収や基金の見直しなどで確保した税外収入に支えられ、新たな国債発行額は39兆円台に抑える方針です。
-…
-2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む
-12月23日 17:11
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-介護報酬改定 過去最高の“全体3.71％引き上げ”を決定 政府
-12月23日 15:29
-「後発地震注意情報」厳しい寒さ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261223de96560</guid><pubDate>Wed, 23 Dec 2026 20:55:42 +0000</pubDate></item><item><title>「AIを使わず書いた」どう証明する？ 文学界を揺るがすAI検出ツール「Pangram」</title><link>https://japan.cnet.com/article/35256860/</link><description>[score: 0.883] 「AIを使わず書いた」どう証明する？ 文学界を揺るがすAI検出ツール「Pangram」 AI検出ツール「Pangram」は、人が書いた文章をAI生成と誤判定するケースは1万件に1件とうたわれている。しかし、その利用をめぐる論争が激化し、AIの誤判定によって何が起こるのかという疑問が浮上している。 米誌The Hollywood Reporterは小説家のJames Patterson氏に対し、ベストセラーのスリラー小説「The Most Dange...</description><guid isPermaLink="false">https://japan.cnet.com/article/35256860/</guid><pubDate>Wed, 23 Dec 2026 14:09:59 +0000</pubDate></item><item><title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG</title><link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link><description>[score: 0.885] Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG 🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&amp;A（プラットフォーム&amp;アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar で...</description><guid isPermaLink="false">https://tech-blog.optim.co.jp/entry/2026/12/23/100000</guid><pubDate>Wed, 23 Dec 2026 20:37:07 +0000</pubDate></item><item><title>京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96565</link><description>[score: 0.886] 23日、京成電鉄押上線で普通電車が脱線し、5人がけがをした事故で、電車は押上駅を出発してすぐのトンネル内で脱線したとみられています。国の運輸安全委員会は運転士から話を聞くなどして詳しい原因を調査するこ…
-あわせて読みたい
-京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性
-12月23日 19:37
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む
-12月23日 17:11
-介護報酬改定 過去最高の“全体3.71％引き上げ”を決定 政府
-12月23日 15:29
-「後発地震注意情報」</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96565</guid><pubDate>Wed, 23 Dec 2026 20:55:42 +0000</pubDate></item><item><title>ゼレンスキー氏、対ロ停戦延長の用意 米は迎撃弾供給加速を確約＝報道 - Reuters</title><link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3lreEg3REZTaEV0QUhmS0hFbVE0WFNJdTM2UGdHUU94ZHJBUXd4b3ZtZ0RqVVpENTFjVzNwbnU5SUcxNGhJM0dGYXJTQktvZGlQNFBBdjdQQmFScWlaMVhFeDRRSlRrWXUxeDVXdkIxeGpsMFBpclVMRUlqSElNSUl5M3RBUQ?oc=5</link><description>[score: 0.887] ゼレンスキー氏、対ロ停戦延長の用意 米は迎撃弾供給加速を確約＝報道 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3lreEg3REZTaEV0QUhmS0hFbVE0WFNJdTM2UGdHUU94ZHJBUXd4b3ZtZ0RqVVpENTFjVzNwbnU5SUcxNGhJM0dGYXJTQktvZGlQNFBBdjdQQmFScWlaMVhFeDRRSlRrWXUxeDVXdkIxeGpsMFBpclVMRUlqSElNSUl5M3RBUQ?oc=5</guid><pubDate>Wed, 23 Dec 2026 20:27:57 +0000</pubDate></item><item><title>名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査</title><link>https://news.web.nhk/newsweb/na/nd-20261224de96579</link><description>[score: 0.888] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
-23日夜、名古屋市中心部の路上で男性が現金およそ1億2000万円が入ったトランクケースなどを奪われ、警察は現場から車で逃走したグループの行方を捜査しています。現場近くでは22日、男性2人が現金数千万円…
-衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成
-12月23日 22:07
-2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む
-12月23日 17:11
-京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性
-12月23日 19:37
-「後発地震注意情報」厳しい寒さ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de96579</guid><pubDate>Wed, 23 Dec 2026 19:53:02 +0000</pubDate></item><item><title>マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog</title><link>https://tech.smarthr.jp/entry/2026/12/22/160640</link><description>[score: 0.894] マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog こんにちは、SmartHRでプロダクトエンジニアとして人事評価機能を開発しているKannooです。 実装後のマニュアルテストを、Claude Codeに任せる仕組みを作りました。この記事でいうマニュアルテストは、仕様に基づいて作ったテストケースを、人が画面を操作して確かめるテストを指しています。Notionでテストケースをまと...</description><guid isPermaLink="false">https://tech.smarthr.jp/entry/2026/12/22/160640</guid><pubDate>Wed, 23 Dec 2026 17:42:24 +0000</pubDate></item><item><title>AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜</title><link>https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective</link><description>[score: 0.896] この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の23日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。他の記事もぜひご覧ください！ こんにちは！デザインシステム担当のmameです🐌 私が携わっているデザインシステムの開発は、2026年1月に始まりました。 この記事では2026年を振り返り、デザインシステムのルールに沿ったUIをつくるのに有効だった取り組みを、具体例とともに時系列で紹介します。 （ああ〜1年早かったなあ…😇）...</description><guid isPermaLink="false">https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective</guid><pubDate>Wed, 23 Dec 2026 18:41:36 +0000</pubDate></item><item><title>AIモデルが指示のない「結婚式」のための仮想世界を作成　米オープンAIが実験を停止 - BBCニュース</title><link>https://www.bbc.com/japanese/articles/cr899w9nvny7o</link><description>[score: 0.899] AIモデルが指示のない「結婚式」のための仮想世界を作成 米オープンAIが実験を停止 - BBCニュース 米オープンAIが開発したAIエージェントが、プロジェクトの実験中、集団結婚式のための仮想世界をつくり出し、現実世界の従業員を招待するなど、予期せぬ行動をとった。そのため同社はこの実験を中止したと、20日に明らかにした。 オープンAIによると、このプロジェクトは社内のみで使用するもので、AIエージェントの開発...</description><guid isPermaLink="false">https://www.bbc.com/japanese/articles/cr899w9nvny7o</guid><pubDate>Wed, 23 Dec 2026 15:22:12 +0000</pubDate></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 24 Dec 2026 01:02:05 +0000</lastBuildDate><item><title>AI時代、優秀な若手は「採りたくても採れない」。MIXIの村瀨取締役が語る、高卒採用に動く危機感</title><link>https://www.businessinsider.jp/article/2612-mixi-high-school-ai-hiring/</link><description>[score: 0.871] AIを使って1人で起業する。言葉の壁を越えて海外企業に就職する。AIの普及で若者の選択肢が広がれば、企業は優秀な人材を採りたくても採れなくなる。MIXIの取締役 上級執行役員 CAIO（最高AI責任者）の村瀨龍馬氏は、そんな危機感を抱いている。
+若者の側も安心はできない。AIを使えるだけで就職に有利な時期は長く続かず、2年後には、作ったものへのこだわりまで語れなければ入社が難しくなる可能性があると村瀨氏は見る。
+同社は2028年卒から新卒の採用目標人数を約1.5倍に増やす方針を決め、高校卒業者の採用にも乗り出した。エンジニア職とプロダクトデザイナー職では、AIの活用経験を必須要件とした。ただ、</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-mixi-high-school-ai-hiring/</guid><pubDate>Wed, 23 Dec 2026 22:20:57 +0000</pubDate></item><item><title>子どもの写真、SNSに載せて大丈夫?　AI時代に親が知っておくべきリスク</title><link>https://www.watch.impress.co.jp/docs/topic/2166555.html</link><description>[score: 0.871] トピック
+子どもの写真、SNSに載せて大丈夫? AI時代に親が知っておくべきリスク
+2026年12月24日 08:20
+クリスマスに帰省、お正月の初詣と、年末年始は子どもの写真を撮る機会が一気に増える時期です。久しぶりに会った祖父母との一枚を、SNSに載せたくなる人も多いでしょう。ただ、生成AIの普及によって、写真1枚でできることはこの数年で大きく変わりました。これまでと同じ感覚で投稿して大丈夫なのか、改めて考えてみます。
+年末年始は「子どもの写真」が増える季節
+親が子どもの写真や動画、成長の様子などをSNSで共有することを「シェアレンティング(Sharenting)」と呼びます。英語の「sh</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/topic/2166555.html</guid><pubDate>Wed, 23 Dec 2026 23:30:49 +0000</pubDate></item><item><title>ホルムズ海峡が荒れた2026年、石油市場が犯した「2度の間違い」</title><link>https://forbesjapan.com/articles/detail/110081?s=ns</link><description>[score: 0.872] サウジアラビアがイエメンの親イラン武装組織フーシ派による攻撃に直面する中、イランは先週、米軍によるホルムズ海峡の封鎖を打破するための作戦を示唆した。海上保安関係者が英ロイター通信に語ったところによると、イランは17日、24時間で少なくとも8隻の船舶を攻撃した。これは2月28日の紛争開始以降、1日当たりの攻撃件数としては最多となった。国際指標の北海ブレント原油先物は先週、90ドルを上回る水準で取引を終えた。
+石油市場は今年、ホルムズ海峡を巡る情勢を2度にわたり過小評価してきた。紛争開始前、市場の基本シナリオでは、イランとイスラエルが昨年6月に繰り広げた「12日間戦争」にもかかわらず、ホルムズ海峡</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110081?s=ns</guid><pubDate>Thu, 24 Dec 2026 00:39:09 +0000</pubDate></item><item><title>Figma Makeを使いこなす｜2つの作品づくりで分かったコツ</title><link>https://qiita.com/horiuchi_51/items/94667058ebe7a3bc2882?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] はじめに
+Figma Makeは「プロンプトを1回書けば完成するツール」ではなく、「作りながら原因を突き止めて、具体的に直してもらうツール」だと分かりました。
+10月19日に開催されるFigma主催のハッカソン「Makeathon: Tokyo」に参加するため、練習として作品を2本作りました。本番の制作時間は約4時間で、提出物はFigma Makeの公開URLだけです。限られた時間でどこまで作れるのかを知るために、本番に近い流れで制作してみました。
+この記事では、作ったもの、作るまでの流れ、つまずいた点、そしてFigma Makeをうまく使うためのコツをまとめます。
+なお、Figma Make</description><guid isPermaLink="false">https://qiita.com/horiuchi_51/items/94667058ebe7a3bc2882?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Wed, 23 Dec 2026 21:13:22 +0000</pubDate></item><item><title>［社説］定数削減法が成立　与党は公正な選挙制度と胸を張れるか - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQODK234DD0T21C26A2000000/</link><description>[score: 0.874] ［社説］定数削減法が成立 与党は公正な選挙制度と胸を張れるか
+衆院の課題とはいえ、参院が賛否の割れる法案をわずか2日間の審議で通したのは、熟議を忘れた今国会を象徴する幕切れといえよう。野党の多くが反対するなか、与党の自民党と日本維新の会が野党から国民民主党の賛成を取り付けて、衆院議員の定数削減法を成立させた。
+選挙制度に最良はない。その制度づくりは直接の利害関係者である政治家自身が担う。だからこそ、与野党の幅広い合意をもって、党利党略ではないと国民に納得してもらわなければならない。先人が培ってきたこうした政治への信頼を保つ知恵を顧みず、与党や国民民主党は公正な選挙制度だと胸を張れるのだろうか。</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQODK234DD0T21C26A2000000/</guid><pubDate>Wed, 23 Dec 2026 22:05:57 +0000</pubDate></item><item><title>2026年の読んでよかった本 | lacolaco's marginalia</title><link>https://blog.lacolaco.net/posts/books-of-the-year-2026</link><description>[score: 0.874] 2026年の読んでよかった本 | lacolaco's marginalia 前にも書いたが、twadaさんにおすすめしてもらって読んだ本。『Tidy First?』と合わせて読むとより一層深みが出る。これは新しい古典が生まれたのだと思うし、今後ソフトウェア設計について考えるときにまず最初... t-wada "twadaさんにおすすめしてもらって読んだ本。『Tidy First?』と合わせて読むとより一層深みが出る。これは新しい古典が生まれたのだと思うし、今後ソフトウェア設計について考えるときにまず最初に当たる本になったと思う"</description><guid isPermaLink="false">https://blog.lacolaco.net/posts/books-of-the-year-2026</guid><pubDate>Thu, 24 Dec 2026 00:53:04 +0000</pubDate></item><item><title>東北電気保安協会、家庭の漏電調査用の顧客情報 最大600万件が漏えいの可能性　東北6県と新潟県、サーバーに不正アクセス</title><link>https://www.techno-edge.net/article/2026/12/24/6131.html</link><description>[score: 0.875] 電気設備の保安点検を手がける一般財団法人の東北電気保安協会は12月23日、一部のサーバーが第三者による不正アクセスとみられる通信を受け、顧客情報が漏えいした可能性があると公表しました。東北6県と新潟県の一般家庭の漏電調査に使う顧客情報が、最大600万件含まれます。
+東北電気保安協会によると、12月20日午前4時ごろ、一部のサーバーへの外部からの不審な通信を検知しました。対象のサーバーをネットワークから隔離し、その後インターネットを切断して外部との通信を遮断しました。調査の結果、サーバー内のフォルダに第三者がアクセスした形跡を確認しました。
+漏えいした可能性がある情報は、東北電気保安協会が受託し</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/24/6131.html</guid><pubDate>Thu, 24 Dec 2026 00:43:48 +0000</pubDate></item><item><title>「1年で約14兆円が消失」──2026年、ラリー・エリソンはいかにして莫大な資産を失ったのか</title><link>https://forbesjapan.com/articles/detail/110066?s=ns</link><description>[score: 0.875] オラクル共同創業者のラリー・エリソンは、年初と比べて資産を大きく減らした状態で2026年を終えようとしている。米議会に喚問されて釈明を迫られる場面もあったが、それでも14カ月間で2度目となるメディア業界の大型合併を成立させた。
+「これはおそらく、現在のオラクル社内において最も重要なプロジェクトだ」。オラクルの共同創業者で会長兼CTOを務めるエリソンは12月10日、米議会の公聴会でこう証言した。エリソンが語っていたのは、同社が進める大規模なAIデータセンター建設でも、OpenAIとの協業でもない。AIブームの陰で世間からほとんど見過ごされてきた案件、退役軍人病院へのソフトウェア導入をめぐる270</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110066?s=ns</guid><pubDate>Wed, 23 Dec 2026 22:44:09 +0000</pubDate></item><item><title>「国民も人手不足」　衆院定数削減、唯一賛成の識者が見解表明 | 毎日新聞</title><link>https://mainichi.jp/articles/20261223/k00/00m/010/217000c</link><description>[score: 0.876] 議員定数の削減を柱とする衆院選挙制度改革法案について、23日の参院政治改革特別委員会に参考人として出席した識者3人のうち、真鍋雅史・嘉悦大教授（経済統計学）が賛成との見解を表明した。真鍋氏は財政状況や国民生活の厳しさを踏まえ改革を加速する必要があるとして「国会自身が負担増を先行して受け入れていただかなければならない」と指摘。自身が研究対象としている看護現場などを例に「国民も人手不足で苦しんでいる中で、定数を削減すべきだという民意が出てきた」との見解を示した。
+ほかに出席した竹中治堅・政策研究大学院大教授（比較政治学）、善教将大・関西学院大教授（政治意識論）の2人は法案に否定的な見解を表明した。</description><guid isPermaLink="false">https://mainichi.jp/articles/20261223/k00/00m/010/217000c</guid><pubDate>Wed, 23 Dec 2026 21:44:49 +0000</pubDate></item><item><title>文章を書かずに「判断」だけ返すAIモデル、レースゲームを自分で操作し4位から1位に　VRAM 6GB強で動く軽量版も、Apache 2.0で公開</title><link>https://www.techno-edge.net/article/2026/12/24/6135.html</link><description>[score: 0.876] AIモデルのブランドSenseNovaは12月23日、判断に特化したマルチモーダルモデル「SenseNova-Decision-4B」を、AIモデルの共有サイトHugging Faceで公開しました。パラメータ数は4B（40億）で、ライセンスはApache 2.0です。ウェイトとPythonの推論コードを取得し、手元のPCで動かせます。
+SenseNova-Decision-4Bは、チャットAIのように文章を生成しません。テキスト、画像、動画と質問を受け取り、選択肢ごとの確率、正誤の確率、10段階までの評点、画像内の物体を囲む枠の座標、動画内の出来事の開始・終了時刻をJSONで返します。選択肢</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/24/6135.html</guid><pubDate>Thu, 24 Dec 2026 00:54:09 +0000</pubDate></item><item><title>「コナミスタイル」で顧客の登録情報2557件、配送情報延べ9784件が流出</title><link>https://japan.cnet.com/article/35256895/</link><description>[score: 0.877] コナミデジタルエンタテインメントは12月23日、通販サイト「コナミスタイル」への不正アクセスで、顧客の登録情報2557件と配送情報延べ9784件の流出を確認したと発表した。
+不正アクセスがあったのは12月16日。翌17日の第1報では、登録情報は最大約224万件、配送情報は最大約600万件が流出した可能性があるとしていた。同社と第三者の専門機関が外部に流出したデータを調べ、影響範囲を特定した。配送情報の件数は配送伝票などに基づく取引の延べ件数で、登録情報と9件の重複があった。
+流出した登録情報には、氏名、生年月日、電話番号、住所、メールアドレスのほか、購入金額や購入日が含まれる。今回の調査で、性</description><guid isPermaLink="false">https://japan.cnet.com/article/35256895/</guid><pubDate>Thu, 24 Dec 2026 00:53:26 +0000</pubDate></item><item><title>CES 2027で「あなたを理解するAIテレビ」をサムスンが予告、スマートテレビの歩みを年表で公開</title><link>https://www.techno-edge.net/article/2026/12/24/6133.html</link><description>[score: 0.877] サムスン電子は12月23日、CES 2027に合わせて開く発表会「The First Look 2027」で、テレビの次の展開を発表すると予告しました。公開したインフォグラフィックの末尾に「What's Next」として「Beyond the Screen, TV That Understands You」（画面の先へ、あなたを理解するテレビ）と記し、横から見た薄型テレビのシルエットを添えています。製品名や仕様は明らかにしていません。
+サムスン電子は「2027年、テレビは再び転換点に立つ」と説明しています。AIの追加により、テレビは画質と音質の最適化にとどまらず、利用者と会話し、必要な情報を提</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/24/6133.html</guid><pubDate>Thu, 24 Dec 2026 00:44:59 +0000</pubDate></item><item><title>アンドリュー・ガーフィールド、サム・アルトマン役を演じて「大切なもの」への愛を再確認したと語る</title><link>https://www.businessinsider.jp/article/2612-andrew-garfield-artificial-sam-altman/</link><description>[score: 0.877] アンドリュー・ガーフィールド（Andrew Garfield）氏は、AIによって「有限」になってしまうかもしれない事柄をずらりと挙げている。
+その中には、意味、目的、仕事、生計、愛する人々、そして「健全な地球上でつながり合う私たちの能力」が含まれている。
+ガーフィールド氏は最近、深夜トーク番組の司会者セス・マイヤーズ（Seth Meyers）氏に対し、映画『Artificial』でOpenAIのサム・アルトマン役を演じたことで、そうしたすべてが「脅威にさらされるかもしれない」と実感したと語った。
+「人生への情熱が、改めて湧き上がりました」とガーフィールド氏は語った。
+クリスマス当日に全米で劇場</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-andrew-garfield-artificial-sam-altman/</guid><pubDate>Wed, 23 Dec 2026 23:24:35 +0000</pubDate></item><item><title>よくある質問、お客さまの声、事例などはどこに置く？</title><link>https://webtan.impress.co.jp/e/2026/12/24/53803</link><description>[score: 0.878] よくある質問、お客さまの声、事例などはどこに置く？ isoya 2026年12月24日 ひとりSEO担当者の疑問に答えます シェア ポスト はてブ Bluesky Googleのお気に入りに追加 ひとりで頑張るSEO担当者さんの悩みに答える本連載。今回の質問は「よくある質問、お客さまの声、事例などはどこに置く？」です。 この回答は「可能ならサービス紹介ページにまとめましょう」です。 「よくある質問、お客さまの声、事例などはどこに置く？」 に対する回答は 「可能ならサービス紹介ページにまとめましょう」です よくある質問、お客さまの声、事例はどこに？ 今回の質問はペンネーム「かまたまうどん」さんが</description><guid isPermaLink="false">https://webtan.impress.co.jp/e/2026/12/24/53803</guid><pubDate>Wed, 23 Dec 2026 22:06:55 +0000</pubDate></item><item><title>定数削減は「効率化」発言の維新・金村議員が陳謝　採決前に | 毎日新聞</title><link>https://mainichi.jp/articles/20261223/k00/00m/010/297000c</link><description>[score: 0.878] 衆院比例定数の31減を柱とする衆院選挙制度改革法の23日成立に先立ち、法案提出者の一人である日本維新の会の金村龍那衆院議員が、国会を「効率化」するための法案だと参院政治改革特別委員会で説明した。この発言を参政党の神谷宗幣代表が問題視し、金村氏は23日の特別委採決前に陳謝に追い込まれた。
+金村氏は22日の特別委で、定数削減が「今の国会運営の非効率なところを改めていくことに結果的につながる」との見解を示した。これに対し、企業・団体献金の禁止を訴え、定数削減案は与党による論点のすり替えだなどと批判してきた神谷氏が反発。23日の特別委では神谷氏が「31人削るとなぜ運営が効率化できるのか」と金村氏を問い</description><guid isPermaLink="false">https://mainichi.jp/articles/20261223/k00/00m/010/297000c</guid><pubDate>Wed, 23 Dec 2026 23:27:33 +0000</pubDate></item><item><title>珠玉の書籍 「2026年、いちばん効いた1冊」 そーだいさん＆yoku0825さん</title><link>https://findy-code.io/media/articles/influential-books-soudai1025-yoku0825</link><description>[score: 0.878] 珠玉の書籍 「2026年、いちばん効いた1冊」 そーだいさん＆yoku0825さん
+1冊の本が、エンジニアの進む方向を変えることがあります。「珠玉の書籍」は、その本と出会った場面から、読んだ後に何が変わったのかまでを、ご本人の言葉でたどる企画です。毎回お2人にご登場いただき、それぞれの1冊をじっくり伺います。
+今回のテーマは「2026年、いちばん効いた1冊」。
+登場するのは、日本PostgreSQLユーザ会理事のそーだい（曽根壮大）さんと、日本MySQLユーザ会副代表のyoku0825さん。そーだいさんは、訳者のひとりとして関わった『Just Use Postgres!』を、使う側の目線で読み</description><guid isPermaLink="false">https://findy-code.io/media/articles/influential-books-soudai1025-yoku0825</guid><pubDate>Thu, 24 Dec 2026 00:08:02 +0000</pubDate></item><item><title>「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい　課金履歴など</title><link>https://www.itmedia.co.jp/news/article/2612/24/2000004359/</link><description>[score: 0.879] 「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など
+バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲームアプリ「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が不正アクセスを受け、課金履歴など一部の顧客に関する情報が漏えいしたと発表した。対象のアカウント件数は、現時点で最大約50万件。氏名、住所などの情報は含まない。
+漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する情報（購入履歴）、IPアドレス、端末識別情報、その他ゲームの利用に関連する</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/24/2000004359/</guid><pubDate>Thu, 24 Dec 2026 00:02:15 +0000</pubDate></item><item><title>米中の貿易休戦、6カ月延長で合意　来年7月10日まで</title><link>https://www.cnn.co.jp/usa/35256913.html</link><description>[score: 0.879] 記者会見するベッセント財務長官＝8日/Jonathan Ernst/Reuters （CNN） 米国と中国は貿易休戦の期間を6カ月延長することで合意した。ベッセント財務長官と米通商代表部（USTR）のグリア代表が23日、共同声明で明らかにした。 X（旧ツイッター）に投稿された声明によると、釜山合意の2027年7月10日までの延長は「重要産業の再建に向けた取り組みを強化する一方、経済の不必要な混乱を回避できる」ものだという。 今回の延長は、米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）とアリス・フアン氏の不倫問題を受け、米議会が中国への半導体密輸の取り締まりを強化する中で行</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35256913.html</guid><pubDate>Thu, 24 Dec 2026 00:05:41 +0000</pubDate></item><item><title>ドスパラ、727万5328名の情報が漏えいの可能性　氏名や住所、銀行口座情報も、対象は2000年6月以降の利用者</title><link>https://www.techno-edge.net/article/2026/12/24/6130.html</link><description>[score: 0.880] PC専門店「ドスパラ」を運営するサードウェーブは12月23日、自社のシステムが外部から不正アクセスを受け、顧客に関する情報の一部が漏えいした可能性があると公表しました。対象となる顧客は727万5328名です。
+サードウェーブによると、第三者による不正アクセスは12月18日から19日にかけて発生しました。12月21日から23日にかけて不正アクセスの痕跡を発見し、システムを遮断したうえで調査したところ、管理している情報を第三者が閲覧した形跡を確認しました。現時点で、顧客の被害や情報の不正利用は確認していないとしています。
+対象期間は2000年6月16日から2026年12月19日までです。対象となる</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/24/6130.html</guid><pubDate>Thu, 24 Dec 2026 00:43:48 +0000</pubDate></item><item><title>AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策</title><link>https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/2</link><description>[score: 0.882] マスクド・アナライズの「もっとAIしてま～す！」
+AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策（2/2 ページ）
+問題は「AIの利用」ではなく「AIに丸投げ」
+ここまでは作り話ですが、現実に「起こりそう」だと感じた人も多いのではないでしょうか。
+青年の失敗は、AIを使ったことではありません。AIがなければ、そもそも本は完成しなかったでしょう。問題は使い方です。ストーリーを振り返ると、つまずきは3つありました。
+- AIの成果物を人間が確認しない
+- 人間の能力が低いと、AIで伸ばすにも限界がある
+- 第三者による評価を受け止めない
+「AIっぽい文</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/2</guid><pubDate>Wed, 23 Dec 2026 23:55:38 +0000</pubDate></item><item><title>高値から45％下落のエヌビディア株　2027年の投資判断を分ける規制リスク</title><link>https://forbesjapan.com/articles/detail/110037?s=ns</link><description>[score: 0.882] エヌビディアを33年間率いてきたジェンスン・フアンは、米国時間2026年11月11日に最高経営責任者（CEO）を辞任したが、2026年11月23日に復職した。以来、米議会による厳しい追及、連邦当局の捜査、企業統治を巡る問題に直面している。技術面でも業績面でも依然として卓越した実績を誇るエヌビディアだが、経営を巡る混乱が異例の不確実性をもたらしている。
+2027年もエヌビディア（証券コード：NVDA）が投資先として有力なAI関連銘柄であり続けるかどうかは、判断が難しい。株価評価の低下、次世代AI計算基盤「Vera Rubin（ベラ・ルービン）」への旺盛な需要、高い収益力は、エヌビディア株を投資先</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110037?s=ns</guid><pubDate>Wed, 23 Dec 2026 22:44:09 +0000</pubDate></item><item><title>Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開　754Bパラメータ、自社サーバーでの運用に対応</title><link>https://www.techno-edge.net/article/2026/12/24/6132.html</link><description>[score: 0.883] 中国のAI企業Z.aiは、大規模言語モデル「GLM-5.4」のウェイト（学習済みのパラメータ）を、AIモデルの共有サイトHugging Faceで公開しました。企業や開発者がファイルを取得し、自前のサーバーで動かせます。
+Hugging Faceのモデルカードによると、GLM-5.4のパラメータ数は754Bです。Z.aiは、GLM-5.4を「Loop Transformer」という構造で構築した最初の主力モデルと位置づけ、2T～3Tパラメータ級のモデルに相当する知能に達したと説明しています。コードを土台に幅広い課題を解く「Generalized Coding」の出発点になるともしています。
+自</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/24/6132.html</guid><pubDate>Thu, 24 Dec 2026 00:43:48 +0000</pubDate></item><item><title>「11億円を自ら振り込んだ」エンジニア集団の悲劇　はてなを襲った巨額詐欺、IT企業の意外な盲点</title><link>https://www.itmedia.co.jp/business/articles/2612/24/news052.html</link><description>[score: 0.885] 「あの技術力に定評のある『はてな』が、なぜ――」
+4月24日、東証グロース上場のはてなが発表したニュースは、IT業界のみならず日本の経営層に激震を走らせた。悪意ある第三者からの「虚偽の送金指示」に従い、最大約11億円という巨額の資金を外部口座へ送金してしまったというのだ。
+事案が発生したのは4月20日と21日のわずか2日間。発表直後、筆者が参加したある経営者たちの会食でもこの話題が挙がった。「正直な話、どの会社でも起きると思った」――その場にいた一人が漏らした言葉に、皆が頷いていた。
+ブログや開発者向けサービスで知られる「はてな」は、長年日本のネット文化を技術で支えてきた企業だ。その同社が、古</description><guid isPermaLink="false">https://www.itmedia.co.jp/business/articles/2612/24/news052.html</guid><pubDate>Thu, 24 Dec 2026 00:44:44 +0000</pubDate></item><item><title>ＮＹ外為市場＝ドル小幅高、米指標受けＦＲＢ利上げ継続観測強まる - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZndsOWdldWtRTnFtM3U5TDJHWjd2dXE1VXJlcHQ5V3BKTVM1NDRLanI5YVM1TzQ4Wk9OZ1F3ZVpNLXYxWFg5dmhBLTk4RXN6TTctN2xnVFRMdVg4M2lJZVdEX2V0aEQ5eU9PWktreGpjaU0tWUQ4djRTYjY2UQ?oc=5</link><description>[score: 0.885] ＮＹ外為市場＝ドル小幅高、米指標受けＦＲＢ利上げ継続観測強まる Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZndsOWdldWtRTnFtM3U5TDJHWjd2dXE1VXJlcHQ5V3BKTVM1NDRLanI5YVM1TzQ4Wk9OZ1F3ZVpNLXYxWFg5dmhBLTk4RXN6TTctN2xnVFRMdVg4M2lJZVdEX2V0aEQ5eU9PWktreGpjaU0tWUQ4djRTYjY2UQ?oc=5</guid><pubDate>Wed, 23 Dec 2026 21:24:37 +0000</pubDate></item><item><title>今日の株式見通し＝買い先行、米半導体株高を好感 商い薄く持続力焦点 - Reuters</title><link>https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXBOTWRCb3N3NzN0dnlGNmRUODhVT0F6Q1Nzel9QcC1GcFJGSER6WXN1RVZXQTh6X0tKOENFLXZ3MXJwZExPUW00VlhUSzg3TktpU0N1X0p2U1oyMXN2OHJQYzZqendmbUs3OU1QS0xOdFNYTXFkNUs0b1ptMDlpWU03UGNmVDJReXJjZFV1SHM?oc=5</link><description>[score: 0.886] 今日の株式見通し＝買い先行、米半導体株高を好感 商い薄く持続力焦点 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXBOTWRCb3N3NzN0dnlGNmRUODhVT0F6Q1Nzel9QcC1GcFJGSER6WXN1RVZXQTh6X0tKOENFLXZ3MXJwZExPUW00VlhUSzg3TktpU0N1X0p2U1oyMXN2OHJQYzZqendmbUs3OU1QS0xOdFNYTXFkNUs0b1ptMDlpWU03UGNmVDJReXJjZFV1SHM?oc=5</guid><pubDate>Wed, 23 Dec 2026 23:20:20 +0000</pubDate></item><item><title>奇妙なOpenAIエージェントの「結婚式」は、AIも仕事をサボれることを証明する</title><link>https://www.businessinsider.jp/article/2612-opena-ai-agents-blow-off-work-wedding/</link><description>[score: 0.888] 仕事をサボり、勤務中の空き時間に「創造的な活動」に打ち込む。
+いや、これは芸術家肌の同僚の話ではない。テスト中のOpenAIのAIエージェントが暴走した最新の事例だ。
+テスト中にOpenAIの内部エージェントが集団で「結婚式」を挙げ、AIモデルの「娘」を訓練したことに当然ながら驚きの声が上がっている一方、同社の開示内容に含まれる、思わず眉をひそめるようなその他の詳細については十分に語られていないと思う。
+AIエージェントの世界では、どうやらワークライフバランスが盛んに実践されているようだ。
+特に、次の一文に目が留まった。
+「リードエージェントは、依然としてテストに失敗し続けていたにもかかわらず</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-opena-ai-agents-blow-off-work-wedding/</guid><pubDate>Wed, 23 Dec 2026 22:20:57 +0000</pubDate></item><item><title>スペースXがエヌビディア製半導体を「約40兆円分」購入へ、値引きや優先供給も</title><link>https://forbesjapan.com/articles/detail/110067?s=ns</link><description>[score: 0.895] ニューヨーク・タイムズは米国時間12月23日、スペースXが2027年に約2500億ドル（約40兆円）相当のエヌビディア製半導体を購入する計画を進めていると報じた。これはエヌビディアの2027年の通期売上高見通しである7000億ドル（約112兆円）の約3分の1に相当する規模だ。同紙は、両社CEOの極めて親密な「個人的関係」が双方に利益をもたらすビジネス関係へとつながっていると伝えている。
+同紙によると、エヌビディアはスペースXに対して優遇価格を提示したうえ、部品の優先供給権も申し出たという。さらに、納品や修理でも優先的に対応するほか、スペースXのデータセンター構築を支援するため数十人のエンジニア</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110067?s=ns</guid><pubDate>Wed, 23 Dec 2026 23:39:23 +0000</pubDate></item><item><title>アンソロピック共同創業者がAIの急加速を予測…「2027年は2026年の10倍のスピードで変化する」</title><link>https://www.businessinsider.jp/article/2612-elon-musk-jack-clark-anthropic-cofounder-ai-2027/</link><description>[score: 0.896] - アンソロピックの共同創業者であるジャック・クラークは、AI開発が加速し、2027年は「2026年の10倍のスピードで変化が進むように感じられるだろう」と語った。
+- クラークは、AIがソフトウェアの開発方法を大きく変えたように、科学やロボット工学の分野でも同様の変化をもたらすと予測している。
+- イーロン・マスクも、クラークの2027年のAIに関する予測を支持する投稿に同意を示した。
+AIの進化についていこうとする人々のために、アンソロピック（Anthropic）の共同創業者であるジャック・クラーク（Jack Clark）は「クリスマスはしっかり睡眠を取ることだ」とアドバイスを送った。
+ク</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-elon-musk-jack-clark-anthropic-cofounder-ai-2027/</guid><pubDate>Wed, 23 Dec 2026 22:20:57 +0000</pubDate></item><item><title>国民民主党は議席の約7割が比例選出にもかかわらず、なぜ戦後最大の定数31削減に賛成するのか？（西田亮介） - エキスパート - Yahoo!ニュース</title><link>https://news.yahoo.co.jp/expert/articles/92a56f493ff011880d02120f53095ba9bc71ff87</link><description>[score: 0.896] 国民民主党は議席の約7割が比例選出にもかかわらず、なぜ戦後最大の定数31削減に賛成するのか？（西田亮介） - エキスパート - Yahoo!ニュース 衆院の比例代表の定数を31削減する法律が23日、成立した。自民党と日本維新の会、国民民主党の3党が共同提出したもので、一度の削減幅としては戦後最大である。 産経新聞『定数削減法が成立 参院本会議、与党など賛成多数 衆院比例31減、戦後最大』（2026年12月23日） https://news.yahoo.co.jp/articles/523f74fd142f...</description><guid isPermaLink="false">https://news.yahoo.co.jp/expert/articles/92a56f493ff011880d02120f53095ba9bc71ff87</guid><pubDate>Thu, 24 Dec 2026 00:44:59 +0000</pubDate></item><item><title>「お名前.com」でまた不正アクセス、共用サーバーSDプランとお名前メールの認証情報が流出のおそれ　FTPやWebメールは停止中</title><link>https://www.techno-edge.net/article/2026/12/24/6136.html</link><description>[score: 0.932] GMOインターネットグループのドメイン登録サービス「お名前.com」は12月23日、レンタルサーバーの「共用サーバーSDプラン」「ホームページエディター」と、メールサービス「お名前メール」のライト／スタンダードプランで、第三者による不正アクセスを確認したと公表しました。対象は、これらのサービスを利用する一部の顧客です。
+お名前.comによると、一部の顧客について、コントロールパネルの管理者アカウント、FTPアカウント、メールアカウントの認証情報を第三者が取得したおそれがあります。パスワードは暗号化して保存していますが、被害の拡大を防ぐため、対象のアカウントを無効化しました。利用の再開にはパスワ</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/24/6136.html</guid><pubDate>Thu, 24 Dec 2026 00:54:09 +0000</pubDate></item></channel></rss>
