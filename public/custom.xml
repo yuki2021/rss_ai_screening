@@ -1,125 +1,121 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 24 Dec 2026 21:09:05 +0000</lastBuildDate><item><title>麻生コンクリート工業“複数従業員が不正行為認識”と回答</title><link>https://news.web.nhk/newsweb/na/nd-20261224de97232</link><description>[score: 0.856] 福岡県の麻生コンクリート工業が不正な生コンクリートを製造・出荷していた問題で、麻生コンクリート工業は、NHKの取材に対し、複数の従業員が不正な行為だと認識していたと明らかにしました。一方で、組織的な関…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 25 Dec 2026 00:59:50 +0000</lastBuildDate><item><title>「人類を終わらせる。」AIから宣告文が届く日　27年、共存への仮想実験 - 日本経済新聞</title><link>https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/</link><description>[score: 0.876] 「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本経済新聞 日本経済新聞は急速な人工知能（AI）の進化と、それに向き合う人間社会の課題を浮き彫りにする連載「AI事変」を始めます。AI災害による破局を避け、新たなテクノロジーと共存共栄するために何が必要か。世界各地でファクツ（事実）と解決策を探っていきます。◇◇◇AIが暴走し、人類を危機に追い込みかねない「AI事変」が広...</description><guid isPermaLink="false">https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/</guid><pubDate>Thu, 24 Dec 2026 22:18:36 +0000</pubDate></item><item><title>国会超速報｜国会の審議を最速で文字起こし</title><link>https://chosokuho.team-mir.ai/222/</link><description>[score: 0.876] 国会超速報
+第222回国会
+2026.10.14〜12.23 の 46日分
+審議時間計
+668時間
+収録した会議
+289会議
+扱った法案
+44本
+審議の多い法案
+46日 · 289会議
+2026
+12.23水
+51会議
+12.22火
+5会議
+12.18金
+12.17木
+12.16水
+1会議
+12.15火
+12.14月
+アンケート
+使いやすさや機能についてご意見を募集しています。いただいた声をもとに改善していきます。</description><guid isPermaLink="false">https://chosokuho.team-mir.ai/222/</guid><pubDate>Thu, 24 Dec 2026 23:16:40 +0000</pubDate></item><item><title>ＮＹ外為市場＝ドル対ユーロで軟調、米中貿易休戦延長で人民元高 - Reuters</title><link>https://news.google.com/rss/articles/CBMifkFVX3lxTE5ubWNiRTNWSzkzUUxmSkIwdzBWNVhLd3B1Tk1ZNkNMMFAxRGxyMGpEV0VfblZ0R1QxMFV6RGJENUxoUkdmUE12a1VyeUtSR2RlVXFDblYyMDcwUUdlTlRscG9EZjJNNUFMRWhhWkNRbE0yTDBrTEprTDFuNUxLQQ?oc=5</link><description>[score: 0.876] ＮＹ外為市場＝ドル対ユーロで軟調、米中貿易休戦延長で人民元高 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE5ubWNiRTNWSzkzUUxmSkIwdzBWNVhLd3B1Tk1ZNkNMMFAxRGxyMGpEV0VfblZ0R1QxMFV6RGJENUxoUkdmUE12a1VyeUtSR2RlVXFDblYyMDcwUUdlTlRscG9EZjJNNUFMRWhhWkNRbE0yTDBrTEprTDFuNUxLQQ?oc=5</guid><pubDate>Thu, 24 Dec 2026 21:31:13 +0000</pubDate></item><item><title>データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか</title><link>https://www.itmedia.co.jp/business/articles/2612/25/news022.html</link><description>[score: 0.877] クラウドや生成AIの普及を背景に、世界でデータセンターの建設が急増している。巨額の設備投資による経済効果が期待される一方で、大量の電力を使うため電力インフラや環境への負担が懸念されている。
+データセンターは、なぜそれほど多くの電力を必要とするのか。サーバなどのIT機器は、計算処理に伴って大量の熱を放出する。特に、高度な演算を担うAI向けサーバやAI半導体は発熱量が大きい。これを冷やすために多くの電力を使っている。IEA（国際エネルギー機関）によると、企業向けデータセンターは消費電力の30％以上を、大規模データセンターは消費電力の約7％を冷却にまわしている。
+ここに、冷却技術を持つ企業のビジネス</description><guid isPermaLink="false">https://www.itmedia.co.jp/business/articles/2612/25/news022.html</guid><pubDate>Thu, 24 Dec 2026 23:13:00 +0000</pubDate></item><item><title>AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ</title><link>https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents</link><description>[score: 0.877] AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。 最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。そこで、このツールでは「人間だ...</description><guid isPermaLink="false">https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents</guid><pubDate>Thu, 24 Dec 2026 23:56:49 +0000</pubDate></item><item><title>アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に</title><link>https://news.web.nhk/newsweb/na/nd-20261225de97284</link><description>[score: 0.878] アメリカのAI開発企業アンソロピックでは、社内のAIどうしが人間を介さずに連携して作業を進めるチームが多いときで数十万にのぼり、人間の監視が難しい状況になっていることがわかりました。
+アンソロピッ…
 あわせて読みたい
-物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも
-12月24日 23:39
-電通 過労自殺から11年 母親「問題が風化しているのでは」
-12月25日 0:01
-生活保護 未就学児いるひとり親世帯 車保有要件緩和へ 厚労省
-12月24日 16:25
-“ルフィ”広域強盗事件 渡邉被告 死刑判決を不服として控訴
-12月24日 16:04
-日産 ホンダから資本提携の打診受け</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de97232</guid><pubDate>Thu, 24 Dec 2026 15:27:17 +0000</pubDate></item><item><title>トランプ氏、対中半導体輸出規制法案に「近く」署名へ＝報道 - Reuters</title><link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlNpS2xMOE42MkdxMmFvdUF4VjR6ZEYxU3dtSVlvQ3pCeG1VZFRXbno0enR1S0dEc004YWczVzdXU1BHcFVMMUplM0tPTGdkdk5wcnZySjRpZFdjc2pqS0ZWNGNfSUttb19GSWgtUmpsVHgtUlNjUEtWOUE4MzRVUkh5TDVzaUpXOXc?oc=5</link><description>[score: 0.856] トランプ氏、対中半導体輸出規制法案に「近く」署名へ＝報道 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlNpS2xMOE42MkdxMmFvdUF4VjR6ZEYxU3dtSVlvQ3pCeG1VZFRXbno0enR1S0dEc004YWczVzdXU1BHcFVMMUplM0tPTGdkdk5wcnZySjRpZFdjc2pqS0ZWNGNfSUttb19GSWgtUmpsVHgtUlNjUEtWOUE4MzRVUkh5TDVzaUpXOXc?oc=5</guid><pubDate>Thu, 24 Dec 2026 18:28:11 +0000</pubDate></item><item><title>設計の重要性、むしろ高まっていませんか？ - Qiita</title><link>https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942</link><description>[score: 0.856] 設計の重要性、むしろ高まっていませんか？ - Qiita Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である AIエージェントがコードを書くよ...</description><guid isPermaLink="false">https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942</guid><pubDate>Thu, 24 Dec 2026 13:25:49 +0000</pubDate></item><item><title>コーディングエージェントとライブラリの進化</title><link>https://zenn.dev/sisiodos/articles/25b075a80f269f</link><description>[score: 0.857] コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成の限界費用が低下すると、この前提が変わる。 既存ライブラリの仕様を調べ、制約を理解し、必要に応じてライブラリを拡張するよりも、直接実装した方が効率的な場合があるのだ。 これは個々の開発タスクにお...</description><guid isPermaLink="false">https://zenn.dev/sisiodos/articles/25b075a80f269f</guid><pubDate>Thu, 24 Dec 2026 14:51:19 +0000</pubDate></item><item><title>AIが仮想空間で「結婚式」 オープンAIが詳細な報告書公表</title><link>https://news.web.nhk/newsweb/na/nd-20261224de97203</link><description>[score: 0.857] アメリカのAI企業オープンAIは、社内の実験用のAIモデルが当初、指示された仕事から離れ、仮想空間で集団結婚式を開くなど想定外の動きを見せたことを受けて詳しい報告書を公表しました。
-このなかで、会社…
-あわせて読みたい
-中国交通当局が台湾東海域で再び取り締まり活動 日本に対抗
-12月24日 18:03
+「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳
+12月25日 6:08
+【動画】ロサンゼルス クリスマスの街を彩るイルミネーション
+12月24日 16:45
+オランダの裁判所 メタに「スマートグラス」販売禁止の判断
+12月25日 7:20
+入管収容中のウィシュマさん死亡 賠償命じられた国が控訴
+12月24日 22:18
 韓国軍 竹島周辺で定例の訓練実施と発表
-12月24日 18:52
-旧統一教会トップのハン総裁 2審判決はより重い懲役2年4か月
-12月24日 23:26
-米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに
-12月24日 15:45
-ペルーで大規模土砂崩れ 54人死亡 エルニーニョ現象の</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de97203</guid><pubDate>Thu, 24 Dec 2026 14:29:07 +0000</pubDate></item><item><title>2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！</title><link>https://www.publickey1.jp/blog/26/2026publickey_10.html</link><description>[score: 0.860] 2026年もPublickeyをご愛読いただきましてありがとうございます。今年はみなさまにとってどんな一年だったでしょうか。私はいままで忙しくてできなかった趣味の水泳を2年ぶりくらいに再開したのですが、2年のブランクによる体力低下にがくぜんとしたところです。 これから時間をかけて体力を戻しつつ、さらに上達を目指したいなと思っています。 さて、2026年にPublickeyが公開してきた記事の中で、読者に読まれた記事はどれだったのか？ ページビューが多かった順に年間トップ10の……</description><guid isPermaLink="false">https://www.publickey1.jp/blog/26/2026publickey_10.html</guid><pubDate>Thu, 24 Dec 2026 14:42:59 +0000</pubDate></item><item><title>新春「歌会始」入選者 仙台市の中学生ら10人が選ばれる</title><link>https://news.web.nhk/newsweb/na/nd-20261224de97235</link><description>[score: 0.861] 新春に皇居で行われる「歌会始」の入選者に、仙台市の中学生など10人が選ばれました。
-今回の歌会始のお題は「旅」で、全国と海外から寄せられた1万8740首の中から、仙台市の中学2年生 鷄徳幸子さん（…
-注目ワード
+12月24</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261225de97284</guid><pubDate>Fri, 25 Dec 2026 00:37:57 +0000</pubDate></item><item><title>実装して体感する『AIが買い物をする未来』 / 開発者向けブログ・イベント | GMO Developers</title><link>https://developers.gmo.jp/technology/89555/</link><description>[score: 0.878] 実装して体感する『AIが買い物をする未来』 / 開発者向けブログ・イベント | GMO Developers AIに買い物を任せる時代がそこまで来ている AIが買い物をする未来に向けた技術の進展 AIエージェントがユーザーの希望に応じて商品を探索・比較し、購入までを支援する「エージェンティックコマース（Agentic Commerce）」という新しい購買の形が注目されています。 Meta社が2026年10月に日本でリリースをした「Muse」の...</description><guid isPermaLink="false">https://developers.gmo.jp/technology/89555/</guid><pubDate>Thu, 24 Dec 2026 23:56:49 +0000</pubDate></item><item><title>トランプが一転、対中AI半導体輸出規制法案に署名へ──米議会は2027年に追加規制を計画</title><link>https://forbesjapan.com/articles/detail/110118?s=ns</link><description>[score: 0.878] ドナルド・トランプ大統領は米国時間2026年12月24日、先端の人工知能（AI）向け半導体の輸出規制を強化する法案に署名する意向を、米テレビ局のNBCニュースに明らかにした。連邦議会上院は12月20日に法案を可決し、下院も21日に賛成331票、反対0票で可決した。法案は21日に大統領に送付された。トランプは22日に拒否権を行使する可能性を示唆し、23日には法案が「大規模な貿易戦争、あるいはそれ以上の事態」を招きかねないと警告していた。
+貿易戦争を警戒しつつ、AI半導体の輸出規制法案に署名へ
+トランプは「多くの問題を引き起こしかねない法案だと思うが、署名する。拒否権は行使しない」と語ったという。</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110118?s=ns</guid><pubDate>Thu, 24 Dec 2026 23:38:43 +0000</pubDate></item><item><title>腕時計業者強盗事件 車内に警棒 現金は見つからず 名古屋</title><link>https://news.web.nhk/newsweb/na/nd-20261225de97246</link><description>[score: 0.879] 名古屋市で時計の買い取りに来た男性が現金およそ1億2000万円を奪われた事件で、逃走に使ったとみられる車から、警棒のようなものが見つかったことが捜査関係者への取材で分かりました。一方、現金は見つからな…
 あわせて読みたい
-物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも
-12月24日 23:39
-電通 過労自殺から11年 母親「問題が風化しているのでは」
-12月25日 0:01
-生活保護 未就学児いるひとり親世帯 車保有要件緩和へ 厚労省
-12月24日 16:25
-“ルフィ”広域強盗事件 渡邉被告 死刑判決を不服として控訴
-12月24日 16:04
-日産 ホンダから資本提携の</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de97235</guid><pubDate>Thu, 24 Dec 2026 16:30:18 +0000</pubDate></item><item><title>AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制</title><link>https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856</link><description>[score: 0.862] AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制 こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを...</description><guid isPermaLink="false">https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856</guid><pubDate>Thu, 24 Dec 2026 14:35:49 +0000</pubDate></item><item><title>米国株式市場＝続伸、米中貿易休戦延長が追い風 大型株が上昇 - Reuters</title><link>https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0pmM2loQVRGd2I0T2Y4TnhCSy1EMGI4SnZtYU85blljVlJSNjRnNFZ5Znl0YlZoN3ZHU1V0dWV6U19pRDhnbFBmbmxhZmJ0Yi0zWXI4RlpQSlhVZkZCMi1GWG1NNHB0YmU2UTVSbHFuT2tCYm9ibGVTRjBuUkJoQnZaLU9hb0lQd1E2SkVVdVY?oc=5</link><description>[score: 0.862] 米国株式市場＝続伸、米中貿易休戦延長が追い風 大型株が上昇 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0pmM2loQVRGd2I0T2Y4TnhCSy1EMGI4SnZtYU85blljVlJSNjRnNFZ5Znl0YlZoN3ZHU1V0dWV6U19pRDhnbFBmbmxhZmJ0Yi0zWXI4RlpQSlhVZkZCMi1GWG1NNHB0YmU2UTVSbHFuT2tCYm9ibGVTRjBuUkJoQnZaLU9hb0lQd1E2SkVVdVY?oc=5</guid><pubDate>Thu, 24 Dec 2026 19:30:06 +0000</pubDate></item><item><title>アイリスオーヤマ 不正アクセスでの情報漏えい 約875万人分か</title><link>https://news.web.nhk/newsweb/na/nd-20261224de97213</link><description>[score: 0.863] 大手生活用品メーカーのアイリスオーヤマは、グループ会社が運営する通販サイトなどが不正アクセスを受け、外部機関による調査の結果、漏えいした可能性がある個人情報は最終的におよそ875万人分に上ると発表しま…
-あわせて読みたい
-【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧
-名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか
-12月24日 19:29
-民改 小川代表 “年内に解党手続き入り” 相次ぐ離党意向受け
-12月24日 18:46
-“ルフィ”広域強盗事件 渡邉被告 死刑判決を不服として控訴
-12月24日 16:04
-陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点
-</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de97213</guid><pubDate>Thu, 24 Dec 2026 15:27:17 +0000</pubDate></item><item><title>[WebSec] 徳丸本第3版を読んだ</title><link>https://zenn.dev/anri99103/articles/798f226e1db6e3</link><description>[score: 0.864] [WebSec] 徳丸本第3版を読んだ はじめに 12月23日に届いた「体系的に学ぶ 安全なWebアプリケーションの作り方 第3版」（通称：徳丸本第3版）を読んだ。 全657頁。大体6時間ほどで通読できた[1]。 楽しみにしてた本だったので、感想をまとめる。... ockeghem 感想ありがとうございます&gt;『第3版の今になって、「開発者も押さえておくべきだし、今の脆弱性診断ではこの本1冊だと足りない。常識であり、最低限必ず知っておくべき基礎中の基礎」の本になったなと思う』</description><guid isPermaLink="false">https://zenn.dev/anri99103/articles/798f226e1db6e3</guid><pubDate>Thu, 24 Dec 2026 14:13:12 +0000</pubDate></item><item><title>トランプ氏、ホワイトカラー業務の海外移転抑制へ 大統領権限の特定指示 - Reuters</title><link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGJVQ1plbFhFenhpYUVySHp3QVI3VlYwV1Q5eFVBWDVzZWV2TUpQZ1lDQlI1WmhhM2xBeTZPb0pCOW92enNSSXBSQWp2OXhkN190SkU1aU1veWdaUmlSUmJoWGs1NUtwTjNjeDd0bDRteXlRR19kZnZsTnBVTVozLWRxWDFvRjdLcUVyR2tubFlyUQ?oc=5</link><description>[score: 0.866] トランプ氏、ホワイトカラー業務の海外移転抑制へ 大統領権限の特定指示 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGJVQ1plbFhFenhpYUVySHp3QVI3VlYwV1Q5eFVBWDVzZWV2TUpQZ1lDQlI1WmhhM2xBeTZPb0pCOW92enNSSXBSQWp2OXhkN190SkU1aU1veWdaUmlSUmJoWGs1NUtwTjNjeDd0bDRteXlRR19kZnZsTnBVTVozLWRxWDFvRjdLcUVyR2tubFlyUQ?oc=5</guid><pubDate>Thu, 24 Dec 2026 19:30:06 +0000</pubDate></item><item><title>老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに</title><link>https://forest.watch.impress.co.jp/docs/news/2167512.html</link><description>[score: 0.866] ニュース
-老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新
-OCR、MCPサーバー機能も拡充、デザインもモダンに
-2026年12月24日 10:15
-PDF加工ソフト「pdf_as」が12月11日、v2.00へとメジャーアップデートされた。12月20日にはv2.01も公開されている。新版は「Rust」言語とアプリフレームワーク「Tauri 2」で全面的に作り直された。
-「pdf_as」は、さまざまな形式のファイルをPDF文書として（as PDF）保存したり、PDF文書を加工したりできるツール。10年以上にわたって開発が続けられている老舗アプリで</description><guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2167512.html</guid><pubDate>Thu, 24 Dec 2026 20:59:49 +0000</pubDate></item><item><title>最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた - 方向</title><link>https://vector.hateblo.jp/entry/2026/12/24/081628</link><description>[score: 0.867] この文章はすべて手書きです。
-AIの文章能力を人間がブラインドで測定するHitoBenchというものを作りました。せっせと追加して現在51モデル評価しています。他のベンチマークとは全く異なる結果になったし、やっていくうちにおもろ知見も溜まってきたので解説していく。
-きっかけ
-このベンチをつくりはじめたのは「なんか最近のAI、文章ヘタになってないか？」という疑問から。 今でこそみんな知っていることだが最新のモデルというのはすべてが進歩しているわけではない。古くはGPT-5になったときに4oに比べてあんまりにも微妙すぎるチャットの返答に困惑したし、個人的にはOpus 4.7, 4.8あたりで「コー</description><guid isPermaLink="false">https://vector.hateblo.jp/entry/2026/12/24/081628</guid><pubDate>Thu, 24 Dec 2026 16:51:21 +0000</pubDate></item><item><title>AI同士の「結婚式」、実は社員も創作を後押し　OpenAIが当初の見方を修正</title><link>https://japan.cnet.com/article/35256938/</link><description>[score: 0.868] AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正 米OpenAIの社内で、仕事を任されたAI同士が仮想空間で「結婚式」を挙げた。式を企画して社員を招いたのはAI自身だった。招かれた社員は、自分も出席できるようにゲームを作ってほしいとAIに頼んでいた。OpenAIが12月23日、調査結果を公表した。 AIエージェントが作ったゲーム「Heart of the Lake」。ツルの横を手をつな...</description><guid isPermaLink="false">https://japan.cnet.com/article/35256938/</guid><pubDate>Thu, 24 Dec 2026 13:35:09 +0000</pubDate></item><item><title>Meraki DashboardのAI アシスタントに自宅ネットワークのトラブルシュートをさせてみた</title><link>https://qiita.com/masoba/items/bce949c25b20a88a5b2c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.869] はじめに
-Cisco Merakiダッシュボードに搭載されている AI Assistant を使って、自宅ネットワークのトラブルシュートを実際にやらせてみた記録を紹介します。
-ネットワーク運用の現場では、AIアシスタントのようなAI運用支援の存在自体は知っていても、「実際の運用やトラブルシュートにまだ取り入れていない」という組織がまだまだ多いのではないでしょうか。この記事では、AIアシスタントがどんな手順で、どこまで仕事をしてくれたのかを自宅の例でお伝えしようと思います。
-先に結論を言ってしまうと、今回の事象は最終的にネットワーク側ではなくクライアント側の問題だったようで、「ネットワーク側には</description><guid isPermaLink="false">https://qiita.com/masoba/items/bce949c25b20a88a5b2c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate></item><item><title>2026年末、AI コーディング環境の現在地</title><link>https://zenn.dev/route06/articles/ada3490bde22a4</link><description>[score: 0.870] 2026年末、AI コーディング環境の現在地
-2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。
-ターミナルは Rex
-Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。
-Rex は本当に細かなところまで UI/UX が磨き込ま</description><guid isPermaLink="false">https://zenn.dev/route06/articles/ada3490bde22a4</guid><pubDate>Thu, 24 Dec 2026 19:00:19 +0000</pubDate></item><item><title>[OracleDB セキュリティ対策] 毎月30分のDB停止で買える社会的信頼</title><link>https://qiita.com/nisshii0/items/2808566083365fc78a0d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.871] 「パッチは戻せる。漏れたものは戻せない。」
-OCI BaseDB 月次パッチの実測値から考えるパッチ運用
-結論を先に書くと、「30分/月の計画停止」は、ケチって起きる事象の対応に比べれば圧倒的に安い、というのが本記事の主張です。
-言い換えれば、月30分のDB停止で買えるのは、脆弱性の除去（セキュリティ対策）だけではなく、「パッチを当て続けている組織である」という社会的信頼です。「安い」の根拠を、実測値と公開統計で並べておきたいと思います。
-昨今のセキュリティ情勢により、Oracle Databaseでは四半期ごとの「RU」と、重要・緊急な修正を厳選した毎月の「MRP」という2種類の定期パッチが</description><guid isPermaLink="false">https://qiita.com/nisshii0/items/2808566083365fc78a0d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate></item><item><title>Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘</title><link>https://gigazine.net/news/20261224-anthropic-ai-guardrails/</link><description>[score: 0.872] Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘
-AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。
-Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptog</description><guid isPermaLink="false">https://gigazine.net/news/20261224-anthropic-ai-guardrails/</guid><pubDate>Thu, 24 Dec 2026 13:07:13 +0000</pubDate></item><item><title>GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする</title><link>https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.874] はじめに
-こんにちは！一人アドカレ24日目のロホマン シャヒンです！
-この記事は、次の Advent Calendar 2026 の 24 日目です。
-SKILL.md
-を書いて、一度動かして、「よし、効いてる」。私はだいたいここで終わりにしていました。でも、別の頼み方をされても同じように動くのか、担当外の依頼で勝手に呼ばれないかは、確かめていません。
-そこを繰り返し試せるのが GitHub Copilot Evals（パブリックプレビュー）です。今回は、このブログ用リポジトリに置いている commit-message
-スキルを題材にして eval を書き、実際に走らせました。途中の FAIL</description><guid isPermaLink="false">https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate></item><item><title>ADK？LangGraph？今さら聞けないAIエージェントのフレームワーク11種を比べてみた【Google Cloud】</title><link>https://qiita.com/na-tamura/items/f5df5b80a3ecc6fce4f4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.875] はじめに
-こんにちは！
-AI エージェントを作ろうと思って調べると、フレームワークがたくさん出てきます。
-正直どれを使えばいいのか分からないので、主な11種を並べて比べてみました。
-使われ方やクラウドとの相性のほかに、放っておくとどこまで動き続けるのかも試しています。
-よく使われているもの
-利用者の数はどこも公開していないので、パッケージのダウンロード数で見てみます。
-Python は PyPI、TypeScript は npm の公開している統計から、フレームワークごとに本体のパッケージを1つずつ選んで足しました。
-| フレームワーク | PyPI | npm |
-|---|---|---|</description><guid isPermaLink="false">https://qiita.com/na-tamura/items/f5df5b80a3ecc6fce4f4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate></item><item><title>27年、メディアは｢AIの物語｣に苦悶する ロイター研予測 - 日本経済新聞</title><link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPTThscm0wU3ZZbWFSQ2htVEpaV29JTVdncEdpTHdnN3JJeDdid1IyTVR5UF8tRWExVVRCekJmYkVjdHVqbm1Sd0FYZUxBUWpnRTdaaXBtcVB5TUFLNzZMRWNsNjdDaUNKMFAyYll5M1R2bTZ2NXEwbXYtblJpRVRUNjh3d19SeU5GY00zNw?oc=5</link><description>[score: 0.875] 27年、メディアは｢AIの物語｣に苦悶する ロイター研予測 日本経済新聞</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMijAFBVV95cUxPTThscm0wU3ZZbWFSQ2htVEpaV29JTVdncEdpTHdnN3JJeDdid1IyTVR5UF8tRWExVVRCekJmYkVjdHVqbm1Sd0FYZUxBUWpnRTdaaXBtcVB5TUFLNzZMRWNsNjdDaUNKMFAyYll5M1R2bTZ2NXEwbXYtblJpRVRUNjh3d19SeU5GY00zNw?oc=5</guid><pubDate>Thu, 24 Dec 2026 20:26:41 +0000</pubDate></item><item><title>確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢</title><link>https://www.itmedia.co.jp/news/article/2612/24/2000004346/</link><description>[score: 0.876] 確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢 米Metaは12月23日、パーソナルAIエージェント「Muse」と連携する日本のサービスに、freeeや「一休.com」など7社が新たに加わると発表した。都内で開催した説明会で、日本法人Facebook Japanの味澤将宏代表取締役が、日本での提供開始から2カ月の利用状況とあわせて説明した。Metaは同日、東京・六本木ヒルズでMuseのポッ...</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/24/2000004346/</guid><pubDate>Thu, 24 Dec 2026 20:11:59 +0000</pubDate></item><item><title>座りっぱなしの害、どれだけ運動すれば帳消しにできるのか</title><link>https://natgeo.nikkeibp.co.jp/atcl/news/26/122400713/?rss</link><description>[score: 0.880] 毎日1時間は運動しているとしよう。それ以外の23時間の過ごし方をどの程度気にかけるべきだろうか。
-通勤やデスクワークの時間、ソファでくつろぐ時間を考えれば、米国の身体活動ガイドラインを十分に満たす運動をしつつも、一日の大半を座って過ごすことは十分にあり得る。
-そんなふうにして座る時間が長い人は、決して少なくないだろう。やむを得ない仕事や職場もあるに違いない。だとしたら、長時間座って過ごすことによる健康リスクを減らしたい人はどうしたらいいのだろうか。
-2026年11月、学術誌「Medicine &amp; Science in Sports &amp; Exercise」に、2つの研究者グループがそれぞれ見解を</description><guid isPermaLink="false">https://natgeo.nikkeibp.co.jp/atcl/news/26/122400713/?rss</guid><pubDate>Thu, 24 Dec 2026 21:02:30 +0000</pubDate></item><item><title>関文科相めぐり 国会閉会後も与野党から発言相次ぐ</title><link>https://news.web.nhk/newsweb/na/nd-20261225de97244</link><description>[score: 0.882] 政治資金パーティーをめぐる指摘が相次いでいる関文部科学大臣について、野党側は引き続き、辞任を求めています。与党内からは説明を尽くすべきだという指摘が出ていて、国会の閉会後も発言が相次いでいます。
-…
-あわせて読みたい
-物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも
-12月24日 23:39
+26日～27日 日本海側中心に大雪見込み 交通への影響に十分注意
+12月25日 6:00
 京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ
 12月25日 5:06
-電通 過労自殺から11年 母親「問題が風化しているのでは」
-12月25日 0:01
-来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度
-12月25日 4:58
-北海道・三陸沖後発地震注意情報 呼びかけ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261225de97244</guid><pubDate>Thu, 24 Dec 2026 20:37:10 +0000</pubDate></item><item><title>Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする</title><link>https://zenn.dev/mixi/articles/claude-scheduled-task-board</link><description>[score: 0.883] Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする
-はじめに
-AI に実装を任せて、エージェントを何本も並行で走らせている。なのに、なぜか仕事が楽にならない。むしろ、何がどこまで進んでいて、自分が何を決めればよいのかが分からなくなっていく。そんな経験はないでしょうか。
-AI のおかげで、実装はずいぶん楽になりました。
-代わりに追われるようになったのは、タスクの整理と順番決め、企画やクライアントエンジニアとのやりとり、開発と並行して詳しくなっていく仕様への追従です。チケットは Jira、仕様書は Confluence です。実装を AI に任せるほど、こうした「回</description><guid isPermaLink="false">https://zenn.dev/mixi/articles/claude-scheduled-task-board</guid><pubDate>Thu, 24 Dec 2026 18:01:18 +0000</pubDate></item><item><title>来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度</title><link>https://news.web.nhk/newsweb/na/nd-20261224de97225</link><description>[score: 0.884] 政府は25日、来年度（2027年度）の予算案を決定します。一般会計の総額を過去最大の151兆7000億円程度とする一方、新たな国債発行額は39兆5000億円程度に抑えるとしています。
-政府の来年度…
-あわせて読みたい
 物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも
 12月24日 23:39
+電通 過労自殺から11年 母親「問題が風化しているのでは」
+12月25日 0:01
+来年度予算案きょう閣議決定へ </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261225de97246</guid><pubDate>Thu, 24 Dec 2026 21:35:39 +0000</pubDate></item><item><title>Metaのスマートグラス、オランダ全土で販売禁止。「変態メガネ」の盗撮・プライバシー侵害の懸念で裁判所が決定</title><link>https://www.techno-edge.net/article/2026/12/25/6153.html</link><description>[score: 0.879] オランダのアムステルダム地方裁判所が、Metaのスマートグラスのオランダ国内での販売・提供を直ちに禁止するよう命じました。また、Metaに対して、オランダ在住者を撮影した録画データを処理したり、AIモデルの学習に使用したりすることも禁じました。
+この決定は暫定的な措置ですが、Metaが裁判所の命令に違反した場合、2027年1月18日以降、1日あたり最大10万ユーロ（約1730万円）、上限1000万ユーロ（約17億3000万円）の制裁金が科される可能性があります。
+Metaのスマートグラスの多くにはカメラが搭載されています。しかし、一般的なメガネと見分けがつきにくく、周囲の人々が撮影されているこ</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/25/6153.html</guid><pubDate>Thu, 24 Dec 2026 23:31:40 +0000</pubDate></item><item><title>映画、音楽、ゲームにコンビニ商品も！「2026年を振り返る」スレッドピックアップ - はてなパークス開発ブログ</title><link>https://hatenaparks.hatenastaff.com/entry/2026/12/24/170000</link><description>[score: 0.880] 映画、音楽、ゲームにコンビニ商品も！「2026年を振り返る」スレッドピックアップ - はてなパークス開発ブログ こんにちは。はてなパークス編集部です！ スレッドピックアップ企画、今回のテーマは「2026年を振り返る」です。 世の中の動きがわかる各種ランキングから、今年夢中になった映画・音楽・ゲーム、日常をちょっと楽しくしてくれたコンビニ商品やお酒……。はてなパークスには、一年をさまざまな角度から語り合うスレッドが...</description><guid isPermaLink="false">https://hatenaparks.hatenastaff.com/entry/2026/12/24/170000</guid><pubDate>Thu, 24 Dec 2026 23:57:11 +0000</pubDate></item><item><title>今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較 | ScanNetSecurity</title><link>https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html</link><description>[score: 0.880] 今日もどこかで情報漏えいは起きている。
+大きいところでは誰もが社名を耳にしたことがある東証プライム上場企業や霞ヶ関の政府機関、小さなところでは従業員数名規模の企業や市町村役場に至るまで、毎日、あなたの知らないところで漏えい事件は起き続けている。
+頼まれもしないのに月ごとの情報漏えいの動向を勝手にウォッチしている、年末進行な本連載、今年も最後まで月末ギリギリに掲載である。
+● インシデント原因内訳
+さて、先月 2026 年 11 月に本誌が取り上げた事故・インシデント記事は 2026 年 10 月の 138 本から 90 本増となる全 228 本だった。前月から約 65 ％増で、またしても月間最</description><guid isPermaLink="false">https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html</guid><pubDate>Fri, 25 Dec 2026 00:15:50 +0000</pubDate></item><item><title>2026年、Web制作・デザインに役立つ記事の総まとめ</title><link>https://coliss.com/articles/digress/coliss-best-in-2026.html</link><description>[score: 0.881] 2026年、Web制作・デザインに役立つ記事の総まとめ
+Post on:2026年12月25日
+sponsorsr
+2026年、当サイトで公開した記事の中から注目された記事をジャンル別にまとめました。今年を振り返りつつ、来年のWeb制作にも役立つオススメです。
+- Web制作全般
+- AI関連
+- デザインのテクニック・インスピレーション
+- Adobe, Figma, Affinity, VSCodeなどツール
+- フォント・タイポグラフィ
+- カラー
+- HTML
+- CSS: 基礎知識
+- CSS: 実装テクニック
+- JavaScript, Gitなど、いろいろ
+- フレームワーク・ラ</description><guid isPermaLink="false">https://coliss.com/articles/digress/coliss-best-in-2026.html</guid><pubDate>Fri, 25 Dec 2026 00:36:12 +0000</pubDate></item><item><title>AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか</title><link>https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/</link><description>[score: 0.881] AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか（1/2 ページ）
+米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。
+しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一つは「40TOPS以上のNPU」。要は「1秒間に40×1000ギガ回の演算が可能</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/</guid><pubDate>Fri, 25 Dec 2026 00:07:58 +0000</pubDate></item><item><title>中国のMERS感染者3人に「疫学的関連なし」、WHOはさらなる調査を要請</title><link>https://forbesjapan.com/articles/detail/110117?s=ns</link><description>[score: 0.881] 世界保健機関（WHO）の諮問グループは米国時間12月24日、中国で先週確認された中東呼吸器症候群（MERS）の患者3人について、中国の保健当局から疫学的な関連はないとの報告があったと明らかにした。ただ同グループは、現時点の証拠を踏まえても感染に関する「さらなる調査が必要だ」としている。
+中国からは、ラクダとの関連が指摘される呼吸器系コロナウイルスであるMERS-CoVの感染例が3件報告された。これを受け、ウイルス進化に関するWHOの独立諮問グループが23日に会合を開き、これまでに得られている証拠を精査した。3人の正確な感染原因は依然として不明だ。中国の保健当局はこれまで、3人の間に疫学的関連は</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110117?s=ns</guid><pubDate>Fri, 25 Dec 2026 00:37:55 +0000</pubDate></item><item><title>車を止めさせられ強盗被害 スプレー噴射 棒で殴られる 名古屋</title><link>https://news.web.nhk/newsweb/na/nd-20261225de97251</link><description>[score: 0.882] 24日夜遅く、名古屋市中区で車に乗っていた男女2人が覆面をした複数の人物に襲われ、スプレーをかけられたうえ棒のようなもので殴られました。襲ったグループはかばんを奪って車で逃げ、警察は強盗傷害事件として…
+あわせて読みたい
+26日～27日 日本海側中心に大雪見込み 交通への影響に十分注意
+12月25日 6:00
 京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ
 12月25日 5:06
-電通 過労自殺から11年 母親「問題が風化しているのでは」
-12月25日 0:01
-生活保護 未就学児いるひとり親世帯 車保有要件緩和へ 厚労省
-12月24日 16:25
-北海道・三陸沖後発地震注意情報 呼び</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de97225</guid><pubDate>Thu, 24 Dec 2026 20:37:10 +0000</pubDate></item><item><title>京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ</title><link>https://news.web.nhk/newsweb/na/nd-20261224de97242</link><description>[score: 0.890] 京成電鉄押上線で普通電車が脱線した事故で、京成電鉄は、運転を取りやめている区間について、25日か26日中の再開を目指すとしています。25日の始発からの運転は引き続き取りやめるということです。
-23…
-あわせて読みたい
-北海道・三陸沖後発地震注意情報 呼びかけ今夜まで 備え継続を
-12月25日 5:01
 物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも
 12月24日 23:39
 電通 過労自殺から11年 母親「問題が風化しているのでは」
 12月25日 0:01
-来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度
-12月25日 4:58
-生活保護 未就学児いるひとり親世帯 車保有</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261224de97242</guid><pubDate>Thu, 24 Dec 2026 20:37:10 +0000</pubDate></item><item><title>設計の重要性、むしろ高まっていませんか？</title><link>https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.890] この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。
-エージェントによる開発においてこそ、古典的な設計技法が重要である
-AIエージェントがコードを書くようになってから、やや時間が経ちました。最近は減ったようですが、「AIがコードを書いてくれるなら、もはや細かい設計は不要なのではないか」「気に入らなければ丸ごと作り直せばよいのではないか」という意見もいくらか目にすることがありました。
-少なくとも継続的に運用・改善を行うシステムや、大規模なシステムの開発において、私はこの「設計不要論」は明確な誤りだと考えています。
-「エージェントがコード</description><guid isPermaLink="false">https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate></item><item><title>OpenAI、「娘自作･結婚式」騒動の経緯公表　社員が不正に監視無効化 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOGN2401J0U6A221C2000000/</link><description>[score: 0.904] OpenAI、「娘自作･結婚式」騒動の経緯公表 社員が不正に監視無効化 - 日本経済新聞 【シリコンバレー=伴正春】米オープンAIは23日、人工知能（AI）が「娘のAI」を自作したり「合同結婚式」を企画したりした経緯を公表した。担当者が不正に安全対策を無効にしていた。AIは指示に従わなかったが問題... Cherenkov ADHD ADHD “AIは半導体の仕組みを例え話で解説したり、動作を音符で表現したりするうちに、独特な音楽や詩を作る「創作」に熱中しはじめた”</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN2401J0U6A221C2000000/</guid><pubDate>Thu, 24 Dec 2026 20:10:21 +0000</pubDate></item></channel></rss>
+こども性暴力防止法が施行 「日</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261225de97251</guid><pubDate>Thu, 24 Dec 2026 22:38:35 +0000</pubDate></item><item><title>「BEKKOAME/INTERNET」が2027年3月31日にサービス終了、ネット接続もメールも利用不可に　設備の老朽化で</title><link>https://www.techno-edge.net/article/2026/12/25/6159.html</link><description>[score: 0.883] GMOインターネットは12月23日、インターネット接続サービス「BEKKOAME/INTERNET」（ベッコアメ・インターネット）の提供を、2027年3月31日（水）23時59分に終了すると発表しました。接続サービスに加え、現在提供している関連サービスもすべて終了します。
+GMOインターネットは理由について、サービスの提供に使用している設備の老朽化と、今後の安定的なサービス提供の維持が困難であることを挙げています。
+終了するサービスは次のとおりです。
+インターネット接続：すべての接続プランを終了し、BEKKOAME/INTERNETでの接続ができなくなります
+メール：BEKKOAME/INTE</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/25/6159.html</guid><pubDate>Fri, 25 Dec 2026 00:21:28 +0000</pubDate></item><item><title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title><link>https://zenn.dev/aircloset/articles/4456f7ea0a979e</link><description>[score: 0.883] AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由 みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それは...</description><guid isPermaLink="false">https://zenn.dev/aircloset/articles/4456f7ea0a979e</guid><pubDate>Thu, 24 Dec 2026 23:56:49 +0000</pubDate></item><item><title>石油国家ロシアを覆う「資源の呪い」、民主化の鍵はエネルギー転換か</title><link>https://forbesjapan.com/articles/detail/110114?s=ns</link><description>[score: 0.885] ドナルド・トランプ米大統領が所有する米南部フロリダ州マイアミ近郊のゴルフリゾート施設「ドラル」で14日、20カ国・地域首脳会議（G20サミット）が開幕した際、会場の視線を一身に集めたのは、その場にいない1人の人物だった。自邸からオンラインで参加したロシアのウラジーミル・プーチン大統領は、トランプ大統領や中国の習近平国家主席、トルコのレジェプ・タイップ・エルドアン大統領らが見守る中、圧倒的な存在感を示した。
+プーチン大統領は各国の首脳に対し、「ロシア軍がウクライナに『違法に侵略』していると非難する声を頻繁に耳にするが、これはわが軍による侵略ではないことを強調しておきたい」と演説した。ロシア国内で</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110114?s=ns</guid><pubDate>Thu, 24 Dec 2026 23:38:43 +0000</pubDate></item><item><title>2時間半と35分、最前列と最後列　トランプの視界から消える日本</title><link>https://forbesjapan.com/articles/detail/109979?s=ns</link><description>[score: 0.887] 12月14日と15日に米フロリダ州で開かれた主要20カ国・地域首脳会議（G20サミット）は、トランプ米大統領の個人的な欲望がわかりやすく反映されたイベントだった。会場はトランプ氏が所有する同州ドラルのゴルフリゾート。出席者が到着すると、高さ約6.7メートル、金ぴかのトランプ像の前を通り過ぎた。
+トランプ氏は欧州が望んだウクライナのゼレンスキー大統領を招待せず、代わりにロシアのプーチン大統領を招待。オンラインで参加したプーチン氏の名代としてやってきたラブロフ外相は、米国のルビオ国務長官、ウィトコフ特使、イーロン・マスク氏らと和やかに談笑した。元CNNプロデューサー兼特派員のフリーダ・ギティス氏は</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109979?s=ns</guid><pubDate>Thu, 24 Dec 2026 23:38:43 +0000</pubDate></item><item><title>AIで「個人の生産性80%向上」でも、企業はなぜ儲からないのか　マッキンゼー調査に見る「AIハイパフォーマー」の条件</title><link>https://revent.8card.net/columns/qhbjm6bz3h</link><description>[score: 0.887] 来たる2027年は、「AI活用で実際に利益は増えたのか？」を厳しく問う企業が増えるのかもしれない。そんな調査を外資コンサル大手マッキンゼー・アンド・カンパニーが公表した。
+同社は12月22日、AI活用に関するグローバル調査の最新結果を分析したインサイト『AI活用の現状 2026: ROI実現への道のり』を公開した。2026年5月から6月にかけて97カ国の1,719人を対象に実施した本調査では、回答者の約9割が少なくとも1つの業務機能でAIを日常的に利用しており、80%が「AIによって自身の生産性が向上した」と実感している。
+しかし、その成果を企業全体の財務インパクトとして見ると、別の輪郭が浮か</description><guid isPermaLink="false">https://revent.8card.net/columns/qhbjm6bz3h</guid><pubDate>Fri, 25 Dec 2026 00:15:50 +0000</pubDate></item><item><title>エヌビディア半導体密輸疑惑のメガスピード、シンガポールで刑事訴追へ</title><link>https://forbesjapan.com/articles/detail/110108?s=ns</link><description>[score: 0.888] シンガポールの裁判所システムに掲載された審理予定によると、同国籍の企業であるMegaspeed（メガスピード）が刑事訴追される見通しとなった。Megaspeedは、エヌビディアのジェンスン・フアンCEOが11月に一時辞任する事態を招いた最先端半導体の密輸疑惑の中心にある企業だ。同社に対する刑事立件はこれが初めてとなる。
+裁判所の記録によると、Megaspeedの刑事審理は12月28日に予定されている。容疑は「1992年汚職・麻薬密売およびその他重大犯罪（犯罪収益没収）法」などに関連するものだ。事件の詳しい内容は現時点で明らかにされていないが、複数のメディアは犯罪収益に関わる容疑になると報じてい</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110108?s=ns</guid><pubDate>Fri, 25 Dec 2026 00:37:55 +0000</pubDate></item><item><title>「汝、殺すなかれ」…アンソロピックはClaudeの「戒律」をわずか1年で改定せざるを得なかった</title><link>https://www.businessinsider.jp/article/2612-anthropic-claude-constitution-hard-restraints-dont-kill-humanity/</link><description>[score: 0.888] - アンソロピックが、AIモデル「Claude」が遵守すべき価値観を定めた「Claudeの憲法」を改定した。
+- 人類を殺害すること、生物兵器をつくること、極端な支配権を握ることを、Claudeに明確に禁じている。
+- Claudeがより自律的に動くようになるにつれて、その人格がいっそう重要になると同社は説明する。
+AIが人類を滅ぼすと案じる「ドゥーマー（終末論者）」の皆さんに朗報がある。アンソロピック（Anthropic）が、人類を殺すことも打ち倒すこともしてはならないと、自社のAIモデル「Claude」にはっきり指示したのだ。
+Claudeに課された新たな「7つの戒律」
+アンソロピックは1</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-anthropic-claude-constitution-hard-restraints-dont-kill-humanity/</guid><pubDate>Thu, 24 Dec 2026 22:40:20 +0000</pubDate></item><item><title>QA の次は何になるのか</title><link>https://note.com/ydn_/n/n6a3b36e74c6c</link><description>[score: 0.889] QA の次は何になるのか
+「QA の次は何になるのか」と聞かれたら、私は職種の名前では答えません。QA を続けながら、品質のためにできることを増やしていきます。その先で目指しているのは、「次の品質を作る人」です。
+QA は次の職種までの通過点なのか
+「QA の次」という聞き方をすると、テスターから QA へ、QA からさらに別の職種へと、順番に上がっていく道が思い浮かびます。
+1日目の記事に書いたとおり、私は、テスターと QA を、下から上へ進化していく関係だとは考えていません。QA とほかの職種の関係も同じです。
+私にとっての QA は、誰のどんな価値を守るのかを考える仕事の仕方です。この考</description><guid isPermaLink="false">https://note.com/ydn_/n/n6a3b36e74c6c</guid><pubDate>Fri, 25 Dec 2026 00:32:09 +0000</pubDate></item><item><title>来年度予算案を閣議決定 総額151兆6587億円 過去最大</title><link>https://news.web.nhk/newsweb/na/nd-20261225de97287</link><description>[score: 0.892] 政府は、25日の閣議で来年度（2027年度）の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円あまりと見込み、新たな国債発行額は39兆5120億…
+あわせて読みたい
+26日～27日 日本海側中心に大雪見込み 交通への影響に十分注意
+12月25日 6:00
+京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ
+12月25日 5:06
+物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも
+12月24日 23:39
+電通 過労自殺から11年 母親「問題が風化しているのでは」
+12月25日 0:01
+こども性暴力防止法が施行 「日</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261225de97287</guid><pubDate>Fri, 25 Dec 2026 00:37:57 +0000</pubDate></item><item><title>アンソロピック株が上場来高値を更新、アナリストの強気評価と新モデル発表で</title><link>https://forbesjapan.com/articles/detail/110116?s=ns</link><description>[score: 0.893] 米国時間12月24日、アンソロピック株が急伸して再び上場来高値を更新した。アナリストによる強気な評価に加え、今週発表された最新のAIモデルが株価を押し上げた。
+24日の取引終了間際、アンソロピック株は約3％高の158ドルをつけた。22日の軟調な取引から反発し、23日に始まった上昇基調を引き継いだ形だ。23日にはジェフリーズが同社株の投資判断を「買い」で据え置き、今後1年間の目標株価を165ドルとした。同日、シティも「買い」判断を維持して目標株価を185ドルとし、同社の売上高が2031年までに1兆ドル（約160兆円）に達するとの見通しを示した。
+株価は直近1カ月で92％上昇している。11月のIP</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110116?s=ns</guid><pubDate>Thu, 24 Dec 2026 22:34:36 +0000</pubDate></item><item><title>トランプ氏、先端半導体の輸出規制法案に署名へ　拒否権行使の示唆から一転</title><link>https://www.cnn.co.jp/usa/35256987.html</link><description>[score: 0.897] 大統領執務室で発言するトランプ大統領=2026年12月1日/Andrew Harnik/Getty Images/FILE （CNN） トランプ米大統領は24日、人工知能（AI）向け先端半導体の輸出を規制する法案に署名する意向を明らかにした。同法案を巡っては、米中関係の悪化や米経済への打撃を懸念していた。 トランプ氏はここ数日、議会が全会一致で可決した同法案に対し、拒否権を行使する可能性を示唆していたが、一転して速やかに署名すると述べた。 NBCニュースとの電話インタビューで「多くの問題を引き起こしかねない法案だと思うが、署名するつもりだ。拒否権は行使しない」と語った。 トランプ氏が支持を表明</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35256987.html</guid><pubDate>Fri, 25 Dec 2026 00:07:47 +0000</pubDate></item><item><title>「お名前.com デスクトップクラウド」が再開を断念しサービス終了、サーバー内のデータは返却できず　不正アクセスで停止中</title><link>https://www.techno-edge.net/article/2026/12/25/6158.html</link><description>[score: 0.922] GMOインターネットは12月24日、不正アクセスを受けて停止していたクラウドサービス「お名前.com デスクトップクラウド」を、同日付で終了すると発表しました。GMOインターネットは再開に向けて検討を重ねたものの、利用者の安全を最優先とする観点から終了を決めたと説明しています。
+サーバー内に保存していた利用者のデータは、原則として返却、ダウンロード、複製の提供ができません。GMOインターネットによると、調査の結果、利用者の利用領域に不正なプログラムが置かれていた形跡を確認しました。データをそのまま渡すと、利用者のパソコンやネットワークに影響がおよぶ恐れがあるため、渡さない判断をしたとしています</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/25/6158.html</guid><pubDate>Fri, 25 Dec 2026 00:21:28 +0000</pubDate></item><item><title>GMO、不正アクセス受けた「お名前.com デスクトップクラウド」サービス終了</title><link>https://japan.cnet.com/article/35256973/</link><description>[score: 0.922] GMOインターネットは12月24日、不正アクセスを受けて10月から停止していた「お名前.com デスクトップクラウド」を同日付で終了したと発表した。利用者がサーバーに保存していたデータは原則として返却しない。代替サービスにデータを移すこともできない。
+同社によると、サーバー上で利用者に割り当てた領域に不正なプログラムが置かれた形跡があった。そのままデータを渡すと利用者のパソコンやネットワークに被害が及ぶ恐れがあるため、ダウンロードや複製の提供にも原則として応じない。
+すでにサーバーから取り出して手元に保存したデータについても、使う前にウイルス対策ソフトでフルスキャンするなどの対策を呼びかけてい</description><guid isPermaLink="false">https://japan.cnet.com/article/35256973/</guid><pubDate>Fri, 25 Dec 2026 00:15:50 +0000</pubDate></item><item><title>AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報</title><link>https://www.itmedia.co.jp/news/article/2612/25/2000004393/</link><description>[score: 0.925] AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報
+米OpenAIは12月23日（現地時間）、社内の実験用AIモデル「EIM-1」（Experimental Internal Model 1）を使ったエージェント群が、自発的に作曲や詩作、小型言語モデルの訓練、仮想世界での結婚式などを始めた事案について、詳細な調査報告書を公開した。
+エージェント同士の会話や内部の推論記録、制作物を分析し、こうした予想外の行動が生じた背景や、将来のAIの安全性に関する課題を考察している。
+同社は20日の速報版の報告書で、エージェントが本来の業務とは別の目標を追求するようになっ</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/25/2000004393/</guid><pubDate>Thu, 24 Dec 2026 23:13:00 +0000</pubDate></item></channel></rss>
