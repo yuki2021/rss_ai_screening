@@ -1,77 +1,142 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 26 Dec 2026 12:08:09 +0000</lastBuildDate><item><title>2026年脆弱性報告の大幅増をデータで分析する</title><link>https://qiita.com/tamura__246/items/b92c85e282d87f4a1392?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.867] 2026年、脆弱性の件数は桁違いに！
-「最近やたらと脆弱性のニュースを見るなぁ」と今年そう感じた方は多いはずです。実際、各種OSSのセキュリティ修正リリースは慌ただしく、CVE番号はいつの間にか6桁になっていました。
-そこで、長年、実運用でも広く使われている Tomcat を題材に、公式の脆弱性情報ページをスクレイピングし、2005〜2026年の全CVE（重複排除後 265件）をデータ化しました。そして「2026年の大幅増」が 何件で、どれくらいで、何が増えたのか を分析していきます。
-計測方法：Tomcat公式の脆弱性情報ページ（security-6.html 〜 security-11.h</description><guid isPermaLink="false">https://qiita.com/tamura__246/items/b92c85e282d87f4a1392?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」</title><link>https://gigazine.net/news/20261226-pomerado/</link><description>[score: 0.867] AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサーバーを用意しておらず、従来のブラウザ操作型エージェントでは毎回AIが画面を判断するため速度やコストが課題です。そこでAPIのないウェブサイトを自然言語の指示をもとに解析し、毎回同じ手順で安定して動くAIエージェント向けのMCPサーバーへ自動変換できるオープンソースツールが「Pomerado」です。 続きを読む...</description><guid isPermaLink="false">https://gigazine.net/news/20261226-pomerado/</guid><pubDate>Sat, 26 Dec 2026 09:09:05 +0000</pubDate></item><item><title>開発の前提が変わった2026年に開発組織で起きたこと - ROXX開発者ブログ</title><link>https://techblog.roxx.co.jp/entry/2026/12/24/100000</link><description>[score: 0.867] 開発の前提が変わった2026年に開発組織で起きたこと - ROXX開発者ブログ ROXX CTOの松本です。 今年の1月、開発部の全体会議で「開発者としてどうあるべきか」という話をした。前年12月に書いたAI時代における、生産性の高いチームの磨き方の続きとして、AIが前提になった時代に開発者は何をする仕事なのかを言葉にしようとしたものだった。 あのとき一番伝えたかったのは、人間が制御すべきな...</description><guid isPermaLink="false">https://techblog.roxx.co.jp/entry/2026/12/24/100000</guid><pubDate>Sat, 26 Dec 2026 04:09:18 +0000</pubDate></item><item><title>Power BI の今年、2027年に向けてちょっと未来のお話</title><link>https://qiita.com/yugoes1021/items/640dcdc2c69a03ba2022?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.867] はじめに
-この記事は Power BI Advent Calendar 2026 の 25 日目の記事です。
-ここまで24個の記事を書かれてきた皆様、お疲れ様でした。
-最後の記事は、タイトル通り、今年を振り返りながら、来年に向けて思うことを徒然と書いていきます。
-AI の進化
-早いもので 2026 年も、もうすぐ終わります。IT 業界を振り返ると、AI の様々な進化は無視できないものでした。日常的に利用するようになったという方も多いことでしょう。会社から AI の導入を命じられている人、AI の利用促進を担当している人、競合他社の AI 利用事例の記事を読んで「うちの会社は全然利用が進んでいな</description><guid isPermaLink="false">https://qiita.com/yugoes1021/items/640dcdc2c69a03ba2022?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>ジャングリア運営会社の決算公告に「売上総損失」の衝撃→「売れば売るほど赤字」状態の激レアな勘定科目らしく、会計界隈が沸く「どんなアトラクションより迫力ある」</title><link>https://togetter.com/li/2789817</link><description>[score: 0.867] ジャングリア運営会社の決算公告に「売上総損失」の衝撃→「売れば売るほど赤字」状態の激レアな勘定科目らしく、会計界隈が沸く「どんなアトラクションより迫力ある」 株式会社ジャパンエンターテイメント 第8期決算公告（2026年6月期）・会社情報 | 官報決算データベース 2026年12月25日に発表された株式会社ジャパンエンターテイメントの第8期決算公告は、売上高103億7400万円、純利益▲89億4200万円、利益剰余金▲175億8500万円。所在地は沖縄県名護市… 官報決算データベース 資産運用・...</description><guid isPermaLink="false">https://togetter.com/li/2789817</guid><pubDate>Sat, 26 Dec 2026 05:35:43 +0000</pubDate></item><item><title>デザイナーとエンジニアは筋トレをしなさい</title><link>https://zenn.dev/appleworld/articles/53a1b755ef810c</link><description>[score: 0.868] デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニアにこそ筋トレが必要なのか 筋トレで得られる5つのメリット 気をつけてほしいこと 最初の1週間のメニュー おすすめのサプリ この記事は、筋トレ歴4年の僕個人の感想です。医療やトレーニングの専門家で...</description><guid isPermaLink="false">https://zenn.dev/appleworld/articles/53a1b755ef810c</guid><pubDate>Sat, 26 Dec 2026 07:14:50 +0000</pubDate></item><item><title>AWS Greenlight for Agentsの公式サンプルを動かして、作られたポリシーを読んでみた</title><link>https://qiita.com/ohina/items/e491fd22dd3509cb9504?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.868] あなたは、社内ヘルプデスクの担当者です。パスワードのリセットを、AIエージェントに任せることにしました。
-エージェントへの指示（プロンプト）には、「必ず本人確認をしてから、リセットすること」と書きました。
-壁の貼り紙が、あなたの書いた指示です。
-ロボットは、守ってくれるでしょうか･･･?
-相手は、社員になりすました別人かもしれません。
-プロンプトの指示は、必ず守られるとは限りません。
-エージェントが迷っても、確認なしのリセットを止められる仕組みがほしくなりませんか?
-そこで、re:Invent 2026の時期にプレビューが発表されたAWS Greenlight for Agentsを、
-公式の</description><guid isPermaLink="false">https://qiita.com/ohina/items/e491fd22dd3509cb9504?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>見知らぬ誰かがつくった、わたしの声のAIクローン。友人でさえ本物と見分けがつかなかった</title><link>https://wired.jp/article/a-stranger-made-an-ai-clone-of-my-voice-my-friend-thought-it-was-me/</link><description>[score: 0.868] わたしは普段、ライブ配信プラットフォーム「Twitch」で配信活動をしている。自分のAIクローンに初めて遭遇したのも、ライブ配信中のことだった。ただし、それをつくったのはわたしではなく、視聴者のひとりだ。
-チャット欄の視聴者に促されて「Character.AI」で自分のハンドルネームを検索してみた。すると、見知らぬ誰かがつくったキャラクターのプロフィールが見つかった。アイコンには、わたしのプロフィール画像の粗いスクリーンショットが使われており、紹介文には、わたしは「飄々とした」配信者で、「歌ったり、イタいことをしたりするのが好き（性的な意味ではない）」と書かれていた。
-「性的な意味ではない」と</description><guid isPermaLink="false">https://wired.jp/article/a-stranger-made-an-ai-clone-of-my-voice-my-friend-thought-it-was-me/</guid><pubDate>Sat, 26 Dec 2026 08:56:13 +0000</pubDate></item><item><title>外資の日本企業買収が過去最高8兆円　投資マネー、中国敬遠の受け皿 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUB16C2X0W6A211C2000000/</link><description>[score: 0.870] この記事は会員限定記事です
-外資の日本企業買収が過去最高8兆円 投資マネー、中国敬遠の受け皿
-(更新)[会員限定記事]
-多様な観点からニュースを考える
-外資による日本企業のM&amp;A（合併・買収）が2026年に過去最高になった。買収や出資の金額が前年比34%増の8兆1000億円となり8年ぶりに最も大きくなった。ファンドによる買収が目立つ。米中対立の激化で中国に資金を振り向けづらくなり、投資マネーが日本に向かっている。
-件数も20%増の445件と2年連続で最多になった。調査会社のレコフデータが12月下旬までに公表されたM&amp;Aを集計した…
-※掲載される投稿は投稿者個人の見解であり、日本経済新聞社の見解</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUB16C2X0W6A211C2000000/</guid><pubDate>Sat, 26 Dec 2026 10:47:34 +0000</pubDate></item><item><title>「Google Search Console」向けのMCPサーバー停止へ　Google担当者が明言</title><link>https://japan.cnet.com/article/35257022/</link><description>[score: 0.871] 「Google Search Console」向けのMCPサーバー停止へ Google担当者が明言 米Googleのシニア検索アナリスト、ジョン・ミューラー氏は12月25日（日本時間）、検索分析ツール「Google Search Console」とAIを連携させる未発表のMCPサーバーを停止すると、Blueskyへの投稿で明らかにした。停止時期には言及していない。 MCPサーバーの停止を明言したミューラー氏の返信（画像：John Mueller、Barry ...</description><guid isPermaLink="false">https://japan.cnet.com/article/35257022/</guid><pubDate>Sat, 26 Dec 2026 10:29:38 +0000</pubDate></item><item><title>3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／</title><link>https://forest.watch.impress.co.jp/docs/news/2160251.html</link><description>[score: 0.871] ニュース
-3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来
-2026年12月25日 12:30
-機械設計などに向けた3D CADソフト「SOLIDWORKS」のイベント「3DEXPERIENCE WORLD JAPAN 2026」が、11月13日に開催された。主催はSOLIDWORKSの開発元である仏ダッソー・システムズ、共催はSOLIDWORKSユーザー会（SWJUG：SOLIDWORKS Japan User Group）だ。
-今年のテーマは「次世代の設計体験へ ～AIと共創するSOLIDWORKS～」で、SOLIDWOR</description><guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2160251.html</guid><pubDate>Sat, 26 Dec 2026 09:12:26 +0000</pubDate></item><item><title>[AI]現行システム調査隊 ～仕様書を超えた謎のシステム～</title><link>https://www.nicovideo.jp/watch/sm47211674</link><description>[score: 0.872] [AI]現行システム調査隊 ～仕様書を超えた謎のシステム～ 令和X年度、ひとりの理論派が教科書を置いた。その男が率いる調査隊の目的はただ一つ。既存の仕様書では説明できない未知のシステム、現行システムの全容を解明することである。調査隊の帰任は、現在まで確認されていない。引き継ぎ資料も、見つかっていない。本映像は、庁舎の共有フォルダの奥深く、「最終版_修正_v3」...</description><guid isPermaLink="false">https://www.nicovideo.jp/watch/sm47211674</guid><pubDate>Sat, 26 Dec 2026 11:09:27 +0000</pubDate></item><item><title>自作Muse Charm（M5StickS3）でマルと話せるようになった｜Museの外部ボディ「ソトマル」セットアップ実録 - ネタフル</title><link>https://netaful.jp/diy/0220355.html</link><description>[score: 0.872] 自作Muse Charm（M5StickS3）でマルと話せるようになった｜Museの外部ボディ「ソトマル」セットアップ実録 - ネタフル 注文していた「M5StickS3」が届き、AIエージェントのマルと声で話せる外部ボディ「ソトマル」が動き始めました。注文した理由を書いた記事の続編として、セットアップでつまずいたところも含めて記録します。AIの... netafull AIがなければ絶対にできなかったことが、AIによってすいすいできているというこの現実。マイコンに出会った頃の自分に教えてあげたら驚くと思う。こんな時代が来るなんて！</description><guid isPermaLink="false">https://netaful.jp/diy/0220355.html</guid><pubDate>Sat, 26 Dec 2026 11:46:09 +0000</pubDate></item><item><title>Googleフォトは使いにくい──ありがたいけどね。</title><link>https://ascii.jp/elem/000/004/464/4464599/</link><description>[score: 0.872] 写真を扱うための「机」がなくなってしまった
-Googleフォトというのは、実に有り難いサービスである。ところが、そこにある写真を使って何か仕事をしようとすると、これが意外なほど使いにくいことがある。
-Googleフォトの写真一覧から、写真を直接ドラッグ＆ドロップしてXに投稿したい。noteの原稿に貼り込みたい。そんなことが、すんなりとはできない。拡大表示して画像をコピーしてXでペースすればできるが、ちょっと手間である。
-仕事に関係する写真をひとまとめにしておこうと思っても、アルバムという大げさな機能を使うことになる。かといって、ローカルのパソコン上にわざわざダウンロードして写真を扱うことが、そ</description><guid isPermaLink="false">https://ascii.jp/elem/000/004/464/4464599/</guid><pubDate>Sat, 26 Dec 2026 10:59:09 +0000</pubDate></item><item><title>エンジニア転職活動で30社に落ちた私が、QAエンジニアという職種と運命の会社に出会うまで</title><link>https://qiita.com/kmrzk/items/140a103845cdb3d6d4eb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] はじめに
-こんにちは。@kmrzkです。
-私は約1年前、QAエンジニアとして株式会社LITALICOに転職しました。実は、その転職活動は、決して順風満帆なものではありませんでした。一方で、その転職活動を通じて、私は非常に重要な気付きを得ました。転職から1年経った今、改めてその経験と気付きを整理し、書き記しておくことは、何か今後のためになるような気がしました。
-そこで今回は、1年前の転職活動について振り返りたいと思います。
-この記事には、いくつか実際の会話に関する記述が含まれます。
-それらは、私の記憶に基づいて再現したものであり、一言一句そのままではない点についてご了承ください。
-第1章 転職前</description><guid isPermaLink="false">https://qiita.com/kmrzk/items/140a103845cdb3d6d4eb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>AIに「可」の成績をつけられた自社HPを「優」にした話</title><link>https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.873] はじめに
-突然ですが、自社のホームページをリニューアルしました。
-きっかけは部長がAIにサイトを診断させたところ「2026年の今となってはデザインが古い」と言われたことでした。
-採点してもらう
-私も気になってリニューアル前のHPをAIに採点してもらったら結果は68点、大学でいうところの「可」の成績をもらいました。単位はもらえるけどギリギリラインのあの「可」です。その下はもう「不可」です、落単しちゃいます😭
-てきびし～～～；；
-決して悪くはないものの、たしかに「時代遅れ」「情報量に対して余白が少ない」などの厳しい指摘が入りました。それなら、HPをリニューアルして今どきのサイトにしよう！という話に</description><guid isPermaLink="false">https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG</title><link>https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</link><description>[score: 0.876] Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプ...</description><guid isPermaLink="false">https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</guid><pubDate>Sat, 26 Dec 2026 10:49:18 +0000</pubDate></item><item><title>新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～</title><link>https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] いえらぶ開発部にサンタがやってきた
-ホッホッホ、メリークリスマス！今日はミニチェック1問に合格すると、ごほうびが180分になるぞい。12:00からは先着1名に好きな書籍1冊が当たるおまけ問題もあるぞい。
-12月24日と25日、いえらぶGROUPの新人Claude Codeに、サンタが来ました。
-ひとしきりホッホッホと言ったあと、「では本題です」と、何事もなかったように仕事の話に戻ります。
-ほどよい温度差の演出です。
-はじめに
-いえらぶＧＲＯＵＰの開発部で執行役員を務めております、和田です。わだけんです。
-去年は新人にAIを一時的に禁止した話を書き、今年の夏は、その判断を仕組みにした「新人AI制</description><guid isPermaLink="false">https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>旅行会社に予約システム提供の会社 個人情報約235万件漏えいか</title><link>https://news.web.nhk/newsweb/na/nd-20261226de98257</link><description>[score: 0.877] 旅行会社向けに予約などのシステムを提供する「USAEL」は、不正アクセスを受けて旅行を予約した人などの個人情報およそ235万件が漏えいしたおそれがあると発表しました。
-会社によりますと、このうちお…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 27 Dec 2026 00:16:51 +0000</lastBuildDate><item><title>Antimemetics（反AI言説は反ミームか）｜roncele</title><link>https://note.com/roncele/n/na4704c55280a</link><description>[score: 0.864] Antimemetics（反AI言説は反ミームか）｜roncele AI権利章典が出たらしいメモ12/16に発表されたらしい。 米国イラストレーターがちょっと期待している反応をしてたので。 やっと地獄が終わるのか的な雰囲気かもしれない。 PDFがあって 6. The Right to Data Privacy and Protection from Deepfakes, Fraud, Surveillance Pricing, and Abuse. AI systems must be design...</description><guid isPermaLink="false">https://note.com/roncele/n/na4704c55280a</guid><pubDate>Sat, 26 Dec 2026 23:21:23 +0000</pubDate></item><item><title>大石氏の架空発言掲載　いのち幹部「由々しき問題」、本人は「日本ポンコツセンター」指摘</title><link>https://www.sankei.com/article/20261226-BU53V4TVLJD2RML66UWPF26CXY/?outputType=asynd</link><description>[score: 0.865] いのちの党（旧れいわ新選組）の高井崇志幹事長は25日に開いた不定例記者会見で、情報の真偽を検証する「日本ファクトチェックセンター」が2月の衆院選中、党首討論の検証記事でれいわの大石晃子共同代表（当時、現在は離党）の実在しない発言を紹介した問題を巡り、「本当に由々しき問題だ」と述べた。SNS上の偽・誤情報対策について「政府を挙げて取り組むべき重要なテーマだ」と強調した。
+ファクトチェックセンターは11月25日、問題の経緯をまとめた報告書と再発防止計画を公表した。高井氏は、衆院選中に誤情報が発信されたことへの受け止めや党としての対応に関する質問に答えた。
+高井氏は衆院議員時代にSNS上の偽・誤情報</description><guid isPermaLink="false">https://www.sankei.com/article/20261226-BU53V4TVLJD2RML66UWPF26CXY/?outputType=asynd</guid><pubDate>Sat, 26 Dec 2026 23:42:03 +0000</pubDate></item><item><title>ジオテクノロジーズ、街の魅力やトレンドに出会える新サイト「Commu-city」 地図と1日約50万枚のレシート情報を活用した「かえるトコ」も同時提供</title><link>https://ai.watch.impress.co.jp/docs/news/2166732.html</link><description>[score: 0.866] ニュース
+ジオテクノロジーズ、街の魅力やトレンドに出会える新サイト「Commu-city」
+地図と1日約50万枚のレシート情報を活用した「かえるトコ」も同時提供
+2026年12月23日 14:00
+ジオテクノロジーズは12月23日、世の中のトレンドや街の新たな魅力に出会えるWebサイト「Commu-city（コミュシティ）」の提供を開始した。同社が長年培ってきた独自のデジタル地図データの強みを活かし、発見・体験・つながりが得られる場として展開する。公開にあわせて、欲しい商品がどこで売っていたかをユーザー同士で教え合える新サービス「かえるトコ」の提供もサイト内で開始した。
+AIが地図を読む未来を</description><guid isPermaLink="false">https://ai.watch.impress.co.jp/docs/news/2166732.html</guid><pubDate>Sat, 26 Dec 2026 22:49:39 +0000</pubDate></item><item><title>さよならローカルCLI、Claude Projectsへようこそ</title><link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link><description>[score: 0.866] さよならローカルCLI、Claude Projectsへようこそ Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方...</description><guid isPermaLink="false">https://zenn.dev/karamage/articles/0ef44d8437e7b7</guid><pubDate>Sat, 26 Dec 2026 18:36:24 +0000</pubDate></item><item><title>【動画】大雪の見通し 注意点は 気象予報士が解説（27日7時）</title><link>https://news.web.nhk/newsweb/na/nd-20261227de98367</link><description>[score: 0.867] ↑↑↑【今後の注意点などについて気象予報士の解説動画】↑↑↑
+上空の強い寒気の影響で、27日は東日本から西日本の日本海側を中心に雪が強まっています。夜にかけては日本海側では、発達した雪雲が流れ込んで…
 あわせて読みたい
-【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧
-日本海側で大雪27日にかけ積雪さらに増えるか 交通影響警戒
-12月26日 19:09
-【雪 交通影響】空の便183便欠航 圏央道と中央道一部通行止め
-12月26日 20:58
+【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒
+12月27日 6:03
+【交通影響】北海道や関西の鉄道 運休や遅れ続く
+12月27日 7:37
+新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず
+12月27日 5:00
+【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」
+12月27日 2:17
+名古屋連続強盗 「1億円以上持参を」やりとり詳細</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261227de98367</guid><pubDate>Sat, 26 Dec 2026 22:57:51 +0000</pubDate></item><item><title>突然のメール「ブログ売りませんか？」 - 団塊シニアのひとりごと</title><link>https://se278019.hatenablog.com/entry/2026/12/26/%E7%AA%81%E7%84%B6%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%80%8C%E3%83%96%E3%83%AD%E3%82%B0%E5%A3%B2%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%EF%BC%9F%E3%80%8D</link><description>[score: 0.867] 先日一通のメールが届いた「ブログを売りませんか？」売却の相談メ
+ールだった、ブログ、WEBメディア、YOUTubeチャネルなどの事業を
+売買できる場を提供してる企業で私のブログの記事を読んでの案内だ
+った。
+ブログを買いたい人がいるのが驚きだった、調べて見るとブログ記事
+は資産と捉えてることだった、Googleからの評価、検索順位、アドセ
+ンス承認実績から売買会社はその仲介役としてターゲットにアプロ―
+チ、売却後は買主のもので自分のブログの更新はできなくなる、だか
+らブログをやめようとする人、もしくは別のブログを立ち上げようと
+する人には検討の余地があるかもしれない。
+この売却相談には登録しな</description><guid isPermaLink="false">https://se278019.hatenablog.com/entry/2026/12/26/%E7%AA%81%E7%84%B6%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%80%8C%E3%83%96%E3%83%AD%E3%82%B0%E5%A3%B2%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%EF%BC%9F%E3%80%8D</guid><pubDate>Sun, 27 Dec 2026 00:02:08 +0000</pubDate></item><item><title>来年 2027年のえと「ひつじ」の絵馬作り最盛期 長野 松本</title><link>https://news.web.nhk/newsweb/na/nd-20261227de98365</link><description>[score: 0.868] 長野県松本市では、来年、2027年のえとの「ひつじ」を絵筆で描く手作りの絵馬の制作が最盛期を迎えています。
+松本市で日本茶の販売店を営む日野和俊さん（77）は、店を切り盛りするかたわら、およそ50…
+注目ワード
+あわせて読みたい
+【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒
+12月27日 6:03
+新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず
+12月27日 5:00
+大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす
+12月27日 5:14
+【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」
+12月27日 2:17
+名古屋連続強盗 「1億円以上</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261227de98365</guid><pubDate>Sat, 26 Dec 2026 21:55:35 +0000</pubDate></item><item><title>【交通影響】北海道や関西の鉄道 運休や遅れ続く</title><link>https://news.web.nhk/newsweb/na/nd-20261227de98377</link><description>[score: 0.868] 大雪のため、JR北海道の列車の運行は27日も影響が続く見通しです。また、関西も鉄道や空の便など、交通への影響が続いています。
+【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒
+【大雪…
+あわせて読みたい
+【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒
+12月27日 6:03
+新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず
+12月27日 5:00
+大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす
+12月27日 5:14
+【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」
+12月27日 2:17
+名古屋連続強盗 「1億円以上持参を」やりと</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261227de98377</guid><pubDate>Sat, 26 Dec 2026 22:57:51 +0000</pubDate></item><item><title>ソフトバンクが全国に広がる5G SAネットワークをアピール――「通信接続率MAP」で掲載されていない市区町村があるのはなぜだ</title><link>https://www.itmedia.co.jp/mobile/articles/2612/20/news008.html</link><description>[score: 0.869] 2026年12月8日、ソフトバンクがネットワークに関する説明会を開催した。5G SAに注力していることもあり、他社の5G SAエリアマップと露骨に比較しているのが印象的であった。
+KDDIとは互角に勝負している一方、5G SAに出遅れているNTTドコモ、まったく着手できていない楽天モバイルという構図がハッキリしていた。
+この記事は、毎週土曜日に配信されているメールマガジン「石川温のスマホ業界新聞」から、一部を転載したものです。今回の記事は2026年12月12日に配信されたものです。メールマガジン購読（税込み月額825円）の申し込みはこちらから。
+ソフトバンクとKDDIは、4Gで使っていたローバ</description><guid isPermaLink="false">https://www.itmedia.co.jp/mobile/articles/2612/20/news008.html</guid><pubDate>Sat, 26 Dec 2026 22:49:39 +0000</pubDate></item><item><title>最初から「やりたい」子なんていない。名門幼児教室代表・石井大貴さんに聞く、AI時代に「やり抜く力」を育てる方法</title><link>https://studyhacker.net/daiki-ishii-interview01</link><description>[score: 0.870] 仕事の資料は、AIに下書きさせるようになった。小学生の子どもまで、わからないことがあるとまずAIに聞いている。便利になったのはありがたい。けれど、親である自分達が時間をかけて身につけてきた知識や考える力は、これからどれだけ役に立つのだろう……。 頭で考える力の価値が下がっていくのなら、子どもには何を身につけさせればいいのか。親として、その答えを持てずにいる人も多いのではないでしょうか。 AIの時代に子どもに残したい力を中心に、35年の歴史を持つ幼児教室「つくし会」を運営し、ABCテレビ『おはよう朝日です』の体操コーナー「おきトレ」も監修する、株式会社LOCOK代表の石井大貴さんに聞きました。 </description><guid isPermaLink="false">https://studyhacker.net/daiki-ishii-interview01</guid><pubDate>Sat, 26 Dec 2026 22:31:01 +0000</pubDate></item><item><title>名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに</title><link>https://news.web.nhk/newsweb/na/nd-20261227de98338</link><description>[score: 0.870] 名古屋市中心部の路上で腕時計の買い取り業者が狙われた連続強盗事件で、被害者を現場に呼び出した人物は実在する人になりすましてスイスの高級腕時計の買い取りを持ちかけ、1億円以上の現金を持参するよう求めてい…
+あわせて読みたい
+名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か
+12月26日 12:10
+日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒
+12月27日 0:26
+【26日 交通】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ
+12月26日 23:22
+【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）
+12月26日 22:40
+新潟 湯沢町 側溝で</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261227de98338</guid><pubDate>Sat, 26 Dec 2026 20:57:12 +0000</pubDate></item><item><title>国立国会図書館、地図上でクリックした地点の地図資料を串刺し検索できる新機能を公開【やじうまWatch】</title><link>https://internet.watch.impress.co.jp/docs/yajiuma/2167588.html</link><description>[score: 0.870] 国立国会図書館、地図上でクリックした地点の地図資料を串刺し検索できる新機能を公開【やじうまWatch】 yuiseki</description><guid isPermaLink="false">https://internet.watch.impress.co.jp/docs/yajiuma/2167588.html</guid><pubDate>Sat, 26 Dec 2026 22:49:39 +0000</pubDate></item><item><title>福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ</title><link>https://news.web.nhk/newsweb/na/nd-20261227de98336</link><description>[score: 0.870] 福岡県議会の正副議長ポストをめぐり金銭授受が指摘されている問題で、自民党県議団で強い影響力があったとされる原口剣生議員と松本國寛議員に対し、近く辞職勧告決議案が提出されることになりました。
+福岡県…
+あわせて読みたい
+百条委員会 原口議員 金銭授受否定も“記憶にない”繰り返す
+12月25日 22:52
+日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒
+12月27日 0:26
+【26日 交通】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ
+12月26日 23:22
+【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」
+12月27日 2:17
+新潟 湯沢町 側溝で男児死亡 </description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261227de98336</guid><pubDate>Sat, 26 Dec 2026 21:55:35 +0000</pubDate></item><item><title>【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch</title><link>https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html</link><description>[score: 0.870] 今すぐ読みたい！人気記事
+AIが“ダチ”になった。Meta「Muse」と過ごした2週間
+2026年12月26日 09:12
+米MetaのAIエージェント「Muse」が突然来日した。米国で9月8日に発表されてから「しばらく日本には来なさそうだ」と思って高を括っていたが、10月23日に日本でもサービス開始すると発表。筆者としては少し寝耳に水の気分だったのだが、AI時代においては変化も速いということなのだろう。
+Museは、クラウド上の専用の仮想マシンで動作し、利用者に代わってタスクを進めるパーソナルAIエージェントだ。正直なところ、使い始めるまでは「まあ俺はClaudeを契約しているし、出番なさそ</description><guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html</guid><pubDate>Sat, 26 Dec 2026 15:49:11 +0000</pubDate></item><item><title>日経平均は大幅反発、ＡＩ・半導体株に好材料重なる | ロイター - Reuters</title><link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPYUxRRjkxekJoM2ViWktaMDVLZVdHLUptZENtNWZONEVGMGtzVmNNUjBjUTZfVHk5SkRuWFVxM3hFZnZnWnBJa1k0MFNEMzRJY0RzZWFGQUplZmk0VF9VaTV4eHV5VlJOWWIxcHdQMU8yNUtlRWpiVzhnNGQ3Z3J2akJNNlFMZw?oc=5</link><description>[score: 0.871] 日経平均は大幅反発、ＡＩ・半導体株に好材料重なる | ロイター Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihgFBVV95cUxPYUxRRjkxekJoM2ViWktaMDVLZVdHLUptZENtNWZONEVGMGtzVmNNUjBjUTZfVHk5SkRuWFVxM3hFZnZnWnBJa1k0MFNEMzRJY0RzZWFGQUplZmk0VF9VaTV4eHV5VlJOWWIxcHdQMU8yNUtlRWpiVzhnNGQ3Z3J2akJNNlFMZw?oc=5</guid><pubDate>Sat, 26 Dec 2026 22:09:18 +0000</pubDate></item><item><title>政府、「陰謀論者」の動画公開　有名俳優、放送作家を起用：時事ドットコム</title><link>https://www.jiji.com/jc/article?k=2026122600042&amp;g=pol</link><description>[score: 0.872] 政府、「陰謀論者」の動画公開 有名俳優、放送作家を起用
+政府は２５日、陰謀論や都市伝説を扱うユーチューバー「ナオキマン」さんをナビゲーターに起用した動画を、安全保障政策に関する公式広報サイトで公開した。俳優の観月ありささんや矢田亜希子さんが出演し、放送作家の鈴木おさむさんが企画・脚本を担当。「世界を消した主婦」と題された３０分程度のドラマで、国際的な物流が止まり日常生活に影響していく様子を描く。
+動画は若年層向け。ナオキマンさんの起用には与野党から強い疑問が呈されているが、木原稔官房長官は２５日の記者会見で「有用なコンテンツだ」と強調した。</description><guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122600042&amp;g=pol</guid><pubDate>Sat, 26 Dec 2026 23:21:23 +0000</pubDate></item><item><title>ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました</title><link>https://zenn.dev/bun913/articles/8445f7db219f2f</link><description>[score: 0.874] こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのような試験を受けていました。 この記事にも書いていますが、自分の衝動に従って、なんか面白そうなので ISTQB の試験を15〜20種類ほど取ってみようと考えています（この試験で9種類目になります）。...</description><guid isPermaLink="false">https://zenn.dev/bun913/articles/8445f7db219f2f</guid><pubDate>Sat, 26 Dec 2026 23:31:35 +0000</pubDate></item><item><title>石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索</title><link>https://news.web.nhk/newsweb/na/nd-20261227de98371</link><description>[score: 0.874] 能登半島地震の影響で、石川県の能登地方では観光地の被災や宿泊施設の休業などが相次ぎ、2025年の観光客の数は、地震前のおよそ6割にとどまりました。こうした中、能登地方を代表する観光地、石川県七尾市の和…
+あわせて読みたい
+能登半島地震 被災した介護施設の死亡率 地震直後2倍に
+12月26日 18:10
+【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒
+12月27日 6:03
+新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず
+12月27日 5:00
+大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす
+12月27日 5:14
+【大雪 車の注意点】「厚さ数cmの圧雪路</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261227de98371</guid><pubDate>Sun, 27 Dec 2026 00:00:25 +0000</pubDate></item><item><title>“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線</title><link>https://wired.jp/article/youtube-tidal-fully-ai-music-payout-ban/</link><description>[score: 0.874] すべて人工知能（AI）で生成した楽曲は、音楽サブスクリプションの収益分配の対象から除外する方針を、このほどYouTubeが発表した。また音楽ストリーミングサービスのTidalは、完全にAIで生成された楽曲の受け入れを拒み、すでに配信された楽曲を順次削除する方針に転じている。なお、両社が対象にしているのは原則として“完全AI”の楽曲で、AIを制作の支援に用いた楽曲の配信は認めている。
+「ファンが音楽のサブスクリプションに支払うお金は、音楽をつくる人々のためになるべきです」と、YouTubeで音楽事業開発を統括するワリード・ディアブは説明する。一方、AI楽曲が除外されるのはサブスクリプションの収益</description><guid isPermaLink="false">https://wired.jp/article/youtube-tidal-fully-ai-music-payout-ban/</guid><pubDate>Sat, 26 Dec 2026 23:13:53 +0000</pubDate></item><item><title>ハニーポット作ってどう攻撃されるか見てみた</title><link>https://qiita.com/krystasis/items/a901cef1963933f92143?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.875] みなさんは、自分が公開しているサイトにどれくらい攻撃が来ているか、数えた事はありますか?
+自分は個人開発でいくつかサービスを公開しているのですが、実際に何がどれくらい来ているのかは知りませんでした。
+最近セキュリティの勉強をしていて、「自分のサービスには何が来ているんだろう?」と気になったので、数えるためだけのサイト(ハニーポット)を作ってみる事にしました。
+やった事はシンプルで、誰にも教えていないドメインに、架空の会社のサイトを置いただけです。
+先に結果を言ってしまうと、78 日で 292,596 件のリクエストが来ました。しかも、最初の 1 件が来たのは公開からたった 209 秒後です。誰</description><guid isPermaLink="false">https://qiita.com/krystasis/items/a901cef1963933f92143?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 20:15:03 +0000</pubDate></item><item><title>米国株は2027年前半にV字回復の可能性　金融・インフラなど8セクター16銘柄に注目</title><link>https://forbesjapan.com/articles/detail/110185?s=ns</link><description>[score: 0.875] 2026年末の米国株式市場の調整は、新たな弱気相場の始まりではなく、より幅広い銘柄が上昇する強気相場へ移行するために必要な仕切り直しだったと、後に振り返られるかもしれない。人工知能（AI）関連銘柄のバリュエーション（株価評価）、AI向けの設備投資、企業の利益成長の鈍化に対する懸念で投資家心理が悪化した。S&amp;P 500種株価指数は投資家心理の悪化を受け、2026年第4四半期に大きく変動した。
+S&amp;P 500の終値は米国時間2026年10月6日の7818.93から12月15日の6893.46まで約11.8％下落した。12月24日には7430.92を付け、12月15日の終値から約7.8％反発した。
+</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110185?s=ns</guid><pubDate>Sat, 26 Dec 2026 22:52:04 +0000</pubDate></item><item><title>富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発</title><link>https://www.itmedia.co.jp/business/articles/2612/27/news009.html</link><description>[score: 0.876] 2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の初出は1月13日、文中の記述は掲載当時のまま。
+生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。
+インフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセット</description><guid isPermaLink="false">https://www.itmedia.co.jp/business/articles/2612/27/news009.html</guid><pubDate>Sat, 26 Dec 2026 23:30:48 +0000</pubDate></item><item><title>小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア..</title><link>https://anond.hatelabo.jp/20261225162104</link><description>[score: 0.878] 小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア.. 小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、アマノのCLOUZAとKING OF TIMEを試してみた。 いや、もう本当にひどい。 特にKING OF TIMEは、無料体験をするだけなのに、会社の情報をあれこれ入力させられ、挙げ句の果てには「経費精算サービスの導入を見直していますか？」とか、関係のないアン...</description><guid isPermaLink="false">https://anond.hatelabo.jp/20261225162104</guid><pubDate>Sat, 26 Dec 2026 22:51:03 +0000</pubDate></item><item><title>オーバードーズ 当事者を長期的に支援 新たな取り組み始まる</title><link>https://news.web.nhk/newsweb/na/nd-20261226de98304</link><description>[score: 0.879] 若者の薬の過剰摂取＝オーバードーズが深刻な問題となる中、当事者を長期的に支援する民間の新たなプログラムが始まりました。
+NHKが全国の救命救急センターに行ったアンケートでは、過去5年間でオーバード…
+あわせて読みたい
+日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒
+12月27日 0:26
+【26日 交通】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ
+12月26日 23:22
 帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク
 12月26日 16:37
 脱線事故の京成電鉄押上線 3日ぶり 全線運転再開
-12月</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261226de98257</guid><pubDate>Sat, 26 Dec 2026 11:51:00 +0000</pubDate></item><item><title>AI 時代のソフトウェアエンジニアの生き方と学び方</title><link>https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</link><description>[score: 0.878] ※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できるようになり、もうコードを読んでないという人も多いと思います。AI なしで仕事をしていた頃に戻りたいという人はもうあまりいないでしょう。 しかしこれは、これ...</description><guid isPermaLink="false">https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</guid><pubDate>Sat, 26 Dec 2026 03:07:44 +0000</pubDate></item><item><title>2027年の米国株見通し③『AI革命の第2章と半導体産業の構造変化』</title><link>https://note.com/cjdbx883/n/nbdb0cfdf141d</link><description>[score: 0.879] 2027年の米国株見通し③『AI革命の第2章と半導体産業の構造変化』
-1．AI設備投資は本当にピークアウトするのか
-2026年後半のAI相場では、設備投資のピークアウト懸念が強まった。しかし、現実の投資予想は、株式市場の悲観論とは異なる方向に動いている。
-私が11月に参照したゴールドマン・サックスの資料では、主要ハイパースケーラー5社の2027年の設備投資予想は、年初の6,300億ドルから、7～9月期決算発表シーズンの開始時点には9,300億ドル、11月には1兆1,500億ドルへと上方修正された。年初比約83％の上方修正である。もちろん、AI産業の先行きを判断するには、投資計画だけでなく、世界</description><guid isPermaLink="false">https://note.com/cjdbx883/n/nbdb0cfdf141d</guid><pubDate>Sat, 26 Dec 2026 08:57:10 +0000</pubDate></item><item><title>Copilot Cowork や Claude Desktop の Computer Use で 技術検証を自動化</title><link>https://qiita.com/katohiro_fi/items/e13fffc573fbaa22c485?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.879] 今日はアドベントカレンダーの最終日ですね。
-IBMer有志のMicrosoft技術カレンダー Advent Calendar 2026 では色々と技術検証の記事を投稿しましたが検証の操作はほぼ全て AI に任せていました。
-使用したツールは Copilot Cowork と Claude Desktop です。
-Copilot Studio でエージェントを作るのも、質問を送るのも、スクショを撮るのも、AI が画面を見ながらやってくれていました。
-Qiita に下書きを保存する作業も途中からは Claude Desktop です。
-で、1ヶ月使ってみた感想なのですが…Computer Use </description><guid isPermaLink="false">https://qiita.com/katohiro_fi/items/e13fffc573fbaa22c485?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる</title><link>https://www.techno-edge.net/article/2026/12/26/6177.html</link><description>[score: 0.881] 元『Overwatch』のプロeSports選手で、動画配信サービスKickのストリーマー「xQc」ことフェリックス・レンジェル氏が、Steamで2027年第2四半期に発売が予定されるゲームの体験版をAIバイブコーディングで再現し、物議を醸しています。
-同氏は12月21日にKickで行われたライブ配信で、最初はDIYロケットのシミュレーター的な作品『Basement to the Sky』の体験版を試遊したところ、それが良いゲームで十分楽しめるものだと語っていました。ところが配信中に「もしこの人のゲームをパクったらどうなるかな？」「もしやったら、すごく罪悪感を感じるだろうね」と述べ、さらに配信</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/26/6177.html</guid><pubDate>Sat, 26 Dec 2026 09:07:27 +0000</pubDate></item><item><title>「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い</title><link>https://togetter.com/li/2789920</link><description>[score: 0.882] 「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い るー @ru__ru__ru__ru 夜、雑にOpus5.6に「おっぱいの物理演算したいからFEMするよ」って投げてたら、雑な解析してくれてた。クオリティ足りないよ！ ​それは良いんだけど、アウトプット読んでたら 「歩きのずれ：胸を1000cm³まで大きくしても2.8cmで、実測に届きません。」 だって。 ​ちょっ！待って！ 『実測』だと…… ...</description><guid isPermaLink="false">https://togetter.com/li/2789920</guid><pubDate>Sat, 26 Dec 2026 11:19:11 +0000</pubDate></item><item><title>なぜ「Muse」にハマるのか　ChatGPTに飽きた人も使い続ける3つの理由 (1/6)</title><link>https://ascii.jp/elem/000/004/461/4461974/</link><description>[score: 0.883] なぜ「Muse」にハマるのか ChatGPTに飽きた人も使い続ける3つの理由 (1/6) Metaが10月23日に日本でのサービスを開始したパーソナルAIエージェント「Muse」は大きな支持を集め、12月20日の時点で、App StoreとGoogle Playの無料アプリランキングでそろって1位に入っている。ひと足先に9月から提供が始まった北米でも約6週間で1000万人以上が使い始めたと発表されている。 筆者のまわりでもITオタ...</description><guid isPermaLink="false">https://ascii.jp/elem/000/004/461/4461974/</guid><pubDate>Sat, 26 Dec 2026 07:09:43 +0000</pubDate></item><item><title>CA Tech Loungeを作って3年半経ちました</title><link>https://qiita.com/takarada/items/b9b6a2b7c0c612eb60cc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.883] この記事は、CA Tech Lounge Advent Calendar 2026 最終日、25日目の記事です。
-こんにちは。サイバーエージェントで技術人事を担当している、CA Tech Lounge 室長の宝田です。
-CA Tech Lounge（以下、Lounge）を作って、気づけば3年半が経ちました。
-今回は、今年のLoungeの活動を数字で振り返りながら、室長として今年印象だったエピソード、来年の取り組みについてお話ししたいと思います。
-CA Tech Loungeとは
-CA Tech Lounge は、サイバーエージェントが渋谷のオフィス「Abema Towers」の一角に設けた、技</description><guid isPermaLink="false">https://qiita.com/takarada/items/b9b6a2b7c0c612eb60cc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Sat, 26 Dec 2026 08:17:28 +0000</pubDate></item><item><title>ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title><link>https://forbesjapan.com/articles/detail/109990</link><description>[score: 0.886] ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン） あなたはLinkedInの専門家やキャリアコーチが勧めることを文字通りすべて実践してきた。 人工知能（AI）の応用スキルを習得し、仕事でChatGPTやClaudeを使いこなせるようになった。自分が眠っている間も働いてくれるAIエージェントのチームを管理する方法を知っている。自分の職務に関連するAIの認定資格も取得した。さ...</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109990</guid><pubDate>Sat, 26 Dec 2026 10:00:32 +0000</pubDate></item><item><title>エボラ死者7000人超、コンゴ民主共和国 封じ込め追いつかず - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBHRjFrWjFLOHdqSTVmZ2ZNMjlMNEFuYmRDelZPaE9wRG84ZVp2ZWU4RzVrOExMaGZYZktnQTl3WTFGeG91dnZhTGlsdkJTUWJ3WTl4REJaY0VaWXlQZ19ZMmU3dUVHbWd0SnVvdjFUTF9uaHJHOUV5Uk93MTlPQTA?oc=5</link><description>[score: 0.887] エボラ死者7000人超、コンゴ民主共和国 封じ込め追いつかず Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTFBHRjFrWjFLOHdqSTVmZ2ZNMjlMNEFuYmRDelZPaE9wRG84ZVp2ZWU4RzVrOExMaGZYZktnQTl3WTFGeG91dnZhTGlsdkJTUWJ3WTl4REJaY0VaWXlQZ19ZMmU3dUVHbWd0SnVvdjFUTF9uaHJHOUV5Uk93MTlPQTA?oc=5</guid><pubDate>Sat, 26 Dec 2026 10:49:55 +0000</pubDate></item><item><title>エプスタイン文書の追加開示めぐり攻防　多数派奪還する下院民主党と司法省</title><link>https://www.cnn.co.jp/usa/35257050.html</link><description>[score: 0.895] エプスタイン元被告の裁判に関連した司法省が公開した文書を印刷したもの/Jonathan Raa/NurPhoto/Getty Images （CNN） クリスマスイブの24日、米司法省と下院民主党の新指導部が、性犯罪で起訴され勾留中に死亡した米実業家ジェフリー・エプスタイン元被告の捜査資料をめぐり、激しい攻防を繰り広げた。民主党側は、政府が数百万ページの捜査資料を隠ぺいしているとして、追加開示を求めている。 1月発足の新議会で下院監視委員会の委員長を務めるロバート・ガルシア議員は、司法省が捜査資料を24日までに提出しなかったことを受けて隠ぺいを非難。司法省はガルシア氏への書簡で、資料はすでに議</description><guid isPermaLink="false">https://www.cnn.co.jp/usa/35257050.html</guid><pubDate>Sat, 26 Dec 2026 05:01:46 +0000</pubDate></item><item><title>OpenAI、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 ——Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 | gihyo.jp</title><link>https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager</link><description>[score: 0.907] OpenAI、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 ——Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 | gihyo.jp OpenAI⁠⁠、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 —⁠—Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 OpenAIは2026年12月21日、企業や研究機関と連携し、AIを使って長年の課題に取り組む新プログラム「OpenAI Voyager」を発表</description><guid isPermaLink="false">https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager</guid><pubDate>Sat, 26 Dec 2026 09:22:28 +0000</pubDate></item></channel></rss>
+12月26日 15:29
+能登半島地震 被災した介護施設の死亡率</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261226de98304</guid><pubDate>Sun, 27 Dec 2026 00:00:25 +0000</pubDate></item><item><title>米ディーゼル価格、2026年の年間平均が過去最高に──前年比42％高</title><link>https://forbesjapan.com/articles/detail/110184?s=ns</link><description>[score: 0.881] 米国では2026年10月下旬から12月にかけてガソリン価格が大幅に下落し、2027年を迎える米国民にとって朗報となった。軽油価格も高値から下落したが、年末の値下がりを加味しても、2026年の軽油価格は年間平均で過去最高となる。
+米国の軽油価格は年間平均・週次ともに過去最高に
+年内最後となる1週分の軽油価格データはまだ公表されていない。米エネルギー情報局（EIA）は米国時間2026年12月29日に公表する予定だ。数カ月にわたる異例の高値は、年末の値下がり分を上回るほど年間平均価格を押し上げた。ロシアがウクライナに侵攻した2022年の年間平均価格の最高記録を更新することは計算上確実だ。
+米国で車を</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110184?s=ns</guid><pubDate>Sat, 26 Dec 2026 23:49:25 +0000</pubDate></item><item><title>ゼレンスキー大統領 “ロシアが大規模攻撃を準備”</title><link>https://news.web.nhk/newsweb/na/nd-20261227de98359</link><description>[score: 0.883] ウクライナでは、ロシアとの一時的な停戦の期間が終了したあと、首都キーウなどが攻撃を受けました。ゼレンスキー大統領は、ロシアが年末に向けて大規模攻撃を準備しているという認識を示し、事態の悪化を防ぐため、…
+あわせて読みたい
+クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡
+12月26日 18:19
+ロシアが日本企業幹部16人を入国禁止に 日本の制裁に対抗
+12月25日 10:18
+富士山と米レーニア山 両国立公園が初の姉妹提携へ
+12月26日 16:20
+インド洋大津波22年 最大の被災地で祈り
+12月26日 16:29
+「クリスマス停戦」終了 激しい戦闘の再開懸念も
+12月26日 6</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261227de98359</guid><pubDate>Sat, 26 Dec 2026 20:57:12 +0000</pubDate></item><item><title>ベネッセ、全てのデジタルサービス停止　不正アクセスを受け詳細調査 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/</link><description>[score: 0.884] ベネッセ、全てのデジタルサービス停止 不正アクセスを受け詳細調査
+ベネッセコーポレーションは一部の会員サイトで不正アクセスを検知したと発表した。安全性の確認のため、24日に個人向けおよび学校向けの全てのデジタルサービスを停止した。
+24日時点で詳細を調査中としており、状況が分かり次第報告するとしている。
+同社のデジタルサービスは通信教育「進研ゼミ」のタブレット学習や小中学校向けの学習ソフト「ミライシード」、保護者向けのアプリなど多岐にわたる。
+個人情報漏洩の事案が相次いでいます。最新ニュース・解説をまとめました。
+■個人情報の漏洩・恐れを公表した企業一覧
+■個人情報の漏洩・恐れを公表した企業一</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/</guid><pubDate>Sat, 26 Dec 2026 23:42:03 +0000</pubDate></item><item><title>2027年の米国株見通し④『資本が最も希少なものになる時代』</title><link>https://note.com/cjdbx883/n/nbb91d9b949e2</link><description>[score: 0.885] 2027年の米国株見通し④『資本が最も希少なものになる時代』
+はじめに
+2027年の米国株見通しの第4弾だ。今回は1万字を超えるため、最後に「結論」を箇条書きまとめる形式にしてある。お忙しい方は、興味のある部分を読んでいただき、最後の結論部分だけチェックしてもらっても良いかもしれません。それだけ重要なテーマでもあるということです。
+１．AI時代に最も希少なものは何か
+これまでのAI相場において最も希少であったのは、GPUや計算能力であった。その後、HBM、先端パッケージ、光通信、電力、変圧器、冷却設備など、AI産業を構成する様々な分野で供給制約が発生した。しかし、2026年は資本が最も希少なも</description><guid isPermaLink="false">https://note.com/cjdbx883/n/nbb91d9b949e2</guid><pubDate>Sat, 26 Dec 2026 23:52:35 +0000</pubDate></item><item><title>日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」</title><link>https://www.itmedia.co.jp/business/articles/2612/27/news010.html</link><description>[score: 0.885] 2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の初出は1月16日、文中の記述は掲載当時のまま。
+生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。
+インフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセット</description><guid isPermaLink="false">https://www.itmedia.co.jp/business/articles/2612/27/news010.html</guid><pubDate>Sat, 26 Dec 2026 23:30:48 +0000</pubDate></item><item><title>AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始</title><link>https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html</link><description>[score: 0.926] うっかり見逃していたけれど、ちょっと気になる――そんなニュースを週末に“一気読み”する連載。今回は、12月20日週を中心に公開された主なニュースを一気にチェックしましょう！
+Anthropicは12月21日、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を公開した。Claudeアプリでは全ての有料プランで両モデルを使え、無料プランはSonnet 5.6が標準モデルになる。
+100万トークンあたりのAPI価格は、Opus 5.6が入力4ドル、出力20ドル、Sonnet 5.6が入力2ドル、出力10ドルで、いずれも前モデルの5.5から据え置いた。ただし、Son</description><guid isPermaLink="false">https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html</guid><pubDate>Sat, 26 Dec 2026 21:29:14 +0000</pubDate></item></channel></rss>
