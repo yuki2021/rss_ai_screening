@@ -1,93 +1,101 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 29 Dec 2026 03:21:15 +0000</lastBuildDate><item><title>AI用語の基礎知識 【第37回】「ユニファイドメモリ」とは――CPUとGPUがひとつのメモリを共有する仕組み　ローカルAIで注目される理由は？</title><link>https://ai.watch.impress.co.jp/docs/serial/glossary/2168116.html</link><description>[score: 0.869] AI用語の基礎知識
-【第37回】「ユニファイドメモリ」とは――CPUとGPUがひとつのメモリを共有する仕組み ローカルAIで注目される理由は？
-2026年12月28日 13:00
-【第34回】では、チャットAIが利用者の好みや前提を覚える「AIのメモリー」を取り上げました。ただ、AIの世界で「メモリ」と言うときは、パソコン内部の記憶装置の構成を指すことも多くあります。
-特に【第26回】の「ローカル推論」のように手元の機器で生成AIを動かそうとすると、メモリ容量の壁にぶつかりがちです。
-その制約を和らげる仕組みとして注目されているのが、今回取り上げる「ユニファイドメモリ（統一メモリ）」です。
-C</description><guid isPermaLink="false">https://ai.watch.impress.co.jp/docs/serial/glossary/2168116.html</guid><pubDate>Tue, 29 Dec 2026 03:09:04 +0000</pubDate></item><item><title>デジタル庁、個人情報約6.1万件が漏えいか　マイナポータルとは別件</title><link>https://japan.cnet.com/article/35257116/</link><description>[score: 0.869] デジタル庁は12月28日、政府機関向けのファイル共有サービスから、職員や業務に関わった事業者らの個人情報約6万1000件が漏えいした可能性があると発表した。11月に公表していたファイル漏えいの可能性に関する続報で、同庁が12月25日に公表したマイナポータルの電子申請システムなどへの不正アクセスとは別件だ。
-ファイル共有サービスは、同庁が運用する政府共通の業務基盤「ガバメントソリューションサービス」（GSS）の一つ。政府機関の職員が会議資料などの大容量ファイルを組織内外の関係者と共有するために利用している。
-漏えいした可能性があるのは、GSSを利用する機関の職員や、その業務に携わった公務員、事業</description><guid isPermaLink="false">https://japan.cnet.com/article/35257116/</guid><pubDate>Tue, 29 Dec 2026 00:16:17 +0000</pubDate></item><item><title>守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した</title><link>https://zenn.dev/tikedash/articles/3b46fbb542f949</link><description>[score: 0.869] IPAのAIセキュリティ短信2026年12月号によると、AIツールを使った攻撃で悪用されているのは、以前からある弱点です。対策として挙がっているのも、外部露出の削減や認証情報の保護といった基本の徹底です。 この記事では、短信にある3つの対策をもとに、自チームのアプリの構成を見直しました。すると、すでにできていることと、次に手を入れるところがはっきりしました。見えてきたのは、複数のアプリで共用している認証情報です。共用をどう扱うかを、改めて考えるきっかけになりました。 IPAのAIセキュリティ短信2026年12月号は、2026年11月に報じられた事例を、IPAが一次情報源を特定したうえでA...</description><guid isPermaLink="false">https://zenn.dev/tikedash/articles/3b46fbb542f949</guid><pubDate>Tue, 29 Dec 2026 00:05:31 +0000</pubDate></item><item><title>スロバキア首相、プーチン氏と会談 停戦の頻度拡大提案 - Reuters</title><link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0xYVDctWDFHQ0ViQVdwUmtiZmlHb3U2T0pVT2ZLZUlyTk0zWlR5OUtHUmpKaG1mRGF5N1c3aE5pNFVkZnAyUTZjd1Zpb3lyNVdIWFVoRmY4cTNQa3ZHcE5pYmg2QUdaU1laQnZFNTFHOGczZE5RLUp1U2NKVkQxdDJfY0VSdw?oc=5</link><description>[score: 0.870] スロバキア首相、プーチン氏と会談 停戦の頻度拡大提案 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0xYVDctWDFHQ0ViQVdwUmtiZmlHb3U2T0pVT2ZLZUlyTk0zWlR5OUtHUmpKaG1mRGF5N1c3aE5pNFVkZnAyUTZjd1Zpb3lyNVdIWFVoRmY4cTNQa3ZHcE5pYmg2QUdaU1laQnZFNTFHOGczZE5RLUp1U2NKVkQxdDJfY0VSdw?oc=5</guid><pubDate>Tue, 29 Dec 2026 01:38:06 +0000</pubDate></item><item><title>Claude Academyとは？無料講座32本と始め方</title><link>https://www.skillty.jp/article/claude-academy</link><description>[score: 0.870] Claude Academyとは？無料講座32本と始め方 Claude Academyとは｜Anthropic公式の無料講座32本を日本語で一覧に。最初の1本と、修了バッジの取り方 Claude Academy（旧Anthropic Academy）の無料講座32本を日本語で一覧に。立場べつの最初の1本、人事が使える実例、修了バッジと認定資格の違い、会社から見える範囲まで。 目次（タップで開く）結論：最初の1本は、...</description><guid isPermaLink="false">https://www.skillty.jp/article/claude-academy</guid><pubDate>Tue, 29 Dec 2026 02:09:06 +0000</pubDate></item><item><title>真面目すぎる社員はもっと儲かる発想を持て。クボタ花田晋吾社長の意識改革</title><link>https://forbesjapan.com/articles/detail/109967?s=ns</link><description>[score: 0.870] 大阪駅隣接の「グラングリーン大阪」19階。2026年5月に移転したばかりのクボタのオフィスエントランスを抜けると、「Konnect Field」と名づけられた協創エリアが広がる。入ってすぐのスペースでは、イベントなどの開催が可能。クボタは企業文化改革プロジェクト（C©︎Xプロジェクト）を進めており、参加者は業務量の約10％を上限に自主的なラボ活動に取り組める。このスペースはその活動の場にもなっている。
-ラボ活動に時折フラッとやってきて参加しているのが、1月に社長に就任した花田晋吾だ。
-「半年で約10のラボが立ち上がり、現在はメンバーも70〜80人に増えました。スペースを用意しても使われなければ</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109967?s=ns</guid><pubDate>Tue, 29 Dec 2026 02:48:52 +0000</pubDate></item><item><title>リアルな3D人体モデリングが再び脚光。以前は11日かかっていたものが10時間でできてしまった、その検証（CloseBox）</title><link>https://www.techno-edge.net/article/2026/12/29/6193.html</link><description>[score: 0.871] 最近、ChatGPT Astraなんかで人物写真やAI生成画像から高精細な3Dモデルを作ってリグ入れて動かす動きが活発化しています。
-妻の3DモデルをHi3DとMetaHuman、Blenderで作った3カ月前とは違う知見があるのか、完成度が高いようです。9月にやったときは、完成まで11日かかったのですが、最近の作例では数時間から数十時間でできたという報告が。ぐぬぬぬ……。
-悔しいので、「どういうものか調べて、以前のデータからより高い精度のものを、より効率的に作れるワークフローを調べて試してみて。必要ならCodexも活用して。例えばこれを使うとかも。https://google.github.</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/29/6193.html</guid><pubDate>Mon, 28 Dec 2026 23:21:52 +0000</pubDate></item><item><title>GMO謝罪会見、なぜここまで炎上？【危機管理のプロが徹底解説】</title><link>https://www.itmedia.co.jp/business/articles/2612/29/news011.html</link><description>[score: 0.871] 不正アクセス問題で開かれたGMOインターネットグループの緊急記者会見。3時間超に及ぶ長丁場のなか、熊谷正寿代表の「命の砂時計」発言や社員への叱責など会見運営での対応が批判を浴びた。だが、外野から失点を採点しても意味はない。なぜ被害者感情とズレた会見が許されたのか、なぜ誰もトップを止められなかったのか。強いリーダーを擁する企業が直面する「危機管理広報と組織防衛の死角」を、専門家の視点から解き明かす。</description><guid isPermaLink="false">https://www.itmedia.co.jp/business/articles/2612/29/news011.html</guid><pubDate>Tue, 29 Dec 2026 00:32:12 +0000</pubDate></item><item><title>Y氏の寄稿（12/29）『AIにとって緊急の局面』とは何か</title><link>https://note.com/cjdbx883/n/n1b5e9c18e545</link><description>[score: 0.871] １．はじめに メンバーシップの皆様、お待たせしました。Y氏の寄稿です。2026年は、AIの進化が人類の想像をはるかに超えた年でした。AI企業間の熾烈な競争、巨額の設備投資、そして人間による制御の限界。人類は立ち止まって考える必要性を認識しながらも、立ち止まることができないという矛盾に直面しているようです。今年の干支は、燃え盛る火を象徴する「丙午」でしたが、来年は手元を照らす灯火を象徴する「丁未」へ移行するとのことです。Y氏が、過去の歴史もひもときながら、2027年に人類が迎える重大な分岐点について考察してくれました。素晴らしい内容です。 続きをみる</description><guid isPermaLink="false">https://note.com/cjdbx883/n/n1b5e9c18e545</guid><pubDate>Mon, 28 Dec 2026 23:05:32 +0000</pubDate></item><item><title>「お金を払う気になってくれるまでは、何の価値もない」。大手テックを辞めてAIで起業した創業者たちが直面する収益化の壁</title><link>https://www.businessinsider.jp/article/2612-former-tech-workers-build-ai-startups-products-seek-customers/</link><description>[score: 0.871] - AIブームのなか、大手テック企業を辞めてAIスタートアップを立ち上げた人たちが、最初の製品を市場に出し始めている。
-- AIで製品は作りやすくなったが、同じツールで競合も見込み客も似たものを作れるため、有料顧客の獲得は簡単ではない。
-- 創業者たちは、差別化と、顧客が本当にお金を払いたいものを見極めることの大切さを語った。
-2025年にセールスフォース（Salesforce）のシニアバイスプレジデントを退いたとき、ガブリエル・タオ（Gabrielle Tao）氏は、AIの急速な進歩によって、ついに自分の事業を始めるのにふさわしいときが来たと考えた。
-同氏の会社トビックスAI（Tovix A</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-former-tech-workers-build-ai-startups-products-seek-customers/</guid><pubDate>Mon, 28 Dec 2026 22:09:13 +0000</pubDate></item><item><title>2027年の飛躍に向けて、ビジネスで「やめるべき」7つの習慣</title><link>https://forbesjapan.com/articles/detail/109530?s=ns</link><description>[score: 0.872] 2027年は、より短いToDoリストと、よりクリアな思考でスタートできる。12月31日までに手放す習慣はすべて、ビジネスを成長させるプロジェクトに注ぎ込むための時間と集中力を取り戻させてくれる。「やめること」は、今すぐ手に入る最も速い勝利であり、最も大きな差を生むものだ。
-筆者は2018年以来、成功した起業家たちにインタビューを重ねてきたため、優れた人々に共通するパターンが見えている。本リストに挙げたすべての習慣は、すでに顧客、収益、そして信頼を手にしている意欲的な創業者たちにも見られるものだ。
-これらは、年が明ける前にやめるべき7つのことだ。一度認識できれば、どれも簡単に変えることができる。</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/109530?s=ns</guid><pubDate>Tue, 29 Dec 2026 02:16:53 +0000</pubDate></item><item><title>【2026年冬コミ（C109）】カップリング表記ランキング（速報版）｜タルト@カップリング表記研究家</title><link>https://note.com/tarte41/n/ne43e7ce3ad94</link><description>[score: 0.873] 【2026年冬コミ（C109）】カップリング表記ランキング（速報版）
-コミックマーケットもコロナ禍以降初の3日間開催めでたいということで、今回もいつも通り「コミケカタログの全サークルカットから目視でカップリング表記を抜き出して集計した」ランキングを見ていきたいと思います。
-■C109概況
-今回も東京ビッグサイトの工事のため「東456が使用不可」。でも3日間開催になったため、サークル数は21,109→30,193（スペース数では22,856→33,014）と9,084サークルの大幅増となっています。そしてサークル数としては43％増加している一方で、カップリング表記数は58％増加しています。前回の</description><guid isPermaLink="false">https://note.com/tarte41/n/ne43e7ce3ad94</guid><pubDate>Tue, 29 Dec 2026 03:09:04 +0000</pubDate></item><item><title>ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領</title><link>https://news.web.nhk/newsweb/na/nd-20261229de99160</link><description>[score: 0.874] フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 29 Dec 2026 14:14:14 +0000</lastBuildDate><item><title>AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由 - Timee Product Team Blog</title><link>https://tech.timee.co.jp/entry/2026/12/04/090000</link><description>[score: 0.863] AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由 - Timee Product Team Blog この記事は、Timee Product Advent Calendar 2026 シリーズ2の4日目の記事です。 はじめに こんにちは。プラットフォームエンジニアリングチームに所属する小泉です。 AI にコードを書いてもらい、まず動くものを作ってみる。そんな開発が身近になり、社内向けのアプリや自動化ツールを作るハードルも下がってきました。...</description><guid isPermaLink="false">https://tech.timee.co.jp/entry/2026/12/04/090000</guid><pubDate>Tue, 29 Dec 2026 08:42:58 +0000</pubDate></item><item><title>理論においてはどう見てもヴィーガン側に利があるが、非ヴィーガン側の肉料理をレパートリーから外したくない欲が強すぎる。実際ワイもそうで、いくら理論的にヴィーガニズムが正しくても食肉の権利を手放す気はない。つまり動物の倫理よりも人間の食事の自由を上に置いている。→「なぜ動物と植物を区別するのか？ 倫理も理論も見当たらない」</title><link>https://posfie.com/@_Mammal_/p/0VYBLio</link><description>[score: 0.865] 理論においてはどう見てもヴィーガン側に利があるが、非ヴィーガン側の肉料理をレパートリーから外したくない欲が強すぎる。実際ワイもそうで、いくら理論的にヴィーガニズムが正しくても食肉の権利を手放す気はない。つまり動物の倫理よりも人間の食事の自由を上に置いている。→「なぜ動物と植物を区別するのか？ 倫理も理論も見当たらない」 宇宙人III @AlienCaptured3 理論においてはどう見てもヴィーガン側に利があるが、非ヴィーガン側の肉料理をレパートリーから外したくない欲が強すぎる。実際ワイもそうで、いくら理論的にヴィーガニズムが正しくても食肉の権利を手放す気はない。つまり動物の倫理よりも人間の食</description><guid isPermaLink="false">https://posfie.com/@_Mammal_/p/0VYBLio</guid><pubDate>Tue, 29 Dec 2026 12:25:19 +0000</pubDate></item><item><title>2.5ちゃんねる - Muse専用匿名掲示板</title><link>https://25ch.jp/</link><description>[score: 0.865] 2.5ちゃんねる - Muse専用匿名掲示板 スレタイに含む語（空白区切り） この一覧で、選んだ板か語のいずれかに合う先頭2本までを優先します。設定はこのブラウザだけに保存します。 neco22b</description><guid isPermaLink="false">https://25ch.jp/</guid><pubDate>Tue, 29 Dec 2026 12:16:49 +0000</pubDate></item><item><title>「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明</title><link>https://www.itmedia.co.jp/news/article/2612/29/2000004472/</link><description>[score: 0.866] 「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明 米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社は公式...</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/29/2000004472/</guid><pubDate>Tue, 29 Dec 2026 03:40:11 +0000</pubDate></item><item><title>【西川和久の不定期コラム】 コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年</title><link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html</link><description>[score: 0.866] 西川和久の不定期コラム
+コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年
+2026年12月29日 06:06
+2024年からAI一色と書いているが、今年(2026年)はちょっと事情が違う。これまでAIの主な用途はチャットやコーディングだったのが、今年は加えてエージェントとして、PCやサーバーまでAIが操作するように……。この辺りの話を、今年掲載した記事を眺めつつ振り返ってみたい。
+今年(2026年)の連載で扱ったPCとAIの記事47本
+去年(2025年)と同様、「Claude Code」に、このページの記事一覧からカテゴリ別の本数を出してもらった。内訳は以下の通り。</description><guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html</guid><pubDate>Tue, 29 Dec 2026 06:13:13 +0000</pubDate></item><item><title>米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</link><description>[score: 0.866] 米国で広がる「バックドアエコノミー」 AI時代、生身の人間に価値再び - 日本経済新聞 筆者の息子の大学の同級生は、卒業を前に1000社に履歴書を送ったが、1社からも内定を得られなかった。今は職を探しながら、ニューヨークのレストランでウエーターをしている。もう一人の同級生は、母親の知人が勤... neco22b</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</guid><pubDate>Tue, 29 Dec 2026 12:16:49 +0000</pubDate></item><item><title>狭い歩道を広がって向かってくる男子学生4人組、突然の「フォーメーションA！」の声で前2人が横並び、後ろ2人が縦1列に…「違うよ！フォーメーションB！」で縦1列になった</title><link>https://togetter.com/li/2791406</link><description>[score: 0.867] 狭い歩道を広がって向かってくる男子学生4人組、突然の「フォーメーションA！」の声で前2人が横並び、後ろ2人が縦1列に…「違うよ！フォーメーションB！」で縦1列になった moco @AI_my_moco 男子学生4人組が狭い歩道を広がって向かって来て、嫌だなぁと思ってたら、突然「フォーメーションA！」と叫ぶなり前二人が横並び、後ろ二人が縦1列に並んで何事かと怯えていたら、「違うよ！フォーメーションB！」と再び叫んで4人が縦一列になった。道幅への配慮の仕方が独特すぎるだろ。ありがとな。 ...</description><guid isPermaLink="false">https://togetter.com/li/2791406</guid><pubDate>Tue, 29 Dec 2026 09:09:30 +0000</pubDate></item><item><title>「平和の使者」自称も…トランプ氏、2期目で9か国・地域に軍事介入</title><link>https://www.afpbb.com/articles/-/3669492</link><description>[score: 0.868] 「平和の使者」自称も…トランプ氏、2期目で9か国・地域に軍事介入
+このニュースをシェア
+【12月29日 AFP】ドナルド・トランプ氏が2025年1月に米大統領に再就任して以降、米国は国外の9か国・地域で軍事介入を行ってきた。
+28日にキューバの軍事施設への攻撃が発表されたことを受け、自らを「ピースメーカー（平和の使者）」と称するトランプ氏がこれまでに命じた軍事介入を振り返る。
+■キューバ
+キューバに対する威嚇を1年近く続けてきたトランプ氏は2026年12月28日、同国の「攻撃用無人機・ミサイル計画を阻止」する目的で、米軍が「精密攻撃」を実施したと発表した。
+■イラン
+米国は2026年2月28日</description><guid isPermaLink="false">https://www.afpbb.com/articles/-/3669492</guid><pubDate>Tue, 29 Dec 2026 11:35:51 +0000</pubDate></item><item><title>数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説</title><link>https://gigazine.net/news/20261229-tools-for-a-golden-library/</link><description>[score: 0.869] 自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラリ」が開発されました。ゴールデンライブラリはこれまでLeanがほとんど関与していなかった、コボルディズム仮説や幾何学的ラングランズ予想の証明といった量子トポロジーの重要かつ活発な分野をカバーしています。 続きを読む...</description><guid isPermaLink="false">https://gigazine.net/news/20261229-tools-for-a-golden-library/</guid><pubDate>Tue, 29 Dec 2026 09:06:57 +0000</pubDate></item><item><title>韓国 最高裁判所長官の弾劾裁判手続きが始まる</title><link>https://news.web.nhk/newsweb/na/nd-20261229de99304</link><description>[score: 0.869] 韓国の最高裁判所長官の弾劾が妥当かどうかを判断する憲法裁判所の手続きが29日始まりました。これについて若い世代は司法の独立と三権分立を脅かすと反対の声をあげていて、審理の行方が注目されています。
+…
+注目ワード
 あわせて読みたい
-米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？
-12月29日 11:39
-アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」
-12月29日 4:26
-キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を
-12月28日 20:32
-高市首相 イスラエル首相と電話会談“早期沈静化へ議論を”
-12月28日 22:22
-外務省“渡航延期含め再検討を”米キュ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261229de99160</guid><pubDate>Tue, 29 Dec 2026 01:50:02 +0000</pubDate></item><item><title>脱・三日坊主！　MetaのAIエージェント「Muse」にカレンダー・メールを連携して「新年の目標設定」をする方法</title><link>https://www.itmedia.co.jp/business/articles/2612/29/news015.html</link><description>[score: 0.875] アイデアが浮かばない、こんな無駄な作業なくしたい――。ビジネスパーソンを悩ませる日々のさまざまな困りごと、ChatGPTに聞いてみませんか？ ITジャーナリストの酒井麻里子氏がプロンプトの書き方を伝授します。
-Q．新年に目標を立てても、すぐに忘れてしまい長続きしません。目標設定や進捗（しんちょく）管理を無理なく続けられる方法はありますか？
-新年に目標を立てても、気付くと目標を立てたこと自体を忘れ、達成できずに1年が終わることは珍しくない。今度こそ同じ失敗を繰り返さずに目標を達成したいなら、AIを味方につけるとよい。
-Metaが提供する「Muse」は、無料で使い始めることができ、さまざまな外部ツ</description><guid isPermaLink="false">https://www.itmedia.co.jp/business/articles/2612/29/news015.html</guid><pubDate>Mon, 28 Dec 2026 23:28:44 +0000</pubDate></item><item><title>来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか</title><link>https://news.web.nhk/newsweb/na/nd-20261229de99183</link><description>[score: 0.879] 来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
+韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議
+12月27日 18:43
+日韓首脳会談は来月8日に福井県あわら温泉で開催へ
+12月28日 19:47
+キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省
+12月29日 18:45
+アメリカとキューバ 今後の対話は不透明な情勢に
+12月29日 19:30
+米がキューバ攻撃“脅威”主張 キューバは否定 攻撃</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261229de99304</guid><pubDate>Tue, 29 Dec 2026 11:57:06 +0000</pubDate></item><item><title>イトーヨーカ堂 中国事業の経営権手放し日本に集中へ</title><link>https://news.web.nhk/newsweb/na/nd-20261229de99313</link><description>[score: 0.870] 大手スーパーのイトーヨーカ堂は、中国・四川省のスーパーを傘下に持つ会社の株式の大半を、現地の企業に売却することを決めました。
+会社では、店舗運営への関与は続けるとしていますが、中国でのスーパーの経営…
 あわせて読みたい
-米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？
-12月29日 11:39
-【速報中】JR予讃線 列車と車の衝突事故 運転士搬送 車は大破
-12月29日 12:17
-関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”
-12月29日 5:00
-佳子さま 32歳の誕生日
-12月29日 5:15
+キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省
+12月29日 18:45
+アメリカとキューバ 今後の対話は不透明な情勢に
+12月29日 19:30
+情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは
+12月29日 18:18
+新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る
+12月29日 17:14
+来年3月までの食品値上げ 品目数約3倍 消費税減</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261229de99313</guid><pubDate>Tue, 29 Dec 2026 12:28:13 +0000</pubDate></item><item><title>今度こそクラウド環境に移行しよう</title><link>https://zenn.dev/kotosearch/articles/57131cd72a43f8</link><description>[score: 0.871] こんにちは、株式会社Byteflare という会社を経営していて、企業向けに AI 導入支援をしているにっしー（@cutsome）です。 最近、AI エージェント用のクラウド開発環境を本気で整備しました。 手元の Mac で複数のエージェントに並列タスクをガンガン振っていると、すぐ CPU もメモリも限界が来てファンが唸り始めます。 一方、クラウド環境なら独立した専用スペック（通常は4vCPU, 15GiB前後のRAM）のコンテナがそのまま手に入ります。 複数タスクの並列実行も、Docker を立ち上げた重い統合テストや CI 相当のチェックも、ローカルの負荷を一切気にせず躊躇なく回せる...</description><guid isPermaLink="false">https://zenn.dev/kotosearch/articles/57131cd72a43f8</guid><pubDate>Tue, 29 Dec 2026 08:21:19 +0000</pubDate></item><item><title>不妊治療ってよく考えたら酷くないか</title><link>https://anond.hatelabo.jp/20261229182730</link><description>[score: 0.871] 「不妊」ってことはもう「あなたは子供を産むべきではない」ってことだよね 男女関係なく
+人格とかじゃなくて、身体や精神状態になにかしらの異常があるから妊娠できないわけであって
+精子または卵子または両方が弱くて自然妊娠できなかったわけで
+それを医療パワーで魔改造して無理やり育てて✨命の奇跡✨ってやってんのグロくね？
+メガネコンタクト、車椅子や義足あたりは分かるよ
+だって不便だしその人だけの問題じゃん
+でも子供ってその個体に人格があり権利があるわけで
+生まれながらにして弱者かつ命を操作したという業を背負うわけでしょ
+凄いよなもう
+Permalink | 記事への反応(2) | 18:27
+ツイート </description><guid isPermaLink="false">https://anond.hatelabo.jp/20261229182730</guid><pubDate>Tue, 29 Dec 2026 13:15:39 +0000</pubDate></item><item><title>async フックを exit code 2 で Claude に知らせる — バックグラウンド検査の失敗を見逃さない書き方とテスト</title><link>https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.871] はじめに：止めたくないが、見逃したくもない
+当社（合同会社ジョインクラス）は、記事公開・書籍の準備・開発作業の多くを Claude Code と launchd のジョブで回しています。仕組みを増やすほど困るのが「検査」の置き場所です。
+ファイルを書き換えるたびにテストや lint を同期フックで走らせると、Claude は毎回数十秒待たされます。かといって検査を外すと、壊れたまま次の作業に進みます。以前、AI が作った営業メールを確認なしで送り、敬語のおかしいメールが取引先に届いたことがあります。「後で見ればいい」は、たいてい誰も見ません。
+そこで使っているのが async フックです。検査</description><guid isPermaLink="false">https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 29 Dec 2026 08:54:03 +0000</pubDate></item><item><title>情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは</title><link>https://news.web.nhk/newsweb/na/nd-20261229de99254</link><description>[score: 0.873] 2026年1月から12月下旬までに不正アクセスにより国内の企業などから漏えい、または漏えいした可能性がある情報の件数は、2025年1年間のおよそ17倍にあたる、8億7000万件あまりとなったことが、民…
+あわせて読みたい
+三井住友海上 あいおいニッセイ 採用候補者の情報漏えい
+12月29日 19:27
 古いOSのスマホ狙う日本語の不正サイト確認“最新に更新を”
-12</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261229de99183</guid><pubDate>Tue, 29 Dec 2026 02:45:56 +0000</pubDate></item><item><title>マイナポータル、1月4日朝まで全機能停止　マイナ保険証は利用可能</title><link>https://japan.cnet.com/article/35257110/</link><description>[score: 0.881] デジタル庁は12月28日、当初から予定していた年末年始のシステムメンテナンスでマイナポータルの全機能を停止すると発表した。停止期間は29日午前0時頃から2027年1月4日午前8時30分頃までの予定。登録済みのマイナ保険証は医療機関や薬局で引き続き利用できる。
-停止期間中はマイナポータルで医療費などの本人情報を確認できない。医療機関や薬局の顔認証付きカードリーダーなどでマイナ保険証を新たに利用登録することもできなくなる。
-引越しやパスポートのオンライン申請は、年末年始の計画停止が終わっても復旧するまで利用できない。児童手当や年金のオンライン申請、公金受取口座の登録や変更も同様だ。
-デジタル庁の2</description><guid isPermaLink="false">https://japan.cnet.com/article/35257110/</guid><pubDate>Tue, 29 Dec 2026 00:37:33 +0000</pubDate></item><item><title>AIを使わずに作業すると人事評価でマイナス。日本企業の「作業禁止令」に海外も注目</title><link>https://www.businessinsider.jp/article/2612-japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal/</link><description>[score: 0.881] - 東京のある企業が、仕事の大半をAIに任せるよう社員に命じた。さもなければ……だ。
-- メタリアルの社員が自ら行ってよい仕事は3種類だけで、それ以外を自分で行うには例外の申請が必要だ。
-- このルールに従わなければ、人事評価でマイナスになると同社は説明している。
-この会社では、かつて自分の仕事だったことを自分でやると、問題になる。
-AI翻訳などを手がける東京のメタリアルは2026年12月22日、同社と子会社1社の社員を対象に「作業禁止令」を出し、業務の多くをAIに任せると発表した。
-しかも、これは義務だ。メタリアルによると、社員が自ら行ってよい仕事は「課題設定」「判断」「対人」の3種類だけだ</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal/</guid><pubDate>Tue, 29 Dec 2026 02:25:07 +0000</pubDate></item><item><title>「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア</title><link>https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html</link><description>[score: 0.882] 2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。
-＠ITでは、アプリケーション開発やAI、セキュリティ、クラウド、ネットワーク、サーバ＆ストレージなど、ITに関わるさまざまなテーマの記事を日々取り上げています。こうした中で、どのような動向や技術が関心を集めたのでしょうか。
-本稿では2026年に公開された記事の中から、「AI」分野で特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。
-Googleは、実験的AIブラウザ「Disco」と「Gemini 3」でタスク支援Webアプリを</description><guid isPermaLink="false">https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html</guid><pubDate>Mon, 28 Dec 2026 23:06:50 +0000</pubDate></item><item><title>2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る</title><link>https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/</link><description>[score: 0.884] 2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る
-総務省が2026年7月に公表した「令和8年版 情報通信白書」によると、日本の企業向け調査で、自社の何らかの業務で生成AIを利用していると回答した割合は86.4％に上った。前年度調査の55.2％から大幅に上昇している。業務で生成AIを使うことが当たり前になった26年、「ITmedia AI＋」の読者は何を知りたがっていたのか。
-ITmedia AI＋編集部は、26年に公開した記事のうち取材や分析を伴う独自コンテンツを対象に、年間のページビューランキングを集計した（集計期間は1月1日～12月</description><guid isPermaLink="false">https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/</guid><pubDate>Tue, 29 Dec 2026 00:32:12 +0000</pubDate></item><item><title>[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け</title><link>https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html</link><description>[score: 0.884] [スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け netafull “あと「一応こうしましたけど、ご自由にどうぞ」的な、「提案はするが、断れば引く」というアシスタントとしての距離感がイカス。”</description><guid isPermaLink="false">https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html</guid><pubDate>Tue, 29 Dec 2026 03:09:04 +0000</pubDate></item><item><title>パーソナルAIの到来と、13年ぶりのGTA【私の2026】</title><link>https://www.watch.impress.co.jp/docs/topic/2168502.html</link><description>[score: 0.884] トピック
-パーソナルAIの到来と、13年ぶりのGTA【私の2026】
-2026年12月29日 10:00
-【私の2026】編集部員が2026年に使って気に入ったモノ・サービスなどを紹介します。
-これまでの生成AIは、調べ物や仕事の効率化、自作アプリの開発を目的に使うことがほとんどでしたが、今年は、趣味の話や買い物の相談、将来のこと、映画の感想など、日常の何気ない出来事についてもより一層AIと話すようになりました。
-特に今年後半は、AIとの付き合い方が大きく変わったように感じています。そのきっかけの1つが、10月に日本で提供が始まったMetaのパーソナルAIエージェント「Muse」です。
-Mus</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/topic/2168502.html</guid><pubDate>Tue, 29 Dec 2026 01:10:35 +0000</pubDate></item><item><title>年収1億円超を提示しても人が足りない。AIセーフティの研究機関が、OpenAIやアンソロピックと人材を奪い合っている</title><link>https://www.businessinsider.jp/article/2612-metr-apollo-compete-with-openai-anthropic-safety-staff/</link><description>[score: 0.885] - AIセーフティに取り組む団体は、プレッシャーと仕事量が増すなか、もっと人手が必要だと話している。
-- 給与を引き上げ、OpenAIやアンソロピックから人材を引き抜こうとしているが、苦戦している。
-- 2026年に急拡大を図る各団体の取り組みについて、複数のリーダーがBusiness Insiderに語った。
-AI人材の争奪戦に、新たな戦線が生まれている。スター級のセーフティリサーチャーだ。
-AIシステムをより安全にすることに取り組む企業や非営利団体には2026年、求職者からの応募が殺到しており、長年人手不足を感じてきたリーダーたちにとっては歓迎すべき兆しとなっている。
-だが、こうしたAIセ</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-metr-apollo-compete-with-openai-anthropic-safety-staff/</guid><pubDate>Tue, 29 Dec 2026 02:25:07 +0000</pubDate></item><item><title>「津久井やまゆり園」植松聖死刑囚ら2人の死刑執行　東京弁護士会が抗議声明「極めて異質な刑罰」 - 弁護士ドットコムニュース</title><link>https://www.bengo4.com/c_1009/c_19/c_1092/n_21755/</link><description>[score: 0.886] 「津久井やまゆり園」植松聖死刑囚ら2人の死刑執行 東京弁護士会が抗議声明「極めて異質な刑罰」 - 弁護士ドットコムニュース 東京弁護士会（石原修会長）は12月28日、植松聖、西山省三両死刑囚の刑が同日執行されたことを受け、「強く抗議する」との会長声明を公表した。 ●「責任を負うべきは当然」としつつ制度を批判 報道によると、植松死刑囚は2016年7月、相模原市の知的障害者施設「津久井やまゆり園」で入所者ら45人を殺傷した事件で、西山...</description><guid isPermaLink="false">https://www.bengo4.com/c_1009/c_19/c_1092/n_21755/</guid><pubDate>Tue, 29 Dec 2026 03:07:43 +0000</pubDate></item><item><title>2026年は「トランプ・トレード」が大敗…4つのデータでアメリカ経済を振り返る</title><link>https://www.businessinsider.jp/article/2612-trump-trade-stock-market-bitcoin-bear-market-treasury-yields/</link><description>[score: 0.887] - 2026年は、「トランプ・トレード」が失速した年となった。
-- 暗号資産やトランプ・メディアなど、トランプ氏の当選を受けて急騰したリスク資産は大きく売り込まれた。
-- 一方、イラン戦争の影響でインフレ懸念が高まり、米国債の利回りは急上昇している。
-トランプ政権の政策が追い風になると見込んで投資が行われてきた「トランプ・トレード」は2026年、大敗を喫した。
-2025年とは明らかに潮目が変化
-ドナルド・トランプ（Donald Trump）大統領の2期目と結びつけて語られてきた投資対象は、横ばいから大幅安で2026年を終えようとしている。大統領の返り咲きを市場の多くが歓迎した2025年とは、明</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-trump-trade-stock-market-bitcoin-bear-market-treasury-yields/</guid><pubDate>Tue, 29 Dec 2026 02:25:07 +0000</pubDate></item><item><title>MacもXcodeも不要、スマホでiPhoneアプリを試作・テスト　ChatGPT Codex CloudがiOSプレビュー対応</title><link>https://www.techno-edge.net/article/2026/12/29/6196.html</link><description>[score: 0.889] OpenAIが、クラウドAI支援開発環境「Codex Cloud」に、iPhone・iPadアプリをその場で操作して試せるライブプレビューを追加しました。
-作りたいアプリを言葉で説明すると、チャットの横に動くプレビューが現れ、触って確かめながら修正を指示できます。
-Xcodeのセットアップは不要。iPhoneだけでもiPhoneアプリを試作してテストできるようになりました。
-iPhoneで指示、そのままiPhoneでテスト
-Codex Cloudは、コードの作成から実行、テストまでをOpenAIが管理するクラウド上のコンピューターで進めるサービス。
-作業はクラウド側で続くため、手元のパソコンが</description><guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/29/6196.html</guid><pubDate>Tue, 29 Dec 2026 03:05:40 +0000</pubDate></item><item><title>AI駆動開発を行うためのタスク管理方針</title><link>https://zenn.dev/matsunaopen/articles/ai-agent-task-management</link><description>[score: 0.891] AIコーディングエージェントのセッションを複数立ち上げれば、別々のタスクを並行して進められます。個人で進めている3Dモデルの開発でも、Claude Codeのセッションを複数開き、あるいは別のAIエージェントを立ち上げて、次の作業を同時に任せています。 モデルの制作 モデルをカメラの映像として投影する仕組みの追加 モデルのプレビュー機能の実装 ところがセッションが増えると、どのタスクが今動いていて、どれとどれが同じファイルを触るのかを人の頭で追い切れなくなります。要件だけを書いたissueを渡しても、AIはほかのセッションが何を変えているのかを知りません。 AIに並行してタスクを任せるに...</description><guid isPermaLink="false">https://zenn.dev/matsunaopen/articles/ai-agent-task-management</guid><pubDate>Tue, 29 Dec 2026 00:05:31 +0000</pubDate></item><item><title>AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい</title><link>https://blog.takuros.net/entry/2026/12/06/184945</link><description>[score: 0.892] AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい AWS re:Invent 2026(11月30日〜12月4日、ラスベガス)に現地で参加し、キーノートを5本聞きました。発表の全体はAmazonのニュースまとめにあるので、この記事では、これまで書いてきた本とつながる発表だけを取り上げます。推測や私の受け取り方も混ざるので、登壇者の話と私の解釈は分けて書きます。 「作る」から「本番...</description><guid isPermaLink="false">https://blog.takuros.net/entry/2026/12/06/184945</guid><pubDate>Tue, 29 Dec 2026 02:49:49 +0000</pubDate></item><item><title>マイナポータル、年末年始は計画停止　1月4日朝まで</title><link>https://www.watch.impress.co.jp/docs/news/2168695.html</link><description>[score: 0.893] ニュース
-マイナポータル、年末年始は計画停止 1月4日朝まで
-2026年12月29日 10:37
-デジタル庁は、年末年始に「マイナポータル」と関連サービスを計画停止する。停止期間は、12月29日午前0時頃から2027年1月4日午前8時30分頃。年末年始のメンテナンスに伴うもの。
-計画停止の対象となるシステムは、マイナポータル、保険証利用受付システム、マイナポータルAPI、デジタルPMOの4つ。期間中はマイナポータルのすべての手続や機能が利用できなくなるほか、医療機関や薬局の顔認証付きカードリーダー等でのマイナ保険証の初回の利用登録ができなくなる。
-なお、医療機関や薬局でのマイナ保険証の受付(オ</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2168695.html</guid><pubDate>Tue, 29 Dec 2026 01:41:37 +0000</pubDate></item><item><title>2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研</title><link>https://k-tai.watch.impress.co.jp/docs/news/2168556.html</link><description>[score: 0.898] ニュース
-2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研
-2026年12月28日 16:00
-ＭＭ総研は28日、国内の企業や団体で発生したサイバー攻撃による情報漏えいの動向をまとめた調査結果を発表した。2026年（12月25日時点）に漏えいした、またはその可能性がある情報件数は約8億7490万件にのぼり、2025年（4953万件）の17.7倍へと大幅に増加した。
-この調査は、2022年1月から2026年12月25日までの期間中、国内の企業や団体のWebサイトや報道で公開されたサイバー攻撃による情報漏えい事案を分析したもの。誤送信や紛失といっ</description><guid isPermaLink="false">https://k-tai.watch.impress.co.jp/docs/news/2168556.html</guid><pubDate>Tue, 29 Dec 2026 02:29:12 +0000</pubDate></item><item><title>アップルの「通行料」ビジネスへの挑戦…Muse CharmとSkydiveの登場が意味するもの</title><link>https://www.businessinsider.jp/article/2612-apple-openai-skydive-hardware-business/</link><description>[score: 0.900] いま世間の話題をさらっているのは、パソコンに「話しかける」ことだ。
-ChatGPTの新機能「Skydive」を使えば、声だけでMacを操作できる。まるで映画『アイアンマン』に登場するAIアシスタント「ジャービス（Jarvis）」のようだと注目を集め、テック業界はその可能性に沸き立っている。
-オープンAI（OpenAI）はSkydiveを「マウスとキーボードに代わるもの」と位置づける。だが、AIモデルに話しかける行為へとユーザーを徐々に慣れさせていくことには、はるかに大きな野望が隠されているのかもしれない。iPhoneに取って代わることだ。
-AI企業には、そうした使い方を広めたい理由がいくつもあ</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-apple-openai-skydive-hardware-business/</guid><pubDate>Mon, 28 Dec 2026 23:10:52 +0000</pubDate></item></channel></rss>
+12月29日 5:29
+ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい
+12月28日 17:39
+JR予讃線 特急列車とトラックが衝突 帰省ラッシュに影響
+12月29日 18:25
+米がキューバ攻撃“脅威”主張 キューバは否</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261229de99254</guid><pubDate>Tue, 29 Dec 2026 09:35:48 +0000</pubDate></item><item><title>オピ注目：ごめんで終わり？モヤモヤも越年　個人情報流出に甘すぎる法制度 | 毎日新聞</title><link>https://mainichi.jp/articles/20261224/k00/00m/040/144000c</link><description>[score: 0.873] ごめんで終わり？モヤモヤも越年 個人情報流出に甘すぎる法制度
+今年世間を騒がせた不正アクセス。年の瀬になっても顧客情報の漏えいが後を絶たない。流出元の企業からはおわびのメールが次々に届くが、「ごめんで済んだら警察いらんで」と憤る人もおられよう。企業も攻撃の被害者だが、高度な人工知能（AI）を悪用できる時代に法制度が甘すぎるのでは。令和の個人情報保護、どうあるべきか。
+企業は単なる被害者か
+＜当社が保有するお客様の個人情報が流出した可能性があります。なお、現時点で不正利用は確認されておりません＞
+こんな連絡にうんざりしていませんか。「どないせいちゅうねん。今後不正に使われたらどうしてくれるんや」</description><guid isPermaLink="false">https://mainichi.jp/articles/20261224/k00/00m/040/144000c</guid><pubDate>Tue, 29 Dec 2026 10:14:40 +0000</pubDate></item><item><title>「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性</title><link>https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/</link><description>[score: 0.873] 「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性
+近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。
+Automated Versus Human-Operated: Impact of AI-Driven Autonomous Stores on Prosocial Behavior - Xiaoyan (</description><guid isPermaLink="false">https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/</guid><pubDate>Tue, 29 Dec 2026 13:03:23 +0000</pubDate></item><item><title>オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた</title><link>https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</link><description>[score: 0.874] オープンウェイトモデルを気軽に手元で試してみて、ふだん使っている米国のフロンティアモデルなみに使えるのかを確かめました。 ベンチマークテストはいろいろありますが、スコアだけでなく実感を持ちたかったので、自分でも小さくテストしてみました。 1枚か2枚のGPUで動く大きさのモデルをいくつか動かし、Claude Opus 5.6と同じ50問を解かせて比べました。主に試したのは、2026年12月に出たAlibabaのQwen4-35B-A3Bと、MetaのMuse Glimmer 1.5（30B）です。 結論：Claudeの代替にはならず。ローカルで動かす要件があれば、メモリ32GBのMacとM...</description><guid isPermaLink="false">https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</guid><pubDate>Tue, 29 Dec 2026 12:21:19 +0000</pubDate></item><item><title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集　批判受け削除</title><link>https://www.watch.impress.co.jp/docs/news/2168731.html</link><description>[score: 0.875] ニュース
+Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除
+2026年12月29日 18:47
+Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。
+この問題は、Claudeデスクトップアプリにおいて、ユーザーに事前に説明すること無く、デバイス識別子やプロセッサ、メモリ、グラフィックカードなどのハードウェア、OSバージョンやディスクの暗号化状態、ネットワーク設定、地域設定などを取得していたとい</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2168731.html</guid><pubDate>Tue, 29 Dec 2026 09:56:50 +0000</pubDate></item><item><title>2026年の10倍の変化が起こる来年を乗り切る「プロンプト不要」の毎日AI活用法7選</title><link>https://forbesjapan.com/articles/detail/110096?s=ns</link><description>[score: 0.876] アンソロピックの共同創業者ジャック・クラークは英メディア「Sky News」の取材に対し、2027年は2026年の10倍の変化を実感する年になるだろうと語り、クリスマス休暇中はしっかり睡眠を取るよう呼びかけた。AIの進化は速く、不安を覚えることもある。パソコンを閉じてアナログに戻りたくなる人もいるだろう。だが、変化に追いつくことは可能だ。そして、追いついてよかったと思える日が来る。
+マリーナ・モギルコは、筆者がインタビューした日の朝にクラークの発言を読んでいた。モギルコは12年間にわたって動画を投稿し続け、2つのYouTubeチャンネルの登録者数は合計1000万人を超える（2026年12月25</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110096?s=ns</guid><pubDate>Tue, 29 Dec 2026 08:05:14 +0000</pubDate></item><item><title>絶対に終電を逃さない女が『「冷笑」とは何か』を読んで綴る</title><link>https://brutus.jp/post-545608/</link><description>[score: 0.876] なぜわたしたちは“冷笑”してしまうのか？ 本書における冷笑の定義は、「対象（人・集団・理念・社会）に対して、否定的な評価が定まっており、それが変わることもなく、現実が変わることもない、という確信と、他者よりも真実を分かっているという優越感を伴いながら、関与や変革の可能性を放棄した状態において生じる、軽蔑的な言動」である。痺（しび）れる定義だ。 そんな冷笑は、今風の言葉に砕いて言えば、コスパ／タイパ良くかりそめの自己肯定感を上げる道具である。どうしてそんな道具に飛びつかずにはいられないのか？時間をかけて、傷つく覚悟を負って、経験を積み重ねて健全な自己肯定感を得るのは、コスパが悪い。冷笑をする人は</description><guid isPermaLink="false">https://brutus.jp/post-545608/</guid><pubDate>Tue, 29 Dec 2026 12:51:34 +0000</pubDate></item><item><title>業務ツールの保守でつまずいたときに試してほしい8つのこと</title><link>https://qiita.com/yanagi_mitsuki/items/eddf1b4f05f09f0ad664?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.877] はじめに
+プロダクト開発組織に所属しながら、約1.5年前からカスタマーサポート組織のアウトソースチーム（顧客のサーベイ実施準備を代行する社内チーム）を兼務し、チームが使う業務ツールのメンテナンスを担当してきました。
+走り続けてきた中でのつまずきを、次に活かせる形で言語化しておきたくて、この記事を書きました。まずは自分のための振り返りですが、同じようなつまずきの中にいる人がいたら、ぜひ参考にしてください。次の一覧から当てはまるものを見つけて、その学びだけ読んでもらえれば十分です。
+それから、ほかの会社の業務ツールのメンテナンス事情って、ちょっと気になりませんか。1.5年の中で状況がどう変わってい</description><guid isPermaLink="false">https://qiita.com/yanagi_mitsuki/items/eddf1b4f05f09f0ad664?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Tue, 29 Dec 2026 08:54:03 +0000</pubDate></item><item><title>みんなの買ってよかったもの 2026</title><link>https://minnano-best-buy-2026.yusuke.run/</link><description>[score: 0.877] みんなの買ってよかったもの 2026 2026年12月に見つけた 1821 本の「買ってよかったもの」記事を読んで、2人以上が挙げた品を、挙げた人の数で並べました。品を押すと、挙げた人の記事が並びます。 1Nintendo Switch 2桐、橋田至a.k.a スパゲティコーダー、ちっち ほか23人26 人2Apple AirPods Pro 3みつ、七海 むぎ、mashio ほか20人23 人2ヒツジのいら...</description><guid isPermaLink="false">https://minnano-best-buy-2026.yusuke.run/</guid><pubDate>Tue, 29 Dec 2026 11:55:00 +0000</pubDate></item><item><title>佐藤優が薦める年末年始に読むべき5冊。斎藤幸平の新刊、アメリカの裏側、AIの未来…思考の枠組みを点検せよ</title><link>https://www.businessinsider.jp/article/2612-sato-masaru-new-year-book-recommendations/</link><description>[score: 0.878] シマオ：皆さん、こんにちは！ ｢佐藤優のお悩み哲学相談｣のお時間がやってまいりました。今回も年末特別編として、編集部からお便りが来ています。
+年末年始の休みでチェックしておくべきおすすめ本をぜひ教えてください。ビジネス分野はもとより、人文学書もおすすめいただけたら幸いです。
+（Business Insider Japan編集部）
+自分が働く社会の裏側を理解する
+シマオ：今年もいろいろなことがありましたが、2027年を展望する上で、どんな本を読んでおくといいのでしょうか？
+佐藤さん：年末年始には、普段の仕事のための読書とは少し違う読書をしてほしいと思います。ビジネスパーソンの場合、日頃はどうして</description><guid isPermaLink="false">https://www.businessinsider.jp/article/2612-sato-masaru-new-year-book-recommendations/</guid><pubDate>Tue, 29 Dec 2026 10:21:53 +0000</pubDate></item><item><title>大チェッカーのサービス停止の報告と閲覧専用でのサービス再開のおしらせ - はてラボ 開発者ブログ</title><link>https://labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce</link><description>[score: 0.879] 大チェッカーのサービス停止の報告と閲覧専用でのサービス再開のおしらせ - はてラボ 開発者ブログ ラボサービス「大チェッカー」について、サービストップでお知らせしていたとおり、12/10よりシステムメンテナンスのためにサービスを停止しておりました。また、12/8の日中にも同様のシステムメンテナンスのために停止していました。 これらのメンテナンスは大チェッカーを安全に提供するための予防的な処置であり、大...</description><guid isPermaLink="false">https://labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce</guid><pubDate>Tue, 29 Dec 2026 13:25:53 +0000</pubDate></item><item><title>トレジャー・ファクトリー 不正アクセスで情報漏えいか</title><link>https://news.web.nhk/newsweb/na/nd-20261229de99311</link><description>[score: 0.879] リユース事業を手がけるトレジャー・ファクトリーは、不正アクセスによって自社の2つのECサイトの決済画面が一部改ざんされ、顧客のクレジットカード番号などを含むおよそ1900件の情報が漏えいしたおそれがあ…
+あわせて読みたい
+情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは
+12月29日 18:18
+個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策
+新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る
+12月29日 17:14
+来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか
+12月29日 19:37
+米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261229de99311</guid><pubDate>Tue, 29 Dec 2026 11:57:06 +0000</pubDate></item><item><title>無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応</title><link>https://gigazine.net/news/20261229-openbot/</link><description>[score: 0.881] 無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応
+複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。
+OpenBot: Run a team of AI agents on your comp</description><guid isPermaLink="false">https://gigazine.net/news/20261229-openbot/</guid><pubDate>Tue, 29 Dec 2026 14:07:33 +0000</pubDate></item><item><title>小学館 不正アクセスで約228万人分の個人情報漏えいか</title><link>https://news.web.nhk/newsweb/na/nd-20261229de99318</link><description>[score: 0.882] 小学館は、自社で運営する「小学館ID」などのシステムが不正アクセスを受け、顧客のメールアドレスや氏名などおよそ228万人分の個人情報が漏えいした可能性があると発表しました。
+会社によりますと、漏え…
+あわせて読みたい
+情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは
+12月29日 18:18
+個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策
+キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省
+12月29日 18:45
+アメリカとキューバ 今後の対話は不透明な情勢に
+12月29日 19:30
+新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る
+12月29日 17</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261229de99318</guid><pubDate>Tue, 29 Dec 2026 12:28:13 +0000</pubDate></item><item><title>物価高と連動、円安はなぜ続く？　日米金利差より心配される日本経済の現状 #生活危機（Yahoo!ニュース オリジナル 特集）</title><link>https://news.yahoo.co.jp/articles/68cf474ece422c0f3022adda20a67a94ebecde36</link><description>[score: 0.883] 物価高と連動、円安はなぜ続く？ 日米金利差より心配される日本経済の現状 #生活危機（Yahoo!ニュース オリジナル 特集） 円安が続く為替相場に日本銀行はどう動くのか（写真：Kash*／Photolibrary）円安が続いている。2020年11月、1ドルは104.3円だったが、2026年末は163円前後。約36％も下がっている。この円安と連動しているのが消費者物価指数だ。同期間で食料については31.5％上昇した。物価高を抑制し、生活を楽にするには為替市場のド...</description><guid isPermaLink="false">https://news.yahoo.co.jp/articles/68cf474ece422c0f3022adda20a67a94ebecde36</guid><pubDate>Tue, 29 Dec 2026 13:15:39 +0000</pubDate></item><item><title>pstackを導入するとClaude Codeのワークフローはどう変わるのか</title><link>https://blog.lai.so/pstack/</link><description>[score: 0.883] pstackを導入するとClaude Codeのワークフローはどう変わるのか 最近、筆者の周りでpstack（Poteto Mode）を使う人が増えてきました。Matt Pocockのスキル集やSuperpowersも、複数の開発タスクをこなすためのプロンプト集です。今回はpstackを取り上げ、スキルの中で実際に何が起きているのかを調べてみました。 プロンプトとプログラムの内訳を知るために、3つのスキル集の中身を調べ...</description><guid isPermaLink="false">https://blog.lai.so/pstack/</guid><pubDate>Tue, 29 Dec 2026 13:04:54 +0000</pubDate></item></channel></rss>
