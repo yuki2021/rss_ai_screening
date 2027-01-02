@@ -1,148 +1,95 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 01 Jan 2027 14:11:25 +0000</lastBuildDate><item><title>時間がある正月だからできる「じっくり系」メソッド5選｜振り返り・目標設定・読書・勉強法</title><link>https://studyhacker.net/new-year-methods</link><description>[score: 0.860] 普段は、通勤や昼休みといった細切れの時間しか取れない人も多くいます。数時間を続けて使える正月は、普段は「いつかやろう」で終わりがちなメソッドを試す絶好の機会です。 じっくりと新しい勉強法に取り組みたいなら、「KPT法」「ウィッシュリスト」「マンダラート」「並行読書」「7回読み」の5つがおすすめです。どれも効果が期待できるのに、まとまった時間がないと取り組みにくいメソッドです。 正月は「時間のかかるメソッド」を試す絶好の機会 5つのメソッド早見表 書いて考える系 KPT法｜1年を「続けること・問題点・次にやること」に仕分ける ウィッシュリスト｜やりたいことを100個書き出す マンダラート｜大目標</description><guid isPermaLink="false">https://studyhacker.net/new-year-methods</guid><pubDate>Fri, 01 Jan 2027 10:48:23 +0000</pubDate></item><item><title>Visual Studio Dev Essentials のご紹介</title><link>https://jpdscore.github.io/blog/vs/vs-dev-essentials/</link><description>[score: 0.861] Visual Studio Dev Essentials のご紹介 こんにちは、Japan Developer Support Core チームの上原です。 今回は、Visual Studio Blog の記事 Visual Studio Dev Essentials: Free, Practical Tools for Every Developer を、一部加筆、修正を加えた上で... kenjiro_n VisualStudio</description><guid isPermaLink="false">https://jpdscore.github.io/blog/vs/vs-dev-essentials/</guid><pubDate>Fri, 01 Jan 2027 11:16:45 +0000</pubDate></item><item><title>富野由悠季氏「人類は終わらない」　AIは恐るるに足らず、ガンダム生みの親の反論 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUE045BU0U6A201C2000000/</link><description>[score: 0.861] この記事は会員限定記事です
-「人類は終わらない」AIは道具にすぎず、富野由悠季さんが語る未来
-AI 事変・インタビュー
-[会員限定記事]
-多様な観点からニュースを考える
-【この記事でわかること】
-・「AIの回答がつまらない」理由とは
-・「今後20〜30年はひどい事態」その意味は
-・アニメ制作の現場に思うこと…
-・「AIの回答がつまらない」理由とは
-・「今後20〜30年はひどい事態」その意味は
-・アニメ制作の現場に思うこと…
-※掲載される投稿は投稿者個人の見解であり、日本経済新聞社の見解ではありません。
-この投稿は現在非表示に設定されています
-(更新)
-Think! の投稿を読む
-有料登録すると</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUE045BU0U6A201C2000000/</guid><pubDate>Fri, 01 Jan 2027 05:17:46 +0000</pubDate></item><item><title>学習におけるアウトプットについてのメモ</title><link>https://qiita.com/J-T_ky2g/items/1c1887f90c89eb537f0b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.861] 振り返り
-- 振り返りレポートを見た。アウトプットについての感想をメモする
-アウトプット自体はAIですぐ出せる
-- 学習でアウトプットが大事だ！という話はよくある
-- アウトプットはAIですぐに出せる
-- そんな時代にアウトプットで学習することとは？を整理するメモ
-アウトプットとその周辺
-- アウトプットとはアウトカムとインプットが隣接している
-- アウトプットすることで、インプットの精度が上がる。インプットが良いと良いアウトプットが出せる
-- アウトカム（結果=チームの生産性改善、お金が稼げる、SNSのいいね数etc..）を出すことで、アウトプットの精度が上がる。アウトプットが良いと良いアウ</description><guid isPermaLink="false">https://qiita.com/J-T_ky2g/items/1c1887f90c89eb537f0b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 01 Jan 2027 08:29:13 +0000</pubDate></item><item><title>AI vs 驕れる人類　27年にも人知超え、「暴走」抑止・共存へ分岐点 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOUE042YQ0U6A201C2000000/</link><description>[score: 0.861] この記事は会員限定記事です
-AI vs 驕れる人類27年にも人知超え、「暴走」抑止・共存へ分岐点
-AI事変①驕慢
-[会員限定記事]
-多様な観点からニュースを考える
-【この記事でわかること】
-・人間だと2年半かかる侵入。AIなら…
-・北朝鮮IT工作員が盗み見ていた情報とは
-・「キルスイッチ」導入を阻むのは…
-・人間だと2年半かかる侵入。AIなら…
-・北朝鮮IT工作員が盗み見ていた情報とは
-・「キルスイッチ」導入を阻むのは…
-※掲載される投稿は投稿者個人の見解であり、日本経済新聞社の見解ではありません。
-この投稿は現在非表示に設定されています
-(更新)
-Think! の投稿を読む
-有料登録すると続</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUE042YQ0U6A201C2000000/</guid><pubDate>Fri, 01 Jan 2027 04:27:08 +0000</pubDate></item><item><title>AIエージェント《2カ月がっつり使ってみた》買い物は2分で完了､でも暖房が一晩停止…使い勝手への"率直な感想"</title><link>https://toyokeizai.net/articles/-/968519?page=3</link><description>[score: 0.862] 発表会取材の多くは、事前の申し込みが要る。Grok Botは自分のブラウザーで申し込みフォームを開き、氏名や媒体名を入力して送信する。
-11月の説明会では、登録を頼まれたGrok Botが記入を済ませ、そのままフォームを送信した。筆者が指示していない項目も、Grok Botが自分で選んでいた。筆者は「申し込みをする前に確認してほしい」と伝え、以後は記入内容を見せてから送る決まりにした。
-12月の登録では、Grok Botは項目の入力を終えたところで止まり、筆者に内容の確認を求めてきた。
-買い物は2分足らずで完了
-買い物もAIエージェントに任せられる。AIは店のサイトで商品をかごに入れ、届け先を</description><guid isPermaLink="false">https://toyokeizai.net/articles/-/968519?page=3</guid><pubDate>Fri, 01 Jan 2027 08:23:50 +0000</pubDate></item><item><title>トランプ氏が警告、イランは「悪さをしている」　軍事行動再開の「差し迫った」計画はないとも</title><link>https://www.cnn.co.jp/world/35257194.html</link><description>[score: 0.862] フロリダ州パームビーチにある邸宅「マール・ア・ラゴ」でのおおみそかのイベントに到着したトランプ氏が取材に応じる様子/Mandel Nan/AFP/Getty Images （CNN） トランプ米大統領は12月31日夜、対イラン軍事行動を再開する「差し迫った」計画はないと述べる一方、イラン政権が「悪さをしている」と繰り返し警告した。 私邸「マール・ア・ラーゴ」で新年を祝うパーティーに先立ち発言した。「彼らは悪さをしている」「本当に行儀が悪い」としている。 トランプ氏は対イラン攻撃が差し迫っているわけではないとしつつも、攻撃を事前に示唆することはないと言い添えた。トランプ氏はこれまでもイランなどへ</description><guid isPermaLink="false">https://www.cnn.co.jp/world/35257194.html</guid><pubDate>Fri, 01 Jan 2027 07:57:34 +0000</pubDate></item><item><title>東京 渋谷センター街 貴金属販売店で強盗事件 2人組が逃走</title><link>https://news.web.nhk/newsweb/na/nd-20270101de00150</link><description>[score: 0.862] 1日夜、東京 渋谷区にある貴金属販売店に2人が押し入り、金のネックレスなどが奪われました。店に入ってショーケースを割り、逃げるまで30秒ほどだったということで、警視庁は強盗事件として2人の行方を捜査し…
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>RSS AI Screening — Personalized</title><link>https://yuki2021.github.io/rss_ai_screening/custom.xml</link><description>AI-filtered RSS feed based on Raindrop.io preferences</description><atom:link href="https://yuki2021.github.io/rss_ai_screening/custom.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 02 Jan 2027 01:48:21 +0000</lastBuildDate><item><title>セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した</title><link>https://qiita.com/01rabbit/items/7c7e48b517f43945182a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.861] Xのタイムラインを眺めていると、セキュリティ向けのAIスキルを大量にまとめた無料の本を紹介する投稿を、ちらほら見かけるようになりました。気になって調べてみると、同じ著者（ecapridev氏）の一覧本が2冊ありました。1冊目のThe Hacking Skills Book1には攻撃と診断のスキルが106件、2冊目のThe AI Blue Team Agents Book2には防御側のスキルやMCPサーバー、Sigmaルールが合わせて5,783件載っています。
+これだけあるなら、自分の仕事で使えるスキルにできるものがあるかもしれません。Claudeと一緒にリンク先のリポジトリを取得し、中身を読ん</description><guid isPermaLink="false">https://qiita.com/01rabbit/items/7c7e48b517f43945182a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 01 Jan 2027 20:20:29 +0000</pubDate></item><item><title>台湾総統「台湾は台湾 中国は中国 混同してはならない」と強調</title><link>https://news.web.nhk/newsweb/na/nd-20270101de00055</link><description>[score: 0.861] アメリカのトランプ大統領が台湾を中国の一部だと表現したなどと報じられたことについて、台湾の頼清徳総統は「台湾は台湾、中国は中国であり台湾製と中国製を混同してはならない」と強調しました。
+アメリカメ…
 あわせて読みたい
-能登半島地震から3年 元日の被災地 【動き】
-1月1日 19:43
-能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける
-1月1日 19:44
-北日本～西日本の日本海側中心に大雪 猛吹雪も 立往生など警戒
-1月1日 21:38
-【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を
-1月1日 19:14
-明治神宮で倒木 複数人けが 強風の影響か 前橋では飛来物も
-</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20270101de00150</guid><pubDate>Fri, 01 Jan 2027 12:45:03 +0000</pubDate></item><item><title>人に見せるREADMEをもっとリッチにしよう</title><link>https://zenn.dev/9me/articles/a56f10b524878f</link><description>[score: 0.862] 人に見せるREADMEをもっとリッチにしよう この記事は、学生ハッカソン Advent Calendar 2026 の19日目、および JPHACKS Advent Calendar 2026 の23日目の記事です。 はじめに READMEにはプロダクトの概要やセットアップ手順、使い方など、さまざまな情報... tmatsuu 確かに、部分的にアニメーション要素が含まれるだけで良い感じになるな。おそらくアニメーション要素が多すぎてもダメで、これぐらいがちょうど良い塩梅と感じる。</description><guid isPermaLink="false">https://zenn.dev/9me/articles/a56f10b524878f</guid><pubDate>Fri, 01 Jan 2027 11:16:45 +0000</pubDate></item><item><title>AI全能時代に勝てる「資格」</title><link>https://diamond.jp/list/feature/p-qualifications2027</link><description>[score: 0.863] フォロー AI全能時代に勝てる「資格」 新年用の短期集中連載（継続の可能性あり）で、AIの進化で無くなる職業の筆頭格、士業の生き残り方を模索する。 記事をクリップ URLをコピー Xでシェア Facebookでシェア はてなブックマークでシェア LINEでシェア noteでシェア 其の一 「士業は今のうちに地方議員になった方がいい」資格学校大手LEC社長で弁護士の反町氏が警告！AIに勝てる新たな「弁護士」像とは？ ダイヤモンド編集部,宮原啓彰 2027年1月1日 4:40</description><guid isPermaLink="false">https://diamond.jp/list/feature/p-qualifications2027</guid><pubDate>Fri, 01 Jan 2027 08:23:50 +0000</pubDate></item><item><title>無償・OSSで始める、イメージからライブラリまで守るコンテナ脆弱性対策 (2027/01/21 12:00〜)</title><link>https://dockerjapan.connpass.com/event/416450/</link><description>[score: 0.863] 1月
-21
-無償・OSSで始める、イメージからライブラリまで守るコンテナ脆弱性対策
-DHI と Hardened Language Libraries（ActiveState）
-主催 : Docker
-広告
-| 募集内容 |
-ウェビナー 無料
-参加者数
-|
-|---|---|
-| 申込者 | 申込者一覧を見る |
-| 開催日時 |
-2027/01/21(木) 12:00 ～ 12:45
-|
-| 募集期間 |
-2026/12/18(金) 10:00
-〜 |
-| 会場 |
-オンライン |
-| 出席登録 |
-(イベント開始時間の2時間前から終了時間まで、参加者のみに公開されます)
-|
-イベントの説明</description><guid isPermaLink="false">https://dockerjapan.connpass.com/event/416450/</guid><pubDate>Fri, 01 Jan 2027 11:16:45 +0000</pubDate></item><item><title>世界石投げ選手権大会での不正行為スキャンダル</title><link>https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/</link><description>[score: 0.865] 世界石投げ選手権大会での不正行為スキャンダル
-スコットランド西部のイースデール島で開催される世界ストーンスキミング選手権はユニークな競技として知られていますが、近年発生した不正疑惑でも注目を集めています。
-A cheating scandal at the World Stone Skimming Championship - ESPN
-https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal
-多くの人が幼いころに水面に石を投げて跳ねさせるいわゆる「水</description><guid isPermaLink="false">https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/</guid><pubDate>Fri, 01 Jan 2027 13:03:11 +0000</pubDate></item><item><title>家族3人で高尾山に行く予定が、出発直前に夫が機嫌を損ね「今日は行かない！！」→5歳の息子と2人で登山を決行した母親の対応に「考えうる限り最善では」</title><link>https://togetter.com/li/2792777</link><description>[score: 0.865] 家族3人で高尾山に行く予定が、出発直前に夫が機嫌を損ね「今日は行かない！！」→5歳の息子と2人で登山を決行した母親の対応に「考えうる限り最善では」 みっちゃん（ADHD） @pino27s 弱音を吐いてもいいですか。頑張りたいのでエールが欲しいです（先に結論置いとく） 経緯 （数日前） ・年末年始特に予定なし、31と1日雨予報 ・息子は体動かしたいタイプ ・家族3人... Cherenkov 発達障害が繁殖してはいけない例</description><guid isPermaLink="false">https://togetter.com/li/2792777</guid><pubDate>Fri, 01 Jan 2027 13:16:53 +0000</pubDate></item><item><title>「人間は愚か」メタAI責任者の発言は正しいか　AI依存で衰える思考力</title><link>https://forbesjapan.com/articles/detail/110269?s=ns</link><description>[score: 0.866] メタ（Meta）の最高AI責任者、アレクサンドル・ワンは2026年夏、スタートアップの創業者が集まる非公開の会合で、侮辱的な言葉を含む発言をした。ニューヨーク・タイムズが米国時間2026年12月29日に報じたことで発言が流出し、ワンはビジネス界に大きな波紋を広げた。
-「我々は本当に低能だ。人間は本当に愚かだ。事業を立ち上げる能力では、確実にAIが人間を上回るようになる」。
-2026年12月29日、ワンは発言を謝罪し、後悔の念を次のように表明した。
-「皆さん、2026年夏の非公開イベントで使った言葉について謝罪する。まったく愚かで間違った発言だった。私の責任だ」。
-しかし、ワンの発言には多少なり</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110269?s=ns</guid><pubDate>Fri, 01 Jan 2027 06:04:43 +0000</pubDate></item><item><title>AIボイスレコーダーPlaudに不正アクセス、音声・文字起こし・要約が第三者に漏洩</title><link>https://www.techno-edge.net/article/2027/01/01/6205.html</link><description>[score: 0.868] AIボイスレコーダー「Plaud」シリーズのPlaudが、クラウドへの不正アクセスを公表しました。一部ユーザーの録音、文字起こし、AI要約に第三者がアクセスする被害が発生しています。
-対象者には12月31日からメールで順次通知しています。規模等は明らかにしていません。
-会話の録音と文字起こし、要約に第三者がアクセス
-Plaudは、カード型や小さなウェアラブル型の端末で会議や通話を録音し、クラウド上のAIで文字起こしや要約をするAIボイスレコーダー製品。全世界の累計ユーザー数は2026年9月末時点で300万人を超えています。
-不正アクセスがあったのは、Plaudがデータの保存に使うAWSのクラウ</description><guid isPermaLink="false">https://www.techno-edge.net/article/2027/01/01/6205.html</guid><pubDate>Fri, 01 Jan 2027 12:28:21 +0000</pubDate></item><item><title>2026年、AIで地図の使い方はどう変わった？ 12か月を振り返る - 一色政彦の技術ノート</title><link>https://blog.masahiko.info/entry/2026/12/31/113000</link><description>[score: 0.868] 2026年、AIで地図の使い方はどう変わった？ 12か月を振り返る - 一色政彦の技術ノート 2026年も、今日で終わりです。今年、地図の使い方は何が変わったでしょうか。普段使うGoogle マップにAIが入ったのは分かりやすい変化ですが、地図を作る道具や、その材料になるデータも変わった一年でした。 年... misshiki GISGeoAI%E5%9C%B0%E7%90%86%E7%A9%BA%E9%96%93 歩きながら地図に話しかけ、記事を送れば地図にピンが立つ。QGISの色分けをチャットで頼めるようになり、国土地理院の基本図には建物や道路の高さが加わった。地図の使い方と材料が変わった</description><guid isPermaLink="false">https://blog.masahiko.info/entry/2026/12/31/113000</guid><pubDate>Fri, 01 Jan 2027 10:17:40 +0000</pubDate></item><item><title>「お楽しみの年末年始」前日に執行された西山省三死刑囚、国賠訴訟で生じていた法務当局との遺恨　　 - 内外タイムス</title><link>https://naigaitimes.com/society/626543/</link><description>[score: 0.869] 「お楽しみの年末年始」前日に執行された西山省三死刑囚、国賠訴訟で生じていた法務当局との遺恨 - 内外タイムス 「植松聖死刑囚ら2人の死刑を執行」。今月28日、法務省が死刑囚2人の死刑を執行したと発表したのを受け、メディアの多くはそう報道した。 2016年に神奈川県相模原市の知的障害者施設で入所者ら45人を殺傷した植松聖死刑囚(36)が最も有名な死刑囚の1人だったので、そのような報じ方になったのだろう。そんな中、私は「ら...</description><guid isPermaLink="false">https://naigaitimes.com/society/626543/</guid><pubDate>Fri, 01 Jan 2027 14:05:12 +0000</pubDate></item><item><title>AI専門部署への依頼書を書き終えたら、プロンプトができていた</title><link>https://qiita.com/kkwork/items/3fc6c609c520daa91050?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.869] AI専門部署ができた。
-仕事をお願いしようとすると、自分でやったほうが早い。
-仕事をお願いすると、レビューで血を見る。
-そんな現場からお届けします。
-全社のAI活用を推進するために、AIに詳しい人を一か所に集めて、各部門を支援する。そんな中央集権型のAI専門部署を立ち上げた会社、けっこうあるんじゃないでしょうか。
-現場にいる私たちには、こんな声がかかる。
-「何かAIで効率化したい業務はありませんか？」
-ある。山ほどある。
-「では、何かこちらで引き取れるものはありますか？」
-……これが、驚くほど出てこない。
-仕事は山ほどある。人手も足りない。しかも、せっかくAIに詳しい人たちが手を貸してくれる。</description><guid isPermaLink="false">https://qiita.com/kkwork/items/3fc6c609c520daa91050?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 01 Jan 2027 08:29:13 +0000</pubDate></item><item><title>2027年はマンション買わない方がいい（一次取得者向け）｜そらまめ</title><link>https://note.com/soramame_kusa/n/n757f4709d951</link><description>[score: 0.869] 2027年はマンション買わない方がいい（一次取得者向け）
-こんにちは、そらまめです。
-これから一次取得（初めて購入）を検討している方は、マンション買わなくていいんじゃないか、と思っています。
-というか「自分が一次取得だったら」絶対買わないという話です。
-2027年からの1〜2年（少なくとも1年）は、マンション市況の調整を見届けてから買うのでも遅くないと思います。
-この戦略のポイントは底を当てる必要がないという点です。
-待つ期間に発生する賃貸のコスト以上に値下がりすれば待つ意味があるというシンプルな考え方です。
-現状では実際に在庫価格も成約単価も下がっており、価格を下げても在庫が積み上がっていま</description><guid isPermaLink="false">https://note.com/soramame_kusa/n/n757f4709d951</guid><pubDate>Fri, 01 Jan 2027 13:55:50 +0000</pubDate></item><item><title>データエンジニアが年末年始に読みたい、2026年発売のオライリー本10冊</title><link>https://qiita.com/y-tsuritani/items/161758998a8330edf3ba?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.870] この記事は Zenn で先に公開しています。
-はじめに
-どうも。株式会社ギックスの釣谷です。
-2026年に発売されたオライリーの本から、年末年始に読みたいものを 10冊と、番外編を 1冊選びました。どれも、データ基盤や AI エージェントの仕事に関わりそうだと思って選んでいます。
-この記事はこれから読む本のリストです。読み終えた感想ではないので、中身については目次や書籍の紹介から分かることと、自分がなぜ読みたいかを書きます。思い入れの強さで、説明の長さはばらばらです。
-全部で 4,000ページ以上あり、休みのあいだに読み切れる量ではありません。順番も気にせず、気になったものから開いてみてくださ</description><guid isPermaLink="false">https://qiita.com/y-tsuritani/items/161758998a8330edf3ba?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 01 Jan 2027 08:29:13 +0000</pubDate></item><item><title>「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好</title><link>https://gigazine.net/news/20270101-grok-5-beta/</link><description>[score: 0.870] 「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好
-SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。
-Introducing Grok 5 | SpaceX Super Intelligence
-https://spacexsi.com/news/grok-5
-イーロン・マスク氏</description><guid isPermaLink="false">https://gigazine.net/news/20270101-grok-5-beta/</guid><pubDate>Fri, 01 Jan 2027 06:59:45 +0000</pubDate></item><item><title>サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか</title><link>https://zenn.dev/task4233/articles/approval-record-tamper-resistance</link><description>[score: 0.874] こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつあるためです。一例として、Anthropic は 2025 年 11 月に、約 30 の組織を狙った攻撃の 80〜90% を AI が実行し、少数では侵入に成功したと報告しています。侵害を防ぐ対策は...</description><guid isPermaLink="false">https://zenn.dev/task4233/articles/approval-record-tamper-resistance</guid><pubDate>Fri, 01 Jan 2027 13:25:19 +0000</pubDate></item><item><title>AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開</title><link>https://gigazine.net/news/20261217-nvidia-autofa/</link><description>[score: 0.875] AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開 NVIDIAがAIモデルやAIエージェントがタスクに失敗した原因を自動分析することができるオープンソースツールキット「AutoFA」の研究プレビュー版を公開しました。 AutoFA: Towards Targeted AI Improvement https:... tmatsuu リンク先のGitHubで確認してみたが、NVIDIAの高級GPUが必要なわけではなく、フロンティア/オープンウェイト問わず任意のLLMを利用できる模様。</description><guid isPermaLink="false">https://gigazine.net/news/20261217-nvidia-autofa/</guid><pubDate>Fri, 01 Jan 2027 11:16:45 +0000</pubDate></item><item><title>「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選</title><link>https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/</link><description>[score: 0.875] 「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選
-コーヒーには覚醒作用があるカフェインが含まれているため、飲むと目が覚めて集中力が高まることが知られています。ところが、コーヒーが体に及ぼす影響は覚醒作用だけではないとのことで、オーストラリアカトリック大学の栄養・食品科学科上級講師であるエマ・ベケット氏がコーヒーが体に及ぼす意外な影響を7つ紹介しています。
-7 of the weirdest things coffee does to your body
-https://theconversation.com/7-of-the-weirdest</description><guid isPermaLink="false">https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/</guid><pubDate>Fri, 01 Jan 2027 12:02:32 +0000</pubDate></item><item><title>「Grok 5」発表　SpaceXやテスラの開発でGPT-6.3 Astra超え</title><link>https://www.watch.impress.co.jp/docs/news/2168844.html</link><description>[score: 0.876] ニュース
-「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え
-2027年1月1日 18:59
-SpaceXSIは31日(米国時間)、最新の大規模言語モデルとなる「Grok 5」をベータ版として発表した。SpaceXとTeslaのエンジニアリングベンチマークでは、「GPT-6.3 Astra」などの他社のフロンティアモデルを上回っており、Artificial Analysisでもトップクラスのモデルの一つとなっている。
-ベータ版のため、申請を受けて提供。一般ユーザーは申請フォームから申し込み、フィードバックへの協力が求められる。法人は担当のアカウントチームに連絡する</description><guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2168844.html</guid><pubDate>Fri, 01 Jan 2027 10:06:41 +0000</pubDate></item><item><title>2027年のエンジニアの生き残り戦略を考えてみた</title><link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link><description>[score: 0.877] こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度な専門性を持った上で、フルスタックに上流工程を担当できるエンジニアになっていくことが、AI時代に生き残りやすいエンジニアの具体像ということになるのかなというのが私の見立てです。 フリーランスエンジニアの案件数は1年ほど前の1/2以下、案件倍率は1/3程度まで激減しており、競争率がかなり高くなっ...</description><guid isPermaLink="false">https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</guid><pubDate>Fri, 01 Jan 2027 05:20:39 +0000</pubDate></item><item><title>トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ</title><link>https://news.web.nhk/newsweb/na/nd-20270101de00135</link><description>[score: 0.878] アメリカのトランプ政権は、カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示しました。 発動されれば、日系を含め各国の自動車メーカーのサプライチェーンに打撃とな…
-あわせて読みたい
+中国 習近平国家主席が新年祝辞 党大会に向けて団結呼びかけ
+1月1日 4:38
 ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張
 1月1日 5:34
 プーチン大統領 ゼレンスキー大統領 軍事侵攻めぐり新年演説
 1月1日 11:26
 仏マクロン大統領「ウクライナ支援の継続を」後任選挙控え
 1月1日 8:59
-台湾総統「台湾は台湾 中国は中国 混同してはならない」と強調
-1月1日 15:18
-中国 習近平国家主席が新年祝辞 党大会に向けて団結呼び</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20270101de00135</guid><pubDate>Fri, 01 Jan 2027 11:44:26 +0000</pubDate></item><item><title>株式会社Stackの2026年開発体制の振り返り｜sonatard</title><link>https://sizu.me/sonatard/posts/w8wxxzo2cmm3</link><description>[score: 0.879] 株式会社Stackの2026年開発体制の振り返り｜sonatard エンジニアは21人。 2026年は、AI開発の時代が本格化したが、大きくプロセスが変わることはなかった。今までもE2EテストやLintには注力していたので、あとはモデルの性能向上とともに生産性が上がっている。 Philでは、2026年12月現在、1人1日5PR平均でマージ。リリースは1日平均5回。 改善は5000PR以上マージされており...</description><guid isPermaLink="false">https://sizu.me/sonatard/posts/w8wxxzo2cmm3</guid><pubDate>Fri, 01 Jan 2027 10:38:40 +0000</pubDate></item><item><title>2027年、新言語Bloodで変わるAI駆動開発</title><link>https://zenn.dev/karamage/articles/49662933e2b0ae</link><description>[score: 0.884] 2027年、新言語Bloodで変わるAI駆動開発
-AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。
-2027年はもう
-生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか
-が勝負の分かれ目
-そこに綺羅星のごとく現れたのが、新言語Bloodです。
-BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。
-BloodはAI駆動開発の人間の目視と待ち時間を消します
-・勝手なI/O呼び出し禁止
-・モック地獄消滅
-・AIの自作自演テストを内蔵PBTが瞬時に潰す
-・変更検証0.2秒、40秒でAIが200回試せる
-従来のAI駆動開</description><guid isPermaLink="false">https://zenn.dev/karamage/articles/49662933e2b0ae</guid><pubDate>Fri, 01 Jan 2027 12:19:16 +0000</pubDate></item><item><title>今年の生成AIのテーマは「局所と大域」である</title><link>https://zenn.dev/tesla/articles/574a35a0f75b0e</link><description>[score: 0.896] 2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、大域についての知識を持つことで、同じ局所の観測から引き出せる情報量が変わる。 世界モデルをもとに何を試すかを決め、試した結果からその前提を見直す。2027年は、局所と大域を往復しながら、自己やプロダクトの世界モデルそのものを更新していく年になる。 ※ この記事での「世界モデル」は人間の世界認識を含めた広義の意味で使っています 2025年の「環境構築」は、...</description><guid isPermaLink="false">https://zenn.dev/tesla/articles/574a35a0f75b0e</guid><pubDate>Fri, 01 Jan 2027 13:25:19 +0000</pubDate></item></channel></rss>
+ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯
+1</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20270101de00055</guid><pubDate>Fri, 01 Jan 2027 19:39:14 +0000</pubDate></item><item><title>2027 年は Applied AI と Anything Factory の元年になる</title><link>https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</link><description>[score: 0.862] 記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリティで業務がこなせるようになっています。 私自身、日々の仕事の多くを、クラウド上で動く AI Agent に任せています。 私は EKS の上に Software Factory を作って使っています。 この仕組みは、Slack、Outlook、Issue、Sentry、CloudWatch な...</description><guid isPermaLink="false">https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</guid><pubDate>Fri, 01 Jan 2027 21:27:11 +0000</pubDate></item><item><title>【新装版】世界300万部！最強の仕事術＝GTDのバイブル『はじめてのGTD ストレスフリーの整理術』が、さらに読みやすくなって本日発売！ゆるぎない仕事の基本原則がここにある。</title><link>https://prtimes.com/main/html/rd/p/000000291.000083062.html</link><description>[score: 0.862] 【新装版】世界300万部！最強の仕事術＝GTDのバイブル『はじめてのGTD ストレスフリーの整理術』が、さらに読みやすくなって本日発売！ゆるぎない仕事の基本原則がここにある。 【新装版】世界300万部！最強の仕事術＝GTDのバイブル『はじめてのGTD ストレスフリーの整理術』が、さらに読みやすくなって本日発売！ゆるぎない仕事の基本原則がここにある。株式会社⼆⾒書房は『新装版 はじめ... t-wada</description><guid isPermaLink="false">https://prtimes.com/main/html/rd/p/000000291.000083062.html</guid><pubDate>Sat, 02 Jan 2027 01:19:54 +0000</pubDate></item><item><title>@Karl4456 のポスト on X（2027-01-01 20:37） / X</title><link>https://x.com/Karl4456/status/2138962697576394777</link><description>[score: 0.862] We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.
+Help Center
+Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.</description><guid isPermaLink="false">https://x.com/Karl4456/status/2138962697576394777</guid><pubDate>Fri, 01 Jan 2027 23:10:15 +0000</pubDate></item><item><title>@JAEEGAKKAI のポスト on X（2027-01-01 09:32） / X</title><link>https://x.com/JAEEGAKKAI/status/2138795338563825708</link><description>[score: 0.863] We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.
+Help Center
+Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.</description><guid isPermaLink="false">https://x.com/JAEEGAKKAI/status/2138795338563825708</guid><pubDate>Fri, 01 Jan 2027 23:10:15 +0000</pubDate></item><item><title>【謎】 シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める : ゴールデンタイムズ</title><link>https://goldennews.blog.jp/archives/52312043.html</link><description>[score: 0.864] 【謎】 シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める : ゴールデンタイムズ 1 ：ななしさん ：27/01/01(金) 19:59:51 ID:0uwmPWHM 君、なぜ私の本が売れているんだ？ 12 ：ななしさん ：27/01/01(金) 20:03:29 ID:???名作だからでしょ（すっとぼけ） 13 ：ななしさん ：27/01/01(金) 20:03:31 ID:???&gt;&gt;1 調査する価値があるようだな… 2 ：ななしさん ：27/01/01(金) 20:00:30 ID:??? なぜでしょう...</description><guid isPermaLink="false">https://goldennews.blog.jp/archives/52312043.html</guid><pubDate>Sat, 02 Jan 2027 00:55:14 +0000</pubDate></item><item><title>福島県に「短時間大雪」の気象防災速報 交通影響に厳重警戒</title><link>https://news.web.nhk/newsweb/na/nd-20270102de00309</link><description>[score: 0.865] 番組や記事を見るには「ご利用にあたって」をご確認ください。下のボタンを押すと画面が表示されます。
+福島県では雪の量が急激に増え、気象庁は2日午前9時58分に「短時間大雪」の気象防災速報を発表しました。
+福島県では午前9時までの6時間の降雪量が、金山町で39センチ、西会津町で37センチにのぼる大雪…
+「短時間大雪」とは？どう行動する？
+JPCZ=日本海寒帯気団収束帯とは 大雪に警戒を
+大雪に備える “転倒事故”を防ぐ 注意点は？
+大雪「除雪」事故を防ぐポイントは
+大雪に関するニュース
+大雪「雪下ろし」作業前と作業中の注意点は
+大雪 吹雪で「ホワイトアウト」その時とるべき行動は？
+大雪「不要不急の</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20270102de00309</guid><pubDate>Sat, 02 Jan 2027 01:35:12 +0000</pubDate></item><item><title>イラン攻撃 “数日間続く可能性” 攻撃はテヘランなど複数都市に ロイター通信 - テレ朝NEWS</title><link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1KeU1BUzBrM0g0a1VoSldtRWdueEMydG8tVXhBaHJpd1hTam9xSDJQdm9fX0lRckV1elgzVWo1WnM2YWpRc0ZMTENwWjZCZ0VsejMweEtFcV9RX2hyQWZMMnYyV1ctR01mekdSM1Bfd094THRmUlVxN2pR?oc=5</link><description>[score: 0.865] イラン攻撃 “数日間続く可能性” 攻撃はテヘランなど複数都市に ロイター通信 テレ朝NEWS</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiekFVX3lxTE1KeU1BUzBrM0g0a1VoSldtRWdueEMydG8tVXhBaHJpd1hTam9xSDJQdm9fX0lRckV1elgzVWo1WnM2YWpRc0ZMTENwWjZCZ0VsejMweEtFcV9RX2hyQWZMMnYyV1ctR01mekdSM1Bfd094THRmUlVxN2pR?oc=5</guid><pubDate>Sat, 02 Jan 2027 01:21:15 +0000</pubDate></item><item><title>【魚拓】「告白」｜オピニオン｜BioMedサーカス.com</title><link>https://megalodon.jp/2026-1231-1735-30/https://biomedcircus.com:443/research_02_93.html</link><description>[score: 0.866] 【魚拓】「告白」｜オピニオン｜BioMedサーカス.com 取得日時: 2026年12月31日 17:35 取得元URL: https://biomedcircus.com:443/research_02_93.html ビュー数: 32068 魚拓のみの表示 SHA-256 : e7666a11c17c148d3a7dab6410438d2d8311a639ff9626b3cb069407910b983b</description><guid isPermaLink="false">https://megalodon.jp/2026-1231-1735-30/https://biomedcircus.com:443/research_02_93.html</guid><pubDate>Fri, 01 Jan 2027 22:30:14 +0000</pubDate></item><item><title>米・イスラエル、イランへの軍事作戦を再開 数日間続く可能性も - Reuters</title><link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWNEandMSnFOZk9abXlYMTZSZ09QLW1hb3ZvVHp6UmRGMG9hMFJWN25IdFBnUUM4YzZfV3NXdkxLaG92YUl3cnJDUTloMXBHeGVTVjFzczUxNnF5bHhDV0NiczhyYUFieHJzakFSWlBoX0NXRlcwWENNM2VRWi04S1JvbEZhX1E?oc=5</link><description>[score: 0.867] 米・イスラエル、イランへの軍事作戦を再開 数日間続く可能性も Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWNEandMSnFOZk9abXlYMTZSZ09QLW1hb3ZvVHp6UmRGMG9hMFJWN25IdFBnUUM4YzZfV3NXdkxLaG92YUl3cnJDUTloMXBHeGVTVjFzczUxNnF5bHhDV0NiczhyYUFieHJzakFSWlBoX0NXRlcwWENNM2VRWi04S1JvbEZhX1E?oc=5</guid><pubDate>Sat, 02 Jan 2027 00:24:14 +0000</pubDate></item><item><title>2026年 このクソ映画が逆にすごい！13選</title><link>https://www.gokkan-chinsaku.com/2026/12/kuso-2026.html</link><description>[score: 0.867] 2026年 このクソ映画が逆にすごい！13選 さて、これで年内最後の更新。いつも年間ベスト記事の10倍は読まれるクソ映画総括のお時間です。2026年のこの業界はどんな感じだったのかというと、それはもう大豊作でした。サメの出てくるクソ映画を一律除外せざるを得ないほどに。 昨年も数が多くて絞り切れず20選としましたが、今年はそれ以上に多すぎてキリがないた...</description><guid isPermaLink="false">https://www.gokkan-chinsaku.com/2026/12/kuso-2026.html</guid><pubDate>Sat, 02 Jan 2027 01:01:34 +0000</pubDate></item><item><title>スペースXとアンソロピックの確執──マスクが報復できない理由　年約6兆円の契約が重し</title><link>https://forbesjapan.com/articles/detail/110268?s=ns</link><description>[score: 0.868] 米紙ニューヨーク・タイムズ（NYT）の調査報道によると、スペースXのAI事業部門は、アンソロピック（Anthropic）の生成AI「Claude」を「蒸留」に利用していた。Claudeの出力を学習データに使って、自社の生成AI「Grok」を改良する手法だ。しかし、AIで競合するアンソロピックは、スペースXにとって最大の顧客でもある。両社が対立すれば、スペースXの方が大きな代償を払うことになる。投資家は今回の事態をアンソロピックにとって好材料、スペースXにとって悪材料とみている。
+なぜスペースXの方が不利なのか。イーロン・マスクのAIエンジニアが蒸留に利用したと非難されているのは、競合企業である</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110268?s=ns</guid><pubDate>Fri, 01 Jan 2027 22:59:57 +0000</pubDate></item><item><title>米・イスラエル、イラン再攻撃開始と米政府高官 - Reuters</title><link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5wX3RTVWFjVlk0dHFtQ3hrRnNyOGFNaVY1SkdtdXVVeDRWOVJZVzhsMmhzbFRtUFVHdlMya0lic2lEdHVlVlFNcEVWMXhHU3o1SmNUR3hESDFkMXZKRkhGVC1ubWZSd0pSX1BQOWI5QzZRYk5VLXFHeWxxcTQ5VWM?oc=5</link><description>[score: 0.868] 米・イスラエル、イラン再攻撃開始と米政府高官 Reuters</description><guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTE5wX3RTVWFjVlk0dHFtQ3hrRnNyOGFNaVY1SkdtdXVVeDRWOVJZVzhsMmhzbFRtUFVHdlMya0lic2lEdHVlVlFNcEVWMXhHU3o1SmNUR3hESDFkMXZKRkhGVC1ubWZSd0pSX1BQOWI5QzZRYk5VLXFHeWxxcTQ5VWM?oc=5</guid><pubDate>Sat, 02 Jan 2027 01:21:15 +0000</pubDate></item><item><title>アジアで低下する日本の存在感、政府は何をすべきか</title><link>https://forbesjapan.com/articles/detail/110291?s=ns</link><description>[score: 0.868] 日本は今、国際舞台で困難な時期を迎えている。日本にとって、いわゆる「フレネミー」（訳注：「フレンド（友）」と「エネミー（敵）」を組み合わせた造語で、「友人のふりをした敵」の意）の関係にある中国は、競争を激化させている。同国はかつて日本が圧倒的な強さを誇っていた自動車や家電製品の市場シェアを奪い、さらには電気自動車（EV）や太陽光発電、人工知能（AI）の分野でも猛烈な勢いで先を走っている。一方、日本の長年の同盟国であり、太平洋を隔てた友人であるはずの米国も、最近ではフレネミーのような振る舞いを見せている。
+最近では、対日関税を引き下げる代わりに総額5500億ドル（約90兆円）の対米投資を行うこと</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110291?s=ns</guid><pubDate>Sat, 02 Jan 2027 00:03:31 +0000</pubDate></item><item><title>データアナリストの仕事と生成AI時代の立ち回り方</title><link>https://zenn.dev/hawkymisc/articles/data-analyst-genai-era</link><description>[score: 0.869] 望むと望まざるとに関わらず『データアナリスト』という職はなくなっていくのだろうな……という認識で過ごしているので、そのあたりの話をまとめました。 そもそも『データアナリスト』は何をする人か？といえば、ビジネスの問いにデータで答えを出す人です。 （諸説ある気がしますが、今回はこういう定義でいかせてくださいお願いします） データ分析では、まずビジネス上の問いを定義し、データで解ける問題設定へと落とし込みます。 この問題設定は、「この仮説が真であるならば、ある指標はこうなっているはずである。さらに層別に見ていくと、このような結果になっているはずである」という形をとります。 問題が設定されたら、...</description><guid isPermaLink="false">https://zenn.dev/hawkymisc/articles/data-analyst-genai-era</guid><pubDate>Sat, 02 Jan 2027 01:30:38 +0000</pubDate></item><item><title>ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了</title><link>https://news.web.nhk/newsweb/na/nd-20270102de00205</link><description>[score: 0.871] ロシアとウクライナの年末年始にあわせた48時間の停戦は、日本時間の2日朝、終了しました。双方が相手の違反行為があったと主張し、反撃を行ったと明らかにしていて、激しい戦闘が再開することも懸念されます。 …
+あわせて読みたい
+プーチン大統領 ゼレンスキー大統領 軍事侵攻めぐり新年演説
+1月1日 11:26
+ロシア ウクライナ 年末年始停戦合意発効も予断許さず
+2026年12月31日 13:03
+仏マクロン大統領「ウクライナ支援の継続を」後任選挙控え
+1月1日 8:59
+北朝鮮 キム総書記 対空ミサイルの生産工場を視察
+1月1日 20:05
+トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20270102de00205</guid><pubDate>Fri, 01 Jan 2027 20:41:31 +0000</pubDate></item><item><title>ヒトはいつ出現し、どう進化をたどってきたのか 【アップデート版 ver2.1】｜河田 雅圭</title><link>https://note.com/masakadokawata/n/nb00a5bdfcc0b</link><description>[score: 0.871] ヒトはいつ出現し、どう進化をたどってきたのか 【アップデート版 ver2.1】｜河田 雅圭 2021年2月に、note記事「ヒトはいつ出現し、どう進化をたどってきたのか」を投稿しました。多くの方に読んで頂いた記事ですが、投稿から5年以上が経ち、その間に新しい発見や見解が数多く発表されたため、内容の修正や追加が必要になりました。本稿は、最新の研究成果を取り入れた人類進化の主要なイベントを解説したア...</description><guid isPermaLink="false">https://note.com/masakadokawata/n/nb00a5bdfcc0b</guid><pubDate>Sat, 02 Jan 2027 00:51:43 +0000</pubDate></item><item><title>プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫</title><link>https://www.itmedia.co.jp/news/article/2701/02/2000004289/</link><description>[score: 0.873] プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫（1/3 ページ）
+東京六大学野球で長く最下位に甘んじている、東京大学野球部。首脳陣や選手たちとは別に、2020年からアナリスト組織を立ち上げ、AIなどを駆使しながらデータ分析や戦略の立案を行っている。
+同組織は野球だけでなくプログラミング未経験者も多いという。2027年度のチームから新設された役職「チーフアナリスト」に就いた、3年生の榎 祥吾さんに組織運営の裏側を聞いた。
+2026年5月、東京大学野球部が東京六大学野球で2017年秋以来9年ぶりの「勝ち点」を挙げた。春季リーグ戦では1997年以来</description><guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2701/02/2000004289/</guid><pubDate>Fri, 01 Jan 2027 23:56:11 +0000</pubDate></item><item><title>【デスク解説】アメリカとイスラエル イランに大規模攻撃</title><link>https://news.web.nhk/newsweb/na/nd-20270102de00308</link><description>[score: 0.873] アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…
+あわせて読みたい
+【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復
+1月2日 10:23
+国連 混迷の越年 事務総長決まらず
+2026年12月28日 15:09
+外務・警察 当事者に聞いた「日米地位協定」
+2026年12月30日 12:33
+“私はジャーナリスト”今井記者の発言 その時、法廷では
+1月1日 10:56
+円相場 162円台の水準 米のキューバ攻撃で“有事のドル買い”
+</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20270102de00308</guid><pubDate>Sat, 02 Jan 2027 01:35:12 +0000</pubDate></item><item><title>2027年、AIは「信頼の試練」に直面──437兆円投資の先に待つリスクと現実</title><link>https://forbesjapan.com/articles/detail/110015?s=ns</link><description>[score: 0.874] 2026年の各種メディアに掲載された、「AIが我々人類にもたらすであろう恐ろしい災厄」を伝えるさまざまな見出しを考えれば、もっと多くの人が、人里離れた山奥の電気も通っていない小屋へ逃げ出していないのが不思議なほどだ。
+現実を直視しよう。AIに関する恐ろしいニュースは、2027年になっても収まる気配がない。アンソロピックのダリオ・アモデイCEOや、マイクロソフトのブラッド・スミス副会長兼プレジデントといったAI業界のリーダーたちでさえ、自分たちが生み出したものに恐怖を感じているようだ。
+それほど恐ろしいにもかかわらず、企業はこの破壊的な可能性を秘めた技術に対して、この1年間で2.7兆ドル（約43</description><guid isPermaLink="false">https://forbesjapan.com/articles/detail/110015?s=ns</guid><pubDate>Fri, 01 Jan 2027 22:02:36 +0000</pubDate></item><item><title>米国がイラン再攻撃、トランプ氏発表　イスラエル軍と共同作戦 - 日本経済新聞</title><link>https://www.nikkei.com/article/DGXZQOGR0203H0S7A100C2000000/</link><description>[score: 0.876] 米国・イスラエルがイランを再攻撃 イラン「報復措置を開始」
+【ドバイ=浜岳彦、ワシントン=甲原潤之介】トランプ米大統領は米東部時間1日夕、米軍がイランを再攻撃したとSNSで発表した。イスラエル軍もイランに対する作戦を米国と共同で開始したと発表した。2026年夏以降、膠着していた米イランの戦闘が再び激化した。
+トランプ氏は「現代の軍事史上でも類を見ない規模」の攻撃だと強調した。「最も重要なことは、イランが核兵器を決して保有しないことだ」と訴えた。
+イスラエル軍は攻撃の目的について、イランの核開発計画を阻止し、政権を弱体化させることだと説明した。最初の攻撃はミサイル基地など、イランの軍事施設を標的</description><guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGR0203H0S7A100C2000000/</guid><pubDate>Fri, 01 Jan 2027 23:51:02 +0000</pubDate></item><item><title>たった一週間でAIだらけ50体の会社ができるまで｜shi3z</title><link>https://note.com/shi3zblog/n/n62d2d5989d0c</link><description>[score: 0.876] たった一週間でAIだらけ50体の会社ができるまで
+まえがき
+最初に断っておくがこの「まえがき」と最後の「あとがき」は100%僕自身が書いている。「僕自身」というのは生身の人間である清水亮(shi3z)のことである。最近、「軍都を歩く」がベストセラーになってしまった別の同姓同名の人と区別をするためにわざわざ(shi3z)とつけなくてはならなくなってしまった。
+それにしても、一週間でAIだらけの会社を作ることになるとは、まったく想像していなかった。
+最初のキッカケは、「GMailがMuseから使えなくなるらしい」というものだった。
+「それは困るなあ」と率直に思った。
+そこでまずはCloudflar</description><guid isPermaLink="false">https://note.com/shi3zblog/n/n62d2d5989d0c</guid><pubDate>Sat, 02 Jan 2027 00:16:59 +0000</pubDate></item><item><title>【佐藤優】仕事は「やりがい」か「お金」かの二者択一ではない。天職が見つかる2つの条件とは？</title><link>https://www.businessinsider.jp/article/277693-h/</link><description>[score: 0.877] ※この記事は2020年11月18日初出です。
+「副業解禁によって、大企業から独立する動きが加速する」と佐藤優さんも言うように、シマオの周りには、綿密に練られた人生設計をもとに、転職時期を伺う後輩たちが多い。彼らに転職の理由を聞くと、収入、やりがい、環境……と人それぞれだ。シマオは、今の時代、何を基準に仕事を選ぶべきなのか、佐藤さんに聞いた。
+キャリアプランに追われる若者たち
+シマオ：先日、大学の後輩と久しぶりに飲みに行ったんですが、自分のキャリアプランだけではなく、結婚や出産に関しても綿密に計画していて、びっくりしちゃいました。まだ社会人2年目だっていうのに。
+佐藤さん：そうですね。最近の若者</description><guid isPermaLink="false">https://www.businessinsider.jp/article/277693-h/</guid><pubDate>Sat, 02 Jan 2027 00:03:18 +0000</pubDate></item><item><title>【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復</title><link>https://news.web.nhk/newsweb/na/nd-20270102de00263</link><description>[score: 0.877] アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…
+あわせて読みたい
+「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明
+2026年12月30日 20:07
+トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も
+2026年12月31日 16:28
+国連 混迷の越年 事務総長決まらず
+2026年12月28日 15:09
+外務・警察 当事者に聞いた「日米地位協定」
+2026年12月30日 12:33
+EU ロシア産LNGの輸入を1</description><guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20270102de00263</guid><pubDate>Fri, 01 Jan 2027 23:42:29 +0000</pubDate></item><item><title>米イスラエルによるイラン攻撃再開、これまでに分かっていること</title><link>https://www.cnn.co.jp/world/35257215.html</link><description>[score: 0.878] イスラエルではミサイル発射の可能性を警告する全国的は警報が発出された後、サイレンが鳴り響き、人々が避難した＝1月2日、テルアビブ/Ohad Zwigenberg/AP （CNN） 米国とイスラエルがイランへの攻撃を再開し、紛争は一段と激化した。両国によるイラン攻撃は3カ月以上ぶりとなる。 トランプ米大統領は、自身のSNSトゥルース・ソーシャルへの投稿で攻撃実施を確認。攻撃を正当化する理由として、イランの「大胆不敵な行動」や化学兵器を使用する意図を挙げた。 （IRIB） これまでに分かっていることは以下の通り。 ●イラン国営放送（IRIB）によると、現地時間2日未明、北東部マシュハドと首都テヘラ</description><guid isPermaLink="false">https://www.cnn.co.jp/world/35257215.html</guid><pubDate>Sat, 02 Jan 2027 01:00:12 +0000</pubDate></item><item><title>ベーシックインカムは私達を体制の飼い犬にする、その後…… - シロクマの屑籠</title><link>https://p-shirokuma.hatenadiary.com/entry/20270101/1798759800</link><description>[score: 0.879] あけましておめでとうございます。本年もどうかよろしくお願いいたします。
+年明け一番は毎年放談やったるでー！ ですが、今年はベーシックインカムについて放談したいと思います。
+2026年は株価が上がったり下がったりジェットコースターのようで、そうしたなか投資ブームもたけなわで、たくさんの人が証券取引に関わりを持つようになりました。マイクロ資本家、マイクロプチブルがすごい勢いで増えたのが2026年だったよう回想されます。
+そうしてマイクロ資本家やマイクロプチブルが増えていくと、それだけ大勢の人が資本主義の論理に飲み込まれていくと去年は書いたのですが、それだけでもないでしょう。NISAで投資を始めた人</description><guid isPermaLink="false">https://p-shirokuma.hatenadiary.com/entry/20270101/1798759800</guid><pubDate>Sat, 02 Jan 2027 00:31:22 +0000</pubDate></item><item><title>2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ</title><link>https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/</link><description>[score: 0.879] うかうかしていたら年が明けてしまいました．みなさま今年もよろしくお願いいたします．
+年末年始の休暇なのでお仕事から離れてのんびりしていましたが，年が明けて早々こんな記事が流れてきました．
+生成 AI の台頭でエンジニアの仕事がなくなる (いわゆる「ギュられ」) という話は，脱毛サロンの広告かなってくらい昨年は散々見聞きしたものですが，いよいよ今年になるそうです．大変ですね〜 (&gt; &lt;)．
+わたしは民間企業でエンジニア職をやっていますが，仮にわたしがビジネスサイドに移動するとしたら，今の仕事はどう変わってくるのでしょうか．
+エンジニアだけ「ギュられる」のか
+先ほどの記事では，例として OAuth</description><guid isPermaLink="false">https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/</guid><pubDate>Fri, 01 Jan 2027 22:16:30 +0000</pubDate></item><item><title>200体のAIが学習なしで手作りした言語モデル「Loch Ericht」、5～8秒の録音で自分の声を再現できるスマホ単体動作の日本語対応音声AI「NeuTTS Mini 1」など生成AI技術5つを解説（生成AIウィークリー）</title><link>https://www.techno-edge.net/article/2027/01/02/6206.html</link><description>[score: 0.879] この1週間の気になる生成AI技術・研究をいくつかピックアップして解説する今回の「生成AIウィークリー」（第173回）は、200体のAIが学習なしで手作りした言語モデル「Loch Ericht」や、AIエージェントにPCを操作させるためのNVIDIA開発のフレームワーク「NOCA」を取り上げます。
+また、スマホ上で自分の声を再現できる軽量な音声合成AI「NeuTTS Mini 1」や、AIはソースコードを見ずにWebサイトを再現できるのかを検証した研究をご紹介します。
+そして、生成AIウィークリーの中でも特に興味深いAI技術や研究にスポットライトを当てる「生成AIクローズアップ」では、スーパーマ</description><guid isPermaLink="false">https://www.techno-edge.net/article/2027/01/02/6206.html</guid><pubDate>Sat, 02 Jan 2027 01:28:01 +0000</pubDate></item><item><title>年間100万PV読まれた年に、480時間かけた個人開発はユーザー0人で終わった</title><link>https://qiita.com/teppei19980914/items/7ac4981ac31b5d3124d0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link><description>[score: 0.889] 2026年、Qiitaは年間100万PVを超えました。同じ年に、約480時間かけた個人開発サービスはユーザー0人のまま終了しています。個人開発の継続に迷う方、AIにどこまで任せるか悩む方に向けた、1年の振り返りです。
+この記事は約12分で読めます。
+私のプロフィール: ソフトウェアエンジニア。「知った気にならない。いつまでも学び続ける」を信条に、業務と個人開発の両輪で技術を磨いています。AI 駆動開発で複数の個人開発アプリを構築・運用中。
+👉 ポートフォリオ: 私のホームページ
+はじめに：結論
+2026年は、Qiitaの記事が年間100万PVを超えた年でした。同時に、約480時間かけて作ったサ</description><guid isPermaLink="false">https://qiita.com/teppei19980914/items/7ac4981ac31b5d3124d0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid><pubDate>Fri, 01 Jan 2027 20:20:29 +0000</pubDate></item></channel></rss>
